@@ -4,13 +4,66 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#001BB7">
-  <meta name="description" content="MASAR (مَسار) is a youth-led community tech initiative in Maoussa, Mascara, Algeria — creating tech initiatives, AI training, digital awareness and sustainable impact. From Idea to Impact.">
-  <title>MASAR | From Idea to Impact</title>
+  <meta name="description" content="MASAR (مَسار) is a youth-led community tech initiative in Maoussa, Mascara, Algeria — hands-on AI and digital training, awareness campaigns and projects that turn local ideas into lasting impact.">
+  <meta name="robots" content="index, follow">
+  <title>MASAR | Youth-Led Tech Initiative in Maoussa, Mascara</title>
+  <link rel="canonical" href="https://masar.example/">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Open Graph / social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MASAR">
+  <meta property="og:title" content="MASAR | From Idea to Impact">
+  <meta property="og:description" content="A youth-led community tech initiative in Maoussa, Mascara — AI training, digital awareness and projects that turn ideas into impact.">
+  <meta property="og:url" content="https://masar.example/">
+  <meta property="og:image" content="https://masar.example/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MASAR — From Idea to Impact">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ar_DZ">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MASAR | From Idea to Impact">
+  <meta name="twitter:description" content="A youth-led community tech initiative in Maoussa, Mascara — AI training, digital awareness and projects that turn ideas into impact.">
+  <meta name="twitter:image" content="https://masar.example/assets/og-image.png">
+  <meta name="twitter:image:alt" content="MASAR — From Idea to Impact">
+
+  <!-- Icons -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Self-hosted fonts: preload the two most-used files -->
+  <link rel="preload" href="assets/fonts/readex-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/ibm-plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css">
   <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NGO",
+    "name": "MASAR",
+    "alternateName": "مَسار",
+    "url": "https://masar.example/",
+    "logo": "https://masar.example/assets/og-image.png",
+    "description": "Youth-led community tech initiative in Maoussa, Mascara, Algeria. Training, digital awareness and projects from idea to impact.",
+    "foundingLocation": "Maoussa, Mascara, Algeria",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Maoussa",
+      "addressRegion": "Mascara",
+      "addressCountry": "DZ"
+    },
+    "areaServed": "Mascara Province, Algeria",
+    "knowsLanguage": ["ar", "en"],
+    "sameAs": [
+      "https://www.instagram.com/masar.maoussa",
+      "https://www.facebook.com/masar.maoussa",
+      "https://www.linkedin.com/company/masar-maoussa",
+      "https://x.com/masar_maoussa"
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
@@ -38,6 +91,9 @@
     <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v5h4v-5h3l1-4h-4V8a1 1 0 0 1 1-1Z"/></symbol>
     <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2.5 2.5 0 0 1 5 0v4M12 10v7"/></symbol>
     <symbol id="i-x" viewBox="0 0 24 24"><path d="m4 4 16 16M20 4 4 20"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M20 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-4.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
   </svg>
 
   <header class="site-header" id="top">
@@ -53,6 +109,8 @@
         <a href="#focus" data-i18n="nav.focus">Our Focus Areas</a>
         <a href="#audiences" data-i18n="nav.categories">Categories</a>
         <a href="#ecosystem" data-i18n="nav.expansion">Future Expansion</a>
+        <a href="#events" data-i18n="nav.programs">Programs</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
         <a href="#contact" data-i18n="nav.contact">Contact Us</a>
       </nav>
 
@@ -61,7 +119,7 @@
           <svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg>
           <span data-i18n="nav.lang">العربية</span>
         </button>
-        <a class="btn btn-white btn-sm" href="#contact" data-i18n="nav.join">Join Us</a>
+        <a class="btn btn-white btn-sm" href="#contact" data-select-path="team" data-i18n="nav.join">Join Us</a>
         <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
           <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"></use></svg>
           <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"></use></svg>
@@ -75,8 +133,10 @@
         <a href="#focus" data-i18n="nav.focus">Our Focus Areas</a>
         <a href="#audiences" data-i18n="nav.categories">Categories</a>
         <a href="#ecosystem" data-i18n="nav.expansion">Future Expansion</a>
+        <a href="#events" data-i18n="nav.programs">Programs</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
         <a href="#contact" data-i18n="nav.contact">Contact Us</a>
-        <a class="btn btn-white btn-block" href="#contact" data-i18n="nav.join">Join Us</a>
+        <a class="btn btn-white btn-block" href="#contact" data-select-path="team" data-i18n="nav.join">Join Us</a>
       </nav>
     </div>
   </header>
@@ -115,7 +175,7 @@
               <span data-i18n="hero.ctaPrimary">Propose an Idea or Initiative</span>
               <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
             </a>
-            <a class="btn btn-outline-light" href="#focus">
+            <a class="btn btn-outline-light" href="#events">
               <span data-i18n="hero.ctaSecondary">Discover Our Programs</span>
               <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
             </a>
@@ -346,6 +406,163 @@
       </div>
     </section>
 
+    <!-- 5a: Upcoming programs & events -->
+    <section class="events section-light" id="events">
+      <div class="container">
+        <div class="section-head-split events-head" data-reveal>
+          <div>
+            <p class="eyebrow eyebrow-blue" data-i18n="events.eyebrow">UPCOMING PROGRAMS</p>
+            <h2 class="section-title section-title-start" data-i18n="events.title">What's next at MASAR.</h2>
+          </div>
+          <p class="section-desc section-desc-end" data-i18n="events.desc">
+            Workshops, awareness sessions and meetups — open to the community. Registration opens before each date.
+          </p>
+        </div>
+
+        <div class="events-grid">
+          <article class="event-card" data-reveal>
+            <time class="event-date" datetime="2026-12-12">
+              <span class="event-day">12</span>
+              <span class="event-month" data-i18n="events.m1">DEC</span>
+              <span class="event-year">2026</span>
+            </time>
+            <div class="event-body">
+              <span class="event-type" data-i18n="events.type1">Workshop</span>
+              <h3 data-i18n="events.e1.title">AI for Beginners — Session 1</h3>
+              <p data-i18n="events.e1.desc">A practical first step into artificial intelligence: key concepts, useful tools and a small hands-on exercise.</p>
+              <div class="event-meta">
+                <span><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg><span data-i18n="events.e1.place">Maoussa Youth House</span></span>
+                <span><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg><span data-i18n="events.e1.time">14:00 – 16:30</span></span>
+              </div>
+            </div>
+            <a class="event-cta" href="#contact" data-select-path="course">
+              <span data-i18n="events.register">Register</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </a>
+          </article>
+
+          <article class="event-card" data-reveal>
+            <time class="event-date" datetime="2026-12-19">
+              <span class="event-day">19</span>
+              <span class="event-month" data-i18n="events.m2">DEC</span>
+              <span class="event-year">2026</span>
+            </time>
+            <div class="event-body">
+              <span class="event-type" data-i18n="events.type2">Awareness</span>
+              <h3 data-i18n="events.e2.title">Digital Safety for Families</h3>
+              <p data-i18n="events.e2.desc">Passwords, scams, privacy and protecting children online — a clear session for parents and caregivers.</p>
+              <div class="event-meta">
+                <span><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg><span data-i18n="events.e2.place">Maoussa Community Hall</span></span>
+                <span><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg><span data-i18n="events.e2.time">10:00 – 11:30</span></span>
+              </div>
+            </div>
+            <a class="event-cta" href="#contact" data-select-path="course">
+              <span data-i18n="events.register">Register</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </a>
+          </article>
+
+          <article class="event-card" data-reveal>
+            <time class="event-date" datetime="2027-01-09">
+              <span class="event-day">09</span>
+              <span class="event-month" data-i18n="events.m3">JAN</span>
+              <span class="event-year">2027</span>
+            </time>
+            <div class="event-body">
+              <span class="event-type" data-i18n="events.type3">Meetup</span>
+              <h3 data-i18n="events.e3.title">Idea Café: Local Challenges</h3>
+              <p data-i18n="events.e3.desc">Share a local problem, meet other young builders and shape the first version of a project team.</p>
+              <div class="event-meta">
+                <span><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg><span data-i18n="events.e3.place">Mascara — partner space</span></span>
+                <span><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg><span data-i18n="events.e3.time">15:00 – 17:00</span></span>
+              </div>
+            </div>
+            <a class="event-cta" href="#contact" data-select-path="initiative">
+              <span data-i18n="events.register">Register</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </a>
+          </article>
+        </div>
+
+        <p class="events-note" data-i18n="events.note">Dates may change. Follow MASAR's official channels for the latest schedule.</p>
+      </div>
+    </section>
+
+    <!-- 5b: FAQ -->
+    <section class="faq section-white" id="faq">
+      <div class="container faq-grid">
+        <div class="faq-intro" data-reveal>
+          <p class="eyebrow eyebrow-blue" data-i18n="faq.eyebrow">FAQ</p>
+          <h2 class="section-title section-title-start" data-i18n="faq.title">Questions, answered.</h2>
+          <p class="section-desc section-desc-start" data-i18n="faq.desc">
+            Everything you need to know before joining a course, proposing an idea, or partnering with MASAR.
+          </p>
+          <a class="btn btn-primary faq-cta" href="#contact">
+            <span data-i18n="faq.cta">Still curious? Talk to us</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </a>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <details class="faq-item" name="faq" open>
+            <summary>
+              <span data-i18n="faq.q1">Who can join MASAR?</span>
+              <svg class="icon faq-chevron" aria-hidden="true"><use href="#i-chevron"></use></svg>
+            </summary>
+            <div class="faq-answer"><p data-i18n="faq.a1">MASAR is open to youth, students, professionals and volunteers who want to learn or contribute. Many activities are also designed for children, families and seniors — each program states its target age group.</p></div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary>
+              <span data-i18n="faq.q2">Do I need previous tech experience?</span>
+              <svg class="icon faq-chevron" aria-hidden="true"><use href="#i-chevron"></use></svg>
+            </summary>
+            <div class="faq-answer"><p data-i18n="faq.a2">No. Introductory tracks start from zero and focus on practice. Advanced programs have clear prerequisites that are announced before registration.</p></div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary>
+              <span data-i18n="faq.q3">Are the courses free?</span>
+              <svg class="icon faq-chevron" aria-hidden="true"><use href="#i-chevron"></use></svg>
+            </summary>
+            <div class="faq-answer"><p data-i18n="faq.a3">It depends on the program. Community and introductory sessions are often free, while longer tracks may include a modest contribution to cover materials and venue costs. Fees are always stated clearly before registration.</p></div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary>
+              <span data-i18n="faq.q4">How do I propose an idea or initiative?</span>
+              <svg class="icon faq-chevron" aria-hidden="true"><use href="#i-chevron"></use></svg>
+            </summary>
+            <div class="faq-answer"><p data-i18n="faq.a4">Use the contact form and choose “Propose an initiative”. Describe the need, the people it serves and the impact you imagine. Ideas are reviewed through MASAR’s six-step workflow, and we will contact you to discuss the next step.</p></div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary>
+              <span data-i18n="faq.q5">Where do activities take place?</span>
+              <svg class="icon faq-chevron" aria-hidden="true"><use href="#i-chevron"></use></svg>
+            </summary>
+            <div class="faq-answer"><p data-i18n="faq.a5">Most activities are held in Maoussa, Mascara Province, in partnership with local spaces. Some workshops and awareness sessions can also be delivered online when the format allows it.</p></div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary>
+              <span data-i18n="faq.q6">How can an institution partner with MASAR?</span>
+              <svg class="icon faq-chevron" aria-hidden="true"><use href="#i-chevron"></use></svg>
+            </summary>
+            <div class="faq-answer"><p data-i18n="faq.a6">Choose “Request a partnership” in the contact form and tell us about your organization and the collaboration you have in mind — hosting a workshop, providing a space, sponsoring a program, or co-building a project.</p></div>
+          </details>
+
+          <details class="faq-item" name="faq">
+            <summary>
+              <span data-i18n="faq.q7">How is my personal data handled?</span>
+              <svg class="icon faq-chevron" aria-hidden="true"><use href="#i-chevron"></use></svg>
+            </summary>
+            <div class="faq-answer"><p data-i18n="faq.a7">We only use the details you send to reply to your request and organize our programs. We never sell or share them for marketing. Read our Privacy Policy for the full details and your rights.</p><a class="faq-link" href="privacy.html" data-i18n="form.privacy">Privacy Policy</a></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <!-- 6: CTA & Contact -->
     <section class="contact section-light" id="contact">
       <div class="container contact-grid">
@@ -370,6 +587,11 @@
           <div class="form-head">
             <h3 data-i18n="form.title">Choose your path</h3>
             <p data-i18n="form.subtitle">One form, four ways to get involved.</p>
+          </div>
+
+          <div class="hp-field" aria-hidden="true">
+            <label for="website">Leave this field empty</label>
+            <input id="website" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
           </div>
 
           <fieldset class="path-field">
@@ -411,20 +633,104 @@
             <input id="phone" name="phone" type="tel" autocomplete="tel" data-i18n-placeholder="form.phonePh" placeholder="+213 ...">
           </div>
 
+          <div class="path-fields" data-path-fields="course" hidden>
+            <div class="form-row">
+              <div class="field">
+                <label for="course" data-i18n="form.course">Course</label>
+                <select id="course" name="course" required>
+                  <option value="" data-i18n="form.coursePh">Choose a course</option>
+                  <option value="ai" data-i18n="course.ai">AI for Beginners</option>
+                  <option value="coding" data-i18n="course.coding">Programming &amp; logical thinking</option>
+                  <option value="digital" data-i18n="course.digital">Digital skills &amp; safety</option>
+                  <option value="other" data-i18n="course.other">Not sure yet</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="ageGroup" data-i18n="form.age">Age group</label>
+                <select id="ageGroup" name="age" required>
+                  <option value="" data-i18n="form.age">Age group</option>
+                  <option value="under12" data-i18n="age.under12">Under 12</option>
+                  <option value="teen" data-i18n="age.teen">12 – 17</option>
+                  <option value="youth" data-i18n="age.youth">18 – 25</option>
+                  <option value="adult" data-i18n="age.adult">26 – 59</option>
+                  <option value="senior" data-i18n="age.senior">60+</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="path-fields" data-path-fields="initiative" hidden>
+            <div class="field">
+              <label for="ideaTitle" data-i18n="form.ideaTitle">Idea title</label>
+              <input id="ideaTitle" name="ideaTitle" type="text" required data-i18n-placeholder="form.ideaTitlePh" placeholder="A short name for your idea">
+            </div>
+            <div class="field">
+              <label for="audience" data-i18n="form.audience">Target audience</label>
+              <select id="audience" name="audience" required>
+                <option value="" data-i18n="form.audience">Target audience</option>
+                <option value="kids" data-i18n="audience.kids">Children</option>
+                <option value="youth" data-i18n="audience.youth">Youth &amp; students</option>
+                <option value="families" data-i18n="audience.families">Families</option>
+                <option value="seniors" data-i18n="audience.seniors">Seniors</option>
+                <option value="all" data-i18n="audience.all">Everyone</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="path-fields" data-path-fields="team" hidden>
+            <div class="form-row">
+              <div class="field">
+                <label for="skills" data-i18n="form.skills">Skills or areas you'd like to help with</label>
+                <input id="skills" name="skills" type="text" data-i18n-placeholder="form.skillsPh" placeholder="Design, media, teaching, logistics...">
+              </div>
+              <div class="field">
+                <label for="availability" data-i18n="form.availability">Availability</label>
+                <select id="availability" name="availability">
+                  <option value="" data-i18n="form.availability">Availability</option>
+                  <option value="weekends" data-i18n="avail.weekends">Weekends</option>
+                  <option value="weekdays" data-i18n="avail.weekdays">Weekdays</option>
+                  <option value="flexible" data-i18n="avail.flexible">Flexible</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="path-fields" data-path-fields="partnership" hidden>
+            <div class="form-row">
+              <div class="field">
+                <label for="organization" data-i18n="form.org">Organization name</label>
+                <input id="organization" name="organization" type="text" required data-i18n-placeholder="form.orgPh" placeholder="Your organization">
+              </div>
+              <div class="field">
+                <label for="partnerType" data-i18n="form.partnerType">Partnership type</label>
+                <select id="partnerType" name="partnerType" required>
+                  <option value="" data-i18n="form.partnerType">Partnership type</option>
+                  <option value="space" data-i18n="partner.space">Venue or equipment</option>
+                  <option value="funding" data-i18n="partner.funding">Sponsorship or funding</option>
+                  <option value="program" data-i18n="partner.program">Co-designed program</option>
+                  <option value="other" data-i18n="partner.other">Other</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
           <div class="field">
             <label for="message" data-i18n="form.message">Tell us more</label>
             <textarea id="message" name="message" rows="4" required data-i18n-placeholder="form.messagePh" placeholder="Your idea, skills, or what you'd like to build together..."></textarea>
           </div>
 
           <button class="btn btn-primary btn-block" type="submit">
-            <span data-i18n="form.submit">Send my request</span>
+            <span id="submitLabel" data-i18n="form.submit">Send my request</span>
             <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
           </button>
 
-          <p class="form-note" data-i18n="form.note">By sending, you agree that MASAR may contact you about your request. We never share your details.</p>
+          <p class="form-note"><span data-i18n="form.note">By sending, you agree that MASAR may contact you about your request. We never share your details.</span> <a class="form-note-link" href="privacy.html" data-i18n="form.privacy">Privacy Policy</a></p>
           <div class="form-success" id="formSuccess" role="status" hidden>
             <svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>
-            <span data-i18n="form.success">Thank you — your request is ready. Our team will be in touch soon.</span>
+            <span data-i18n="form.success">Thank you — your request was sent. Our team will be in touch soon.</span>
+          </div>
+          <div class="form-error" id="formError" role="alert" hidden>
+            <span data-i18n="form.error">Something went wrong. Please try again, or reach us on WhatsApp.</span>
           </div>
         </form>
       </div>
@@ -452,25 +758,28 @@
         <a href="#focus" data-i18n="nav.focus">Our Focus Areas</a>
         <a href="#audiences" data-i18n="nav.categories">Categories</a>
         <a href="#ecosystem" data-i18n="nav.expansion">Future Expansion</a>
+        <a href="#events" data-i18n="nav.programs">Programs</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="privacy.html" data-i18n="form.privacy">Privacy Policy</a>
       </div>
 
       <div class="footer-col">
         <h3 data-i18n="footer.getInvolved">Get involved</h3>
-        <a href="#contact" data-i18n="form.opt1">Register for a course</a>
-        <a href="#contact" data-i18n="form.opt2">Propose an initiative</a>
-        <a href="#contact" data-i18n="form.opt3">Join the team</a>
-        <a href="#contact" data-i18n="form.opt4">Request a partnership</a>
+        <a href="#contact" data-select-path="course" data-i18n="form.opt1">Register for a course</a>
+        <a href="#contact" data-select-path="initiative" data-i18n="form.opt2">Propose an initiative</a>
+        <a href="#contact" data-select-path="team" data-i18n="form.opt3">Join the team</a>
+        <a href="#contact" data-select-path="partnership" data-i18n="form.opt4">Request a partnership</a>
       </div>
 
       <div class="footer-col">
         <h3 data-i18n="footer.follow">Follow MASAR</h3>
         <div class="social-links">
-          <a href="#" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg></a>
-          <a href="#" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="#i-facebook"></use></svg></a>
-          <a href="#" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg></a>
-          <a href="#" aria-label="X"><svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg></a>
+          <a href="#" data-social="instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg></a>
+          <a href="#" data-social="facebook" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="#i-facebook"></use></svg></a>
+          <a href="#" data-social="linkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg></a>
+          <a href="#" data-social="x" target="_blank" rel="noopener noreferrer" aria-label="X"><svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg></a>
         </div>
-        <p class="footer-note" data-i18n="footer.socialNote">Official channels — links coming soon.</p>
+        <p class="footer-note" data-i18n="footer.socialNote">Official channels — follow us for updates.</p>
       </div>
     </div>
 
@@ -480,6 +789,13 @@
     </div>
   </footer>
 
+  <a class="whatsapp-float" id="whatsappFloat" href="#" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp — MASAR">
+    <span class="whatsapp-pulse" aria-hidden="true"></span>
+    <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+    <span data-i18n="whatsapp.label">WhatsApp</span>
+  </a>
+
+  <script src="config.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

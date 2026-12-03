@@ -8,10 +8,14 @@
     en: {
       "a11y.skip": "Skip to content",
       "common.tagline": "From Idea to Impact",
+      "meta.title": "MASAR | Youth-Led Tech Initiative in Maoussa, Mascara",
+      "meta.description": "MASAR (مَسار) is a youth-led community tech initiative in Maoussa, Mascara, Algeria — hands-on AI and digital training, awareness campaigns and projects that turn local ideas into lasting impact.",
       "nav.about": "About Masar",
       "nav.focus": "Our Focus Areas",
       "nav.categories": "Categories",
       "nav.expansion": "Future Expansion",
+      "nav.programs": "Programs",
+      "nav.faq": "FAQ",
       "nav.contact": "Contact Us",
       "nav.join": "Join Us",
       "nav.lang": "العربية",
@@ -93,6 +97,49 @@
       "eco4.desc": "An innovation lab building prototypes, digital solutions and AI projects for real community challenges.",
       "eco4.tag": "Later",
 
+      "events.eyebrow": "UPCOMING PROGRAMS",
+      "events.title": "What's next at MASAR.",
+      "events.desc": "Workshops, awareness sessions and meetups — open to the community. Registration opens before each date.",
+      "events.note": "Dates may change. Follow MASAR's official channels for the latest schedule.",
+      "events.register": "Register",
+      "events.type1": "Workshop",
+      "events.type2": "Awareness",
+      "events.type3": "Meetup",
+      "events.m1": "DEC",
+      "events.m2": "DEC",
+      "events.m3": "JAN",
+      "events.e1.title": "AI for Beginners — Session 1",
+      "events.e1.desc": "A practical first step into artificial intelligence: key concepts, useful tools and a small hands-on exercise.",
+      "events.e1.place": "Maoussa Youth House",
+      "events.e1.time": "14:00 – 16:30",
+      "events.e2.title": "Digital Safety for Families",
+      "events.e2.desc": "Passwords, scams, privacy and protecting children online — a clear session for parents and caregivers.",
+      "events.e2.place": "Maoussa Community Hall",
+      "events.e2.time": "10:00 – 11:30",
+      "events.e3.title": "Idea Café: Local Challenges",
+      "events.e3.desc": "Share a local problem, meet other young builders and shape the first version of a project team.",
+      "events.e3.place": "Mascara — partner space",
+      "events.e3.time": "15:00 – 17:00",
+
+      "faq.eyebrow": "FAQ",
+      "faq.title": "Questions, answered.",
+      "faq.desc": "Everything you need to know before joining a course, proposing an idea, or partnering with MASAR.",
+      "faq.cta": "Still curious? Talk to us",
+      "faq.q1": "Who can join MASAR?",
+      "faq.a1": "MASAR is open to youth, students, professionals and volunteers who want to learn or contribute. Many activities are also designed for children, families and seniors — each program states its target age group.",
+      "faq.q2": "Do I need previous tech experience?",
+      "faq.a2": "No. Introductory tracks start from zero and focus on practice. Advanced programs have clear prerequisites that are announced before registration.",
+      "faq.q3": "Are the courses free?",
+      "faq.a3": "It depends on the program. Community and introductory sessions are often free, while longer tracks may include a modest contribution to cover materials and venue costs. Fees are always stated clearly before registration.",
+      "faq.q4": "How do I propose an idea or initiative?",
+      "faq.a4": "Use the contact form and choose “Propose an initiative”. Describe the need, the people it serves and the impact you imagine. Ideas are reviewed through MASAR’s six-step workflow, and we will contact you to discuss the next step.",
+      "faq.q5": "Where do activities take place?",
+      "faq.a5": "Most activities are held in Maoussa, Mascara Province, in partnership with local spaces. Some workshops and awareness sessions can also be delivered online when the format allows it.",
+      "faq.q6": "How can an institution partner with MASAR?",
+      "faq.a6": "Choose “Request a partnership” in the contact form and tell us about your organization and the collaboration you have in mind — hosting a workshop, providing a space, sponsoring a program, or co-building a project.",
+      "faq.q7": "How is my personal data handled?",
+      "faq.a7": "We only use the details you send to reply to your request and organize our programs. We never sell or share them for marketing. Read our Privacy Policy for the full details and your rights.",
+
       "contact.eyebrow": "CONTACT US",
       "contact.title": "Where will your idea begin?",
       "contact.desc": "Pick the path that fits you. Tell us a little about yourself, and we'll take it from there.",
@@ -118,26 +165,70 @@
       "form.phonePh": "+213 ...",
       "form.message": "Tell us more",
       "form.messagePh": "Your idea, skills, or what you'd like to build together...",
+      "form.course": "Course",
+      "form.coursePh": "Choose a course",
+      "course.ai": "AI for Beginners",
+      "course.coding": "Programming & logical thinking",
+      "course.digital": "Digital skills & safety",
+      "course.other": "Not sure yet",
+      "form.age": "Age group",
+      "age.under12": "Under 12",
+      "age.teen": "12 – 17",
+      "age.youth": "18 – 25",
+      "age.adult": "26 – 59",
+      "age.senior": "60+",
+      "form.ideaTitle": "Idea title",
+      "form.ideaTitlePh": "A short name for your idea",
+      "form.audience": "Target audience",
+      "audience.kids": "Children",
+      "audience.youth": "Youth & students",
+      "audience.families": "Families",
+      "audience.seniors": "Seniors",
+      "audience.all": "Everyone",
+      "form.skills": "Skills or areas you'd like to help with",
+      "form.skillsPh": "Design, media, teaching, logistics...",
+      "form.availability": "Availability",
+      "avail.weekends": "Weekends",
+      "avail.weekdays": "Weekdays",
+      "avail.flexible": "Flexible",
+      "form.org": "Organization name",
+      "form.orgPh": "Your organization",
+      "form.partnerType": "Partnership type",
+      "partner.space": "Venue or equipment",
+      "partner.funding": "Sponsorship or funding",
+      "partner.program": "Co-designed program",
+      "partner.other": "Other",
       "form.submit": "Send my request",
-      "form.note": "By sending, you agree that MASAR may contact you about your request. We never share your details.",
-      "form.success": "Thank you — your request is ready. Our team will be in touch soon.",
+      "form.sending": "Sending...",
+      "form.note": "By sending, you agree that MASAR may contact you about your request. We never sell your details.",
+      "form.privacy": "Privacy Policy",
+      "form.success": "Thank you — your request was sent. Our team will be in touch soon.",
+      "form.error": "Something went wrong. Please try again, or reach us on WhatsApp.",
+      "form.errorSetup": "Online sending isn't connected yet. Please reach us on WhatsApp.",
 
       "footer.desc": "A youth-led community tech initiative turning local ideas into training, awareness and lasting projects.",
       "footer.location": "Maoussa, Mascara Province, Algeria",
       "footer.explore": "Explore",
       "footer.getInvolved": "Get involved",
       "footer.follow": "Follow MASAR",
-      "footer.socialNote": "Official channels — links coming soon.",
-      "footer.rights": "All rights reserved."
+      "footer.socialNote": "Official channels — follow us for updates.",
+      "footer.rights": "All rights reserved.",
+
+      "whatsapp.label": "Chat on WhatsApp",
+      "whatsapp.aria": "Chat on WhatsApp — MASAR"
     },
 
     ar: {
       "a11y.skip": "تخطَّ إلى المحتوى",
       "common.tagline": "من الفكرة إلى الأثر",
+      "meta.title": "مَسار | مبادرة تقنية شبابية في ماوسة، مسكرة",
+      "meta.description": "مَسار مبادرة مجتمعية تقنية يقودها الشباب في ماوسة بولاية مسكرة، الجزائر — تدريب عملي في الذكاء الاصطناعي والتقنية، وحملات توعية رقمية، ومشاريع تحوّل الأفكار المحلية إلى أثر مستدام.",
       "nav.about": "عن مَسار",
       "nav.focus": "مجالات تركيزنا",
       "nav.categories": "الفئات",
       "nav.expansion": "التوسع المستقبلي",
+      "nav.programs": "البرامج",
+      "nav.faq": "الأسئلة الشائعة",
       "nav.contact": "تواصل معنا",
       "nav.join": "انضم إلينا",
       "nav.lang": "English",
@@ -219,6 +310,49 @@
       "eco4.desc": "مختبر ابتكار يبني نماذج أولية وحلولاً رقمية ومشاريع ذكاء اصطناعي لتحديات مجتمعية واقعية.",
       "eco4.tag": "لاحقاً",
 
+      "events.eyebrow": "البرامج القادمة",
+      "events.title": "ما القادم في مَسار.",
+      "events.desc": "ورش وجلسات توعية ولقاءات — مفتوحة للمجتمع. يفتح التسجيل قبل كل موعد.",
+      "events.note": "قد تتغيّر المواعيد. تابع القنوات الرسمية لمَسار لمعرفة أحدث جدول.",
+      "events.register": "سجّل",
+      "events.type1": "ورشة",
+      "events.type2": "توعية",
+      "events.type3": "لقاء",
+      "events.m1": "ديسمبر",
+      "events.m2": "ديسمبر",
+      "events.m3": "جانفي",
+      "events.e1.title": "الذكاء الاصطناعي للمبتدئين — الجلسة الأولى",
+      "events.e1.desc": "خطوة عملية أولى في الذكاء الاصطناعي: المفاهيم الأساسية، أدوات مفيدة، وتمرين تطبيقي قصير.",
+      "events.e1.place": "دار الشباب — ماوسة",
+      "events.e1.time": "14:00 – 16:30",
+      "events.e2.title": "الأمان الرقمي للأسر",
+      "events.e2.desc": "كلمات المرور، الاحتيال، الخصوصية، وحماية الأطفال على الإنترنت — جلسة واضحة للأهالي ومقدمي الرعاية.",
+      "events.e2.place": "قاعة المجتمع — ماوسة",
+      "events.e2.time": "10:00 – 11:30",
+      "events.e3.title": "مقهى الأفكار: تحديات محلية",
+      "events.e3.desc": "شارك مشكلة محلية، تعرّف على شباب بنّائين، وساهم في تشكيل أول فريق مشروع.",
+      "events.e3.place": "مسكرة — فضاء شريك",
+      "events.e3.time": "15:00 – 17:00",
+
+      "faq.eyebrow": "الأسئلة الشائعة",
+      "faq.title": "إجابات عن أسئلتكم.",
+      "faq.desc": "كل ما تحتاج معرفته قبل التسجيل في دورة، أو اقتراح فكرة، أو التعاون مع مَسار.",
+      "faq.cta": "لديك سؤال آخر؟ تواصل معنا",
+      "faq.q1": "من يمكنه الانضمام إلى مَسار؟",
+      "faq.a1": "مَسار مفتوح للشباب والطلبة والمهنيين والمتطوعين الذين يرغبون في التعلّم أو المساهمة. كثير من الأنشطة مصمّمة أيضاً للأطفال والعائلات وكبار السن — ويوضّح كل برنامج الفئة العمرية المستهدفة.",
+      "faq.q2": "هل أحتاج إلى خبرة تقنية مسبقة؟",
+      "faq.a2": "لا. المسارات التمهيدية تبدأ من الصفر وتركّز على التطبيق العملي. أما البرامج المتقدمة فلها متطلبات واضحة تُعلن قبل التسجيل.",
+      "faq.q3": "هل الدورات مجانية؟",
+      "faq.a3": "يعتمد ذلك على البرنامج. الجلسات المجتمعية والتمهيدية غالباً مجانية، بينما قد تتضمّن المسارات الأطول مساهمة رمزية لتغطية المواد وتكاليف القاعة. تُعلن الرسوم دائماً بوضوح قبل التسجيل.",
+      "faq.q4": "كيف أقترح فكرة أو مبادرة؟",
+      "faq.a4": "استخدم نموذج التواصل واختر «اقتراح مبادرة». صف الحاجة، والفئة التي تخدمها، والأثر الذي تتخيله. تُراجع الأفكار وفق منهجية مَسار ذات الخطوات الست، وسنتواصل معك لمناقشة الخطوة التالية.",
+      "faq.q5": "أين تُنظَّم الأنشطة؟",
+      "faq.a5": "تُنظَّم معظم الأنشطة في ماوسة بولاية مسكرة، بالتعاون مع فضاءات محلية. بعض الورش وجلسات التوعية يمكن تقديمها عن بُعد عندما يسمح شكل النشاط بذلك.",
+      "faq.q6": "كيف يمكن لمؤسسة أن تتعاون مع مَسار؟",
+      "faq.a6": "اختر «طلب شراكة» في نموذج التواصل وأخبرنا عن مؤسستك والتعاون الذي تفكر فيه — استضافة ورشة، توفير فضاء، رعاية برنامج، أو بناء مشروع مشترك.",
+      "faq.q7": "كيف تُعالَج بياناتي الشخصية؟",
+      "faq.a7": "نستخدم البيانات التي ترسلها فقط للرد على طلبك وتنظيم برامجنا. لا نبيعها ولا نشاركها لأغراض تسويقية. راجع سياسة الخصوصية لمعرفة التفاصيل الكاملة وحقوقك.",
+
       "contact.eyebrow": "تواصل معنا",
       "contact.title": "من أين تبدأ فكرتك؟",
       "contact.desc": "اختر المسار الذي يناسبك، أخبرنا قليلاً عنك، وسنكمل الطريق معاً.",
@@ -244,17 +378,57 @@
       "form.phonePh": "+213 ...",
       "form.message": "أخبرنا المزيد",
       "form.messagePh": "فكرتك، أو مهاراتك، أو ما ترغب في بنائه معاً...",
+      "form.course": "الدورة",
+      "form.coursePh": "اختر دورة",
+      "course.ai": "الذكاء الاصطناعي للمبتدئين",
+      "course.coding": "البرمجة والتفكير المنطقي",
+      "course.digital": "المهارات والأمان الرقمي",
+      "course.other": "لست متأكداً بعد",
+      "form.age": "الفئة العمرية",
+      "age.under12": "أقل من 12",
+      "age.teen": "12 – 17",
+      "age.youth": "18 – 25",
+      "age.adult": "26 – 59",
+      "age.senior": "60+",
+      "form.ideaTitle": "عنوان الفكرة",
+      "form.ideaTitlePh": "اسم قصير لفكرتك",
+      "form.audience": "الفئة المستهدفة",
+      "audience.kids": "الأطفال",
+      "audience.youth": "الشباب والطلاب",
+      "audience.families": "الأسر",
+      "audience.seniors": "كبار السن",
+      "audience.all": "الجميع",
+      "form.skills": "المهارات أو المجالات التي تودّ المساعدة فيها",
+      "form.skillsPh": "التصميم، الإعلام، التدريس، التنظيم...",
+      "form.availability": "التفرغ",
+      "avail.weekends": "عطلة نهاية الأسبوع",
+      "avail.weekdays": "أيام الأسبوع",
+      "avail.flexible": "مرن",
+      "form.org": "اسم المؤسسة",
+      "form.orgPh": "مؤسستك",
+      "form.partnerType": "نوع الشراكة",
+      "partner.space": "فضاء أو تجهيزات",
+      "partner.funding": "رعاية أو تمويل",
+      "partner.program": "برنامج مشترك",
+      "partner.other": "أخرى",
       "form.submit": "إرسال طلبي",
-      "form.note": "بإرسالك، توافق على أن يتواصل مَسار معك بشأن طلبك. لا نشارك بياناتك.",
-      "form.success": "شكراً — طلبك جاهز. سيتواصل معك فريقنا قريباً.",
+      "form.sending": "جارٍ الإرسال...",
+      "form.note": "بإرسالك، توافق على أن يتواصل مَسار معك بشأن طلبك. لا نبيع بياناتك.",
+      "form.privacy": "سياسة الخصوصية",
+      "form.success": "شكراً — تم إرسال طلبك. سيتواصل معك فريقنا قريباً.",
+      "form.error": "حدث خطأ. يرجى المحاولة مرة أخرى أو التواصل معنا عبر واتساب.",
+      "form.errorSetup": "الإرسال المباشر غير مفعّل بعد. يرجى التواصل معنا عبر واتساب.",
 
       "footer.desc": "مبادرة مجتمعية تقنية يقودها الشباب، تحوّل الأفكار المحلية إلى تدريب وتوعية ومشاريع مستدامة.",
       "footer.location": "ماوسة، ولاية مسكرة، الجزائر",
       "footer.explore": "استكشف",
       "footer.getInvolved": "شارك معنا",
       "footer.follow": "تابع مَسار",
-      "footer.socialNote": "القنوات الرسمية — الروابط قريباً.",
-      "footer.rights": "جميع الحقوق محفوظة."
+      "footer.socialNote": "القنوات الرسمية — تابعنا للجديد.",
+      "footer.rights": "جميع الحقوق محفوظة.",
+
+      "whatsapp.label": "تواصل عبر واتساب",
+      "whatsapp.aria": "تواصل عبر واتساب — مَسار"
     }
   };
 
@@ -265,6 +439,8 @@
   const header = document.querySelector(".site-header");
   const contactForm = document.getElementById("contactForm");
   const formSuccess = document.getElementById("formSuccess");
+  const formError = document.getElementById("formError");
+  const submitLabel = document.getElementById("submitLabel");
   const pathError = document.getElementById("pathError");
 
   function safeGet(key) {
@@ -275,13 +451,58 @@
     try { localStorage.setItem(key, value); } catch (e) { /* storage unavailable */ }
   }
 
+  function applyContactChannels(lang) {
+    const config = window.MASAR_CONFIG || {};
+    const social = config.social || {};
+
+    document.querySelectorAll("[data-social]").forEach(function (link) {
+      const url = social[link.dataset.social];
+      if (url) {
+        link.href = url;
+        link.hidden = false;
+      } else {
+        link.hidden = true;
+      }
+    });
+
+    const whatsapp = document.getElementById("whatsappFloat");
+    if (!whatsapp) return;
+
+    const dict = i18n[lang === "ar" ? "ar" : "en"];
+    const number = String(config.whatsappNumber || "").replace(/\D/g, "");
+    const message = (config.whatsappMessage && config.whatsappMessage[lang === "ar" ? "ar" : "en"]) || "";
+
+    whatsapp.setAttribute("aria-label", dict["whatsapp.aria"]);
+
+    if (number.length >= 8) {
+      whatsapp.href = "https://wa.me/" + number + (message ? "?text=" + encodeURIComponent(message) : "");
+      whatsapp.hidden = false;
+    } else {
+      whatsapp.hidden = true;
+    }
+  }
+
   function setLanguage(lang) {
     const dict = i18n[lang] || i18n.en;
     const isArabic = lang === "ar";
 
     root.lang = lang;
     root.dir = isArabic ? "rtl" : "ltr";
-    document.title = isArabic ? "مَسار | من الفكرة إلى الأثر" : "MASAR | From Idea to Impact";
+    document.title = dict["meta.title"];
+
+    const description = document.querySelector('meta[name="description"]');
+    if (description) description.setAttribute("content", dict["meta.description"]);
+
+    const ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.setAttribute("content", dict["meta.title"]);
+    const ogDescription = document.querySelector('meta[property="og:description"]');
+    if (ogDescription) ogDescription.setAttribute("content", dict["meta.description"]);
+    const ogLocale = document.querySelector('meta[property="og:locale"]');
+    if (ogLocale) ogLocale.setAttribute("content", isArabic ? "ar_DZ" : "en_US");
+    const twitterTitle = document.querySelector('meta[name="twitter:title"]');
+    if (twitterTitle) twitterTitle.setAttribute("content", dict["meta.title"]);
+    const twitterDescription = document.querySelector('meta[name="twitter:description"]');
+    if (twitterDescription) twitterDescription.setAttribute("content", dict["meta.description"]);
 
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       const value = dict[el.dataset.i18n];
@@ -297,6 +518,7 @@
       langToggle.setAttribute("aria-label", isArabic ? "English — التبديل إلى الإنجليزية" : "العربية — Switch to Arabic");
     }
     updateMenuLabel();
+    applyContactChannels(lang);
 
     safeSet("masar-lang", lang);
   }
@@ -338,7 +560,7 @@
   }
 
   /* Header state + active navigation */
-  const sectionIds = ["about", "focus", "audiences", "ecosystem", "contact"];
+  const sectionIds = ["about", "focus", "audiences", "ecosystem", "events", "faq", "contact"];
   const navLinks = Array.from(document.querySelectorAll(".nav-links a, .mobile-menu nav a"));
 
   function updateOnScroll() {
@@ -362,19 +584,64 @@
     updateOnScroll();
   });
 
-  /* Hero CTA preselects the matching form path */
+  /* Hero/event CTA preselects the matching form path */
   document.querySelectorAll("[data-select-path]").forEach(function (trigger) {
     trigger.addEventListener("click", function () {
       const input = contactForm && contactForm.querySelector('input[name="path"][value="' + trigger.dataset.selectPath + '"]');
-      if (input) input.checked = true;
+      if (input) {
+        input.checked = true;
+        updatePathFields();
+      }
     });
   });
 
   /* Contact form */
+  function currentDict() {
+    return i18n[root.lang === "ar" ? "ar" : "en"];
+  }
+
+  function updatePathFields() {
+    if (!contactForm) return;
+    const selected = contactForm.querySelector('input[name="path"]:checked');
+    const activePath = selected ? selected.value : "";
+
+    contactForm.querySelectorAll("[data-path-fields]").forEach(function (group) {
+      const show = group.dataset.pathFields === activePath;
+      group.hidden = !show;
+      group.querySelectorAll("input, select, textarea").forEach(function (field) {
+        field.disabled = !show;
+      });
+    });
+  }
+
+  function showFormError(key) {
+    if (!formError) return;
+    const text = formError.querySelector("[data-i18n]");
+    if (text) {
+      text.dataset.i18n = key;
+      text.textContent = currentDict()[key];
+    }
+    formError.hidden = false;
+    formError.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }
+
+  function setSubmitting(isSubmitting) {
+    const button = contactForm && contactForm.querySelector('button[type="submit"]');
+    if (button) button.disabled = isSubmitting;
+    if (submitLabel) {
+      submitLabel.textContent = currentDict()[isSubmitting ? "form.sending" : "form.submit"];
+    }
+  }
+
   if (contactForm) {
+    updatePathFields();
+
     contactForm.addEventListener("submit", function (event) {
       event.preventDefault();
-      const dict = i18n[root.lang === "ar" ? "ar" : "en"];
+      const dict = currentDict();
+
+      if (formError) formError.hidden = true;
+      if (formSuccess) formSuccess.hidden = true;
 
       if (!contactForm.checkValidity()) {
         if (!contactForm.querySelector('input[name="path"]:checked') && pathError) {
@@ -386,16 +653,56 @@
       }
 
       if (pathError) pathError.hidden = true;
-      if (formSuccess) {
-        formSuccess.hidden = false;
-        formSuccess.scrollIntoView({ behavior: "smooth", block: "nearest" });
+
+      const config = window.MASAR_CONFIG || {};
+      const endpoint = String(config.formEndpoint || "").trim();
+
+      if (!endpoint || endpoint.indexOf("your-form-id") !== -1) {
+        showFormError("form.errorSetup");
+        return;
       }
-      contactForm.reset();
+
+      const selectedPath = contactForm.querySelector('input[name="path"]:checked');
+      const data = new FormData(contactForm);
+      const emailField = contactForm.querySelector('input[name="email"]');
+      if (emailField && emailField.value) data.append("_replyto", emailField.value);
+      data.append("_subject", "MASAR website — " + (selectedPath ? selectedPath.value : "request"));
+      data.append("_language", root.lang);
+      data.append("_page", window.location.href);
+
+      setSubmitting(true);
+
+      fetch(endpoint, {
+        method: "POST",
+        body: data,
+        headers: { "Accept": "application/json" }
+      })
+        .then(function (response) {
+          if (!response.ok) throw new Error("Request failed with status " + response.status);
+          return response;
+        })
+        .then(function () {
+          contactForm.reset();
+          updatePathFields();
+          if (formSuccess) {
+            formSuccess.hidden = false;
+            formSuccess.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          }
+        })
+        .catch(function () {
+          showFormError("form.error");
+        })
+        .finally(function () {
+          setSubmitting(false);
+        });
     });
 
     contactForm.querySelectorAll('input[name="path"]').forEach(function (input) {
       input.addEventListener("change", function () {
         if (pathError) pathError.hidden = true;
+        if (formError) formError.hidden = true;
+        if (formSuccess) formSuccess.hidden = true;
+        updatePathFields();
       });
     });
   }
