@@ -36,13 +36,13 @@ The site has no build step and no runtime dependencies.
 
 Edit `config.js`:
 
-- **`formEndpoint`** — create a free form at [Formspree](https://formspree.io), copy the endpoint (for example `https://formspree.io/f/abcdwxyz`) and paste it here. Until this is set, the form shows a friendly “not connected” notice instead of pretending to send.
+- **`formEndpoint`** — the site is connected to the Formspree form `maejwoze`. To use a different form, copy its endpoint from the Formspree **Integration** tab and replace the value. If the endpoint is empty, the form shows a friendly “not connected” notice instead of pretending to send.
 - **`siteUrl`** — the public URL. It is currently set to the GitHub Pages address `https://azirt.github.io/masar/`; the canonical/OG URLs in `index.html` and `privacy.html`, the `sitemap.xml` locations and `robots.txt` use the same address. Change all of them together if a custom domain is added.
 - **`whatsappNumber`** — country code + number, digits only (for example `213551234567`). The floating WhatsApp button stays hidden until a valid number (8+ digits) is set.
 - **`whatsappMessage`** — prefilled message per language.
 - **`social`** — official Instagram, Facebook, LinkedIn and X URLs. Links without a URL are hidden automatically.
 
-> **Launch warning:** the Formspree endpoint is still empty, so the form shows an honest “not connected” notice instead of pretending to send. The WhatsApp button and social icons are also hidden until official values are added.
+> **Launch warning:** the Formspree endpoint is configured, so submissions are delivered. The WhatsApp button and social icons are still hidden until official values are added.
 
 ## Deploy (GitHub Pages)
 

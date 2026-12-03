@@ -14,7 +14,7 @@
  */
 window.MASAR_CONFIG = {
   /* Contact form endpoint (Formspree) */
-  formEndpoint: "",
+  formEndpoint: "https://formspree.io/f/maejwoze",
 
   /* Public site URL — keep in sync with canonical/OG tags, sitemap.xml and robots.txt */
   siteUrl: "https://azirt.github.io/masar/",
