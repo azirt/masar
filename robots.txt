@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://masar.example/sitemap.xml
+Sitemap: https://azirt.github.io/masar/sitemap.xml

@@ -6,10 +6,10 @@ A responsive, bilingual (EN/AR) site for **مَسار | MASAR** — a youth-led 
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Landing page: hero, pillars, impact, ecosystem, programs, FAQ, contact |
+| `index.html` | Landing page: hero, pillars, audiences, FAQ, contact |
 | `privacy.html` | Standalone bilingual privacy policy |
 | `styles.css` | Design system, layout, RTL rules and responsive breakpoints |
-| `script.js` | Language switching, mobile menu, active navigation, conditional form, Formspree submission, scroll reveals |
+| `script.js` | Language switching, discovery rail/side drawer, active navigation, conditional form, Formspree submission, scroll reveals |
 | `privacy.js` | Language toggle for the privacy page |
 | `config.js` | Contact form endpoint, site URL, WhatsApp and social links |
 | `fonts.css` | Self-hosted `@font-face` declarations |
@@ -37,24 +37,27 @@ The site has no build step and no runtime dependencies.
 Edit `config.js`:
 
 - **`formEndpoint`** — create a free form at [Formspree](https://formspree.io), copy the endpoint (for example `https://formspree.io/f/abcdwxyz`) and paste it here. Until this is set, the form shows a friendly “not connected” notice instead of pretending to send.
-- **`siteUrl`** — the public URL, used in deployment notes. Also update the canonical/OG URLs in `index.html` and `privacy.html`, the `sitemap.xml` locations and `robots.txt`.
+- **`siteUrl`** — the public URL. It is currently set to the GitHub Pages address `https://azirt.github.io/masar/`; the canonical/OG URLs in `index.html` and `privacy.html`, the `sitemap.xml` locations and `robots.txt` use the same address. Change all of them together if a custom domain is added.
 - **`whatsappNumber`** — country code + number, digits only (for example `213551234567`). The floating WhatsApp button stays hidden until a valid number (8+ digits) is set.
 - **`whatsappMessage`** — prefilled message per language.
 - **`social`** — official Instagram, Facebook, LinkedIn and X URLs. Links without a URL are hidden automatically.
 
-> **Launch warning:** the committed `config.js` still contains placeholder contact details (`213000000000` and `masar.maoussa` handles) and `masar.example` is used as the domain. Replace all of them before publishing.
+> **Launch warning:** the Formspree endpoint is still empty, so the form shows an honest “not connected” notice instead of pretending to send. The WhatsApp button and social icons are also hidden until official values are added.
 
-Replace the placeholder domain `https://masar.example/` everywhere before going live:
+## Deploy (GitHub Pages)
 
-```text
-index.html, privacy.html, sitemap.xml, robots.txt, config.js
-```
+This repository already points at `https://azirt.github.io/masar/`. To publish:
+
+1. Push `main` to `origin`.
+2. In the repository, open **Settings → Pages** and set **Source** to **Deploy from a branch**, branch `main`, folder `/ (root)`.
+3. Wait for the Pages build, then open `https://azirt.github.io/masar/`.
+
+`.nojekyll` is included so GitHub Pages serves the static files directly. If you later add a custom domain, update the URL in the five places listed under `siteUrl` above and add a `CNAME` file.
 
 ## Contact form
 
-The form supports four paths with conditional fields:
+The form supports three paths with conditional fields:
 
-- **Course** → course and age group
 - **Initiative** → idea title and target audience
 - **Team** → skills and availability
 - **Partnership** → organization and partnership type
@@ -78,10 +81,13 @@ Fonts are self-hosted — the site makes no request to Google Fonts. `fonts.css`
 
 ## Language
 
-The EN/AR toggle persists the choice in `localStorage` and switches `dir` between `ltr` and `rtl`. All visible strings live in the two dictionaries in `script.js`; the privacy page uses `data-en` / `data-ar` attributes.
+The EN/AR toggle persists the choice in `localStorage` and switches `dir` between `ltr` and `rtl`. A first-time visitor sees Arabic automatically when their browser language is Arabic; an early inline script applies the saved language before paint. All visible strings live in the two dictionaries in `script.js`; the privacy page uses `data-en` / `data-ar` attributes.
+
+## Discovery navigation
+
+On large screens a slim fixed rail on the side of the page links to each section and highlights the current one. Below 920px the header menu opens a full-height side drawer with an overlay, focus trapping, Escape-to-close and scroll lock.
 
 ## Editing content
 
-- **Programs/events** — edit dates, titles, places and times in the `#events` section of `index.html` and the matching `events.*` keys in `script.js`. “Register” buttons preselect the relevant form path.
 - **FAQ** — answers are edited in both language dictionaries (`faq.*` keys), mirroring the markup in `index.html`.
 - **Social channels** — edit `config.js`; empty URLs hide the corresponding icon.

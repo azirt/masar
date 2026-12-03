@@ -16,20 +16,22 @@ window.MASAR_CONFIG = {
   /* Contact form endpoint (Formspree) */
   formEndpoint: "",
 
-  /* Public site URL — used in README/deployment notes; update meta tags in index.html too */
-  siteUrl: "https://masar.example/",
+  /* Public site URL — keep in sync with canonical/OG tags, sitemap.xml and robots.txt */
+  siteUrl: "https://azirt.github.io/masar/",
 
-  whatsappNumber: "213000000000",
+  /* Leave empty until the official number is available — the button stays hidden. */
+  whatsappNumber: "",
 
   whatsappMessage: {
-    en: "Hello MASAR! I'd like to know more about your programs and initiatives.",
-    ar: "مرحباً مَسار! أودّ معرفة المزيد عن برامجكم ومبادراتكم."
+    en: "Hello MASAR! I'd like to know more about your initiatives.",
+    ar: "مرحباً مَسار! أودّ معرفة المزيد عن مبادراتكم."
   },
 
+  /* Leave a network empty ("") to hide its icon until the official page exists. */
   social: {
-    instagram: "https://www.instagram.com/masar.maoussa",
-    facebook: "https://www.facebook.com/masar.maoussa",
-    linkedin: "https://www.linkedin.com/company/masar-maoussa",
-    x: "https://x.com/masar_maoussa"
+    instagram: "",
+    facebook: "",
+    linkedin: "",
+    x: ""
   }
 };

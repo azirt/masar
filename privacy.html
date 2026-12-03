@@ -4,16 +4,26 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#001BB7">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("masar-lang");
+        var lang = saved || ((navigator.language || "").toLowerCase().indexOf("ar") === 0 ? "ar" : "en");
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      } catch (e) { /* keep the default document language */ }
+    })();
+  </script>
   <meta name="description" content="How MASAR collects, uses and protects the personal data submitted through its website contact form.">
   <title>Privacy Policy | MASAR</title>
-  <link rel="canonical" href="https://masar.example/privacy.html">
+  <link rel="canonical" href="https://azirt.github.io/masar/privacy.html">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MASAR">
   <meta property="og:title" content="Privacy Policy | MASAR">
   <meta property="og:description" content="How MASAR collects, uses and protects personal data.">
-  <meta property="og:url" content="https://masar.example/privacy.html">
-  <meta property="og:image" content="https://masar.example/assets/og-image.png">
+  <meta property="og:url" content="https://azirt.github.io/masar/privacy.html">
+  <meta property="og:image" content="https://azirt.github.io/masar/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="MASAR — Privacy Policy">
@@ -22,7 +32,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Privacy Policy | MASAR">
   <meta name="twitter:description" content="How MASAR collects, uses and protects personal data.">
-  <meta name="twitter:image" content="https://masar.example/assets/og-image.png">
+  <meta name="twitter:image" content="https://azirt.github.io/masar/assets/og-image.png">
   <meta name="twitter:image:alt" content="MASAR — Privacy Policy">
   <meta name="robots" content="index, follow">
 
@@ -75,7 +85,7 @@
         </p>
         <ul>
           <li data-en="Identity and contact details: full name, email address and, optionally, phone number." data-ar="بيانات الهوية والتواصل: الاسم الكامل، البريد الإلكتروني، ورقم الهاتف اختيارياً.">Identity and contact details: full name, email address and, optionally, phone number.</li>
-          <li data-en="Your request type and the details linked to it: course and age group, idea title and target audience, skills and availability, organization name and partnership type, plus your message." data-ar="نوع الطلب والتفاصيل المرتبطة به: الدورة والفئة العمرية، عنوان الفكرة والفئة المستهدفة، المهارات والتفرغ، اسم المؤسسة ونوع الشراكة، إضافة إلى رسالتك.">Your request type and the details linked to it: course and age group, idea title and target audience, skills and availability, organization name and partnership type, plus your message.</li>
+          <li data-en="Your request type and the details linked to it: idea title and target audience, skills and availability, organization name and partnership type, plus your message." data-ar="نوع الطلب والتفاصيل المرتبطة به: عنوان الفكرة والفئة المستهدفة، المهارات والتفرغ، اسم المؤسسة ونوع الشراكة، إضافة إلى رسالتك.">Your request type and the details linked to it: idea title and target audience, skills and availability, organization name and partnership type, plus your message.</li>
           <li data-en="Language preference, stored locally in your browser so the site opens in the language you chose." data-ar="تفضيل اللغة، يُخزَّن محلياً في متصفحك ليفتح الموقع باللغة التي اخترتها.">Language preference, stored locally in your browser so the site opens in the language you chose.</li>
         </ul>
         <p data-en="We do not use advertising trackers or third-party analytics cookies." data-ar="لا نستخدم أدوات تتبّع إعلانية أو ملفات تعريف ارتباط تحليلية من أطراف ثالثة.">
@@ -87,8 +97,8 @@
         <h2 data-en="3. How we use it" data-ar="3. كيف نستخدمها">3. How we use it</h2>
         <ul>
           <li data-en="Reply to your question, registration or proposal." data-ar="الرد على سؤالك أو تسجيلك أو مقترحك.">Reply to your question, registration or proposal.</li>
-          <li data-en="Organize courses, events and project teams, and contact you about the next step." data-ar="تنظيم الدورات والفعاليات وفرق المشاريع، والتواصل معك بشأن الخطوة التالية.">Organize courses, events and project teams, and contact you about the next step.</li>
-          <li data-en="Improve our programs based on the needs people share with us." data-ar="تحسين برامجنا بناءً على الاحتياجات التي يشاركها الناس معنا.">Improve our programs based on the needs people share with us.</li>
+          <li data-en="Organize workshops, activities and project teams, and contact you about the next step." data-ar="تنظيم الورشات والأنشطة وفرق المشاريع، والتواصل معك بشأن الخطوة التالية.">Organize workshops, activities and project teams, and contact you about the next step.</li>
+          <li data-en="Improve our activities based on the needs people share with us." data-ar="تحسين أنشطتنا بناءً على الاحتياجات التي يشاركها الناس معنا.">Improve our activities based on the needs people share with us.</li>
         </ul>
         <p data-en="We do not use your data for automated decisions, profiling or marketing unrelated to MASAR." data-ar="لا نستخدم بياناتك لقرارات آلية أو تنميط أو تسويق غير مرتبط بمَسار.">
           We do not use your data for automated decisions, profiling or marketing unrelated to MASAR.
