@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#001BB7">
+  <meta name="description" content="MASAR (مَسار) is a youth-led community tech initiative in Maoussa, Mascara, Algeria — creating tech initiatives, AI training, digital awareness and sustainable impact. From Idea to Impact.">
+  <title>MASAR | From Idea to Impact</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+  <!-- Minimal line-icon sprite -->
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-lightbulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M8.5 14.5a6 6 0 1 1 7 0c-.9.7-1.5 1.7-1.5 2.9v.6h-4v-.6c0-1.2-.6-2.2-1.5-2.9Z"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5M22 9v6"/></symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M14.5 4.5c2.5-2.5 5-2 5-2s.5 2.5-2 5l-5.5 5.5-3-3L14.5 4.5Z"/><path d="M9 10 5 11l-2 3 4 1 3-3M14 15l-1 4-3 2-1-4 3-3"/><path d="m8 16-4 4"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/><circle cx="12" cy="12" r="3.2"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.4 5.6a5 5 0 0 0-7.1 0L12 6.9l-1.3-1.3a5 5 0 0 0-7.1 7.1L12 21l8.4-8.3a5 5 0 0 0 0-7.1Z"/></symbol>
+    <symbol id="i-child" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M8.5 11.5 6 20M15.5 11.5 18 20"/><path d="M10 8h.01M14 8h.01M10.5 10.2c.9.7 2.1.7 3 0"/></symbol>
+    <symbol id="i-student" viewBox="0 0 24 24"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H19v15H5.5A1.5 1.5 0 0 0 4 20.5v-15Z"/><path d="M4 20.5C4 19.7 4.7 19 5.5 19H19M8 8h7M8 12h5"/></symbol>
+    <symbol id="i-family" viewBox="0 0 24 24"><circle cx="8" cy="7" r="3"/><circle cx="17" cy="8" r="2.5"/><path d="M2.5 20v-2.5A4.5 4.5 0 0 1 7 13h2a4.5 4.5 0 0 1 4.5 4.5V20M14 20v-2a3.5 3.5 0 0 1 3.5-3.5h1A3.5 3.5 0 0 1 22 18v2"/></symbol>
+    <symbol id="i-elder" viewBox="0 0 24 24"><circle cx="10" cy="6" r="3"/><path d="M10 9v7M6.5 20l1-4h5l1 4M10 12l5 3v5M15 20h3"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3Z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v5h4v-5h3l1-4h-4V8a1 1 0 0 1 1-1Z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2.5 2.5 0 0 1 5 0v4M12 10v7"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m4 4 16 16M20 4 4 20"/></symbol>
+  </svg>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="MASAR — home">
+        <img class="brand-logo" src="assets/masar-logo-white.svg" alt="MASAR" width="150" height="58">
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-tagline" data-i18n="common.tagline">From Idea to Impact</span>
+      </a>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
+        <a href="#about" data-i18n="nav.about">About Masar</a>
+        <a href="#focus" data-i18n="nav.focus">Our Focus Areas</a>
+        <a href="#audiences" data-i18n="nav.categories">Categories</a>
+        <a href="#ecosystem" data-i18n="nav.expansion">Future Expansion</a>
+        <a href="#contact" data-i18n="nav.contact">Contact Us</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="العربية — Switch to Arabic">
+          <svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg>
+          <span data-i18n="nav.lang">العربية</span>
+        </button>
+        <a class="btn btn-white btn-sm" href="#contact" data-i18n="nav.join">Join Us</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+          <svg class="icon icon-open" aria-hidden="true"><use href="#i-menu"></use></svg>
+          <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <nav aria-label="Mobile navigation">
+        <a href="#about" data-i18n="nav.about">About Masar</a>
+        <a href="#focus" data-i18n="nav.focus">Our Focus Areas</a>
+        <a href="#audiences" data-i18n="nav.categories">Categories</a>
+        <a href="#ecosystem" data-i18n="nav.expansion">Future Expansion</a>
+        <a href="#contact" data-i18n="nav.contact">Contact Us</a>
+        <a class="btn btn-white btn-block" href="#contact" data-i18n="nav.join">Join Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1 + 2: Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-curves" aria-hidden="true">
+        <svg viewBox="0 0 1440 780" preserveAspectRatio="xMidYMid slice">
+          <path d="M-140 650 C 120 300, 310 300, 470 560 C 620 800, 760 180, 930 440 C 1060 640, 1200 260, 1580 520"/>
+          <path d="M-180 720 C 100 380, 330 380, 500 620 C 660 850, 800 250, 980 500 C 1110 680, 1250 320, 1620 580"/>
+          <path d="M1180 -80 C 1010 160, 1260 300, 1080 540"/>
+        </svg>
+      </div>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.eyebrow">Youth-led from Maoussa, Mascara — Algeria</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span data-i18n="hero.line1">Creating Tech Initiatives...</span>
+            <span class="hero-title-accent" data-i18n="hero.line2">Transforming Ideas into Impact.</span>
+          </h1>
+
+          <p class="hero-lead" data-i18n="hero.desc">
+            A youth-driven tech hub launching high-quality initiatives — hands-on training in AI and technology,
+            digital awareness campaigns, and sustainable projects for every segment of society. Born in Maoussa, Mascara.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-white" href="#contact" data-select-path="initiative">
+              <span data-i18n="hero.ctaPrimary">Propose an Idea or Initiative</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </a>
+            <a class="btn btn-outline-light" href="#focus">
+              <span data-i18n="hero.ctaSecondary">Discover Our Programs</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+            </a>
+          </div>
+
+          <div class="hero-meta" aria-label="Initiative principles">
+            <span data-i18n="hero.meta1">Youth-led</span>
+            <span aria-hidden="true">•</span>
+            <span data-i18n="hero.meta2">Community-first</span>
+            <span aria-hidden="true">•</span>
+            <span data-i18n="hero.meta3">Tech-driven</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="The MASAR journey">
+          <div class="journey-label">
+            <svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg>
+            <span data-i18n="hero.journeyLabel">The MASAR journey</span>
+          </div>
+
+          <div class="journey-track">
+            <article class="glass-card" data-reveal>
+              <div class="glass-icon"><svg class="icon" aria-hidden="true"><use href="#i-lightbulb"></use></svg></div>
+              <div>
+                <p class="glass-step" data-i18n="hero.step1">01 — IDEA</p>
+                <h2 class="glass-card-title" data-i18n="hero.card1Title">A spark from the community</h2>
+                <p data-i18n="hero.card1Text">We listen, spot a real need, and shape the first outline of an idea.</p>
+              </div>
+              <svg class="icon card-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </article>
+
+            <article class="glass-card" data-reveal>
+              <div class="glass-icon"><svg class="icon" aria-hidden="true"><use href="#i-cap"></use></svg></div>
+              <div>
+                <p class="glass-step" data-i18n="hero.step2">02 — TRAINING</p>
+                <h2 class="glass-card-title" data-i18n="hero.card2Title">Skills turn it into a plan</h2>
+                <p data-i18n="hero.card2Text">Courses, workshops and mentors give the idea the tools to grow.</p>
+              </div>
+              <svg class="icon card-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </article>
+
+            <article class="glass-card glass-card-featured" data-reveal>
+              <div class="glass-icon"><svg class="icon" aria-hidden="true"><use href="#i-rocket"></use></svg></div>
+              <div>
+                <p class="glass-step" data-i18n="hero.step3">03 — IMPACT</p>
+                <h2 class="glass-card-title" data-i18n="hero.card3Title">A project that stays</h2>
+                <p data-i18n="hero.card3Text">We build, measure and scale a solution that keeps serving people.</p>
+              </div>
+              <svg class="icon card-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </article>
+          </div>
+
+          <div class="journey-footer">
+            <svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>
+            <span data-i18n="hero.journeyFooter">From Idea to Impact — every time.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3: About + Core Pillars -->
+    <section class="pillars section-light" id="about">
+      <div class="container">
+        <div class="about-intro" data-reveal>
+          <div>
+            <p class="eyebrow eyebrow-blue" data-i18n="about.eyebrow">ABOUT MASAR</p>
+            <h2 class="section-title section-title-start" data-i18n="about.title">A space where local ideas meet modern tools.</h2>
+          </div>
+          <p class="about-text" data-i18n="about.text">
+            MASAR is a modern youth and community initiative with a tech mindset. We connect energetic people,
+            practical skills and real community needs — then stay with an idea until it becomes a project with visible impact.
+          </p>
+        </div>
+
+        <div class="section-head" id="focus" data-reveal>
+          <p class="eyebrow eyebrow-blue" data-i18n="pillars.eyebrow">OUR FOCUS AREAS</p>
+          <h2 class="section-title" data-i18n="pillars.title">Three pillars, one clear path.</h2>
+          <p class="section-desc" data-i18n="pillars.desc">
+            Technical excellence at the core, community responsibility at the foundation.
+          </p>
+        </div>
+
+        <div class="pillar-grid">
+          <article class="pillar-card" data-reveal>
+            <div class="pillar-top">
+              <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-lightbulb"></use></svg></span>
+              <span class="pillar-num">01</span>
+            </div>
+            <h3 data-i18n="pillar1.title">Technical Training, AI &amp; Computer Science</h3>
+            <p data-i18n="pillar1.desc">Hands-on courses and workshops in artificial intelligence, programming, computing and everyday digital tools — designed for real learners, not just slides.</p>
+            <div class="pillar-tag"><svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg><span data-i18n="pillars.coreTag">Core priority</span></div>
+          </article>
+
+          <article class="pillar-card" data-reveal>
+            <div class="pillar-top">
+              <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg></span>
+              <span class="pillar-num">02</span>
+            </div>
+            <h3 data-i18n="pillar2.title">Digital Awareness &amp; Education</h3>
+            <p data-i18n="pillar2.desc">We demystify technology and promote safe, responsible use — from online safety and privacy to everyday AI literacy for families and seniors.</p>
+            <div class="pillar-tag"><svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg><span data-i18n="pillars.coreTag">Core priority</span></div>
+          </article>
+
+          <article class="pillar-card" data-reveal>
+            <div class="pillar-top">
+              <span class="icon-box"><svg class="icon" aria-hidden="true"><use href="#i-rocket"></use></svg></span>
+              <span class="pillar-num">03</span>
+            </div>
+            <h3 data-i18n="pillar3.title">Project &amp; Initiative Development</h3>
+            <p data-i18n="pillar3.desc">Idea labs, small working teams and digital solutions that address local needs and grow into sustainable, scalable community projects.</p>
+            <div class="pillar-tag"><svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg><span data-i18n="pillars.coreTag">Core priority</span></div>
+          </article>
+        </div>
+
+        <aside class="baseline-card" data-reveal>
+          <div class="baseline-icon"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg></div>
+          <div class="baseline-copy">
+            <p class="baseline-kicker" data-i18n="baseline.kicker">THE FOUNDATION</p>
+            <h3 data-i18n="baseline.title">Volunteering, culture &amp; recreation are part of the journey.</h3>
+            <p data-i18n="baseline.desc">Solidarity actions, cultural competitions, open days and educational trips keep MASAR human, grounded and close to the people it serves.</p>
+          </div>
+          <div class="baseline-badge">
+            <span class="baseline-badge-num">04</span>
+            <span data-i18n="baseline.badge">Baseline pillar</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 4: Cross-Generational Impact -->
+    <section class="audiences section-white" id="audiences">
+      <div class="container">
+        <div class="section-head section-head-split" data-reveal>
+          <div>
+            <p class="eyebrow eyebrow-blue" data-i18n="audiences.eyebrow">CROSS-GENERATIONAL IMPACT</p>
+            <h2 class="section-title" data-i18n="audiences.title">Technology for every age.</h2>
+          </div>
+          <p class="section-desc section-desc-end" data-i18n="audiences.desc">One initiative, four ways to touch a life — each program shaped around the people it serves.</p>
+        </div>
+
+        <div class="audience-grid">
+          <article class="audience-card audience-child" data-reveal>
+            <span class="audience-icon"><svg class="icon" aria-hidden="true"><use href="#i-child"></use></svg></span>
+            <h3 data-i18n="audience1.title">Children &amp; Adolescents</h3>
+            <p data-i18n="audience1.desc">Playful coding, logical thinking and safe technology habits that make curiosity feel limitless.</p>
+            <span class="audience-tag" data-i18n="audience1.tag">Start early</span>
+          </article>
+
+          <article class="audience-card audience-youth" data-reveal>
+            <span class="audience-icon"><svg class="icon" aria-hidden="true"><use href="#i-student"></use></svg></span>
+            <h3 data-i18n="audience2.title">Youth &amp; Students</h3>
+            <p data-i18n="audience2.desc">Advanced AI training, project teams and a real space to build, test and launch ideas together.</p>
+            <span class="audience-tag" data-i18n="audience2.tag">Build &amp; launch</span>
+          </article>
+
+          <article class="audience-card audience-family" data-reveal>
+            <span class="audience-icon"><svg class="icon" aria-hidden="true"><use href="#i-family"></use></svg></span>
+            <h3 data-i18n="audience3.title">Families &amp; Parents</h3>
+            <p data-i18n="audience3.desc">Clear awareness sessions on digital developments, online protection and supporting children confidently.</p>
+            <span class="audience-tag" data-i18n="audience3.tag">Stay safe</span>
+          </article>
+
+          <article class="audience-card audience-elder" data-reveal>
+            <span class="audience-icon"><svg class="icon" aria-hidden="true"><use href="#i-elder"></use></svg></span>
+            <h3 data-i18n="audience4.title">The Elderly</h3>
+            <p data-i18n="audience4.desc">Patient digital literacy and simplified smartphone guidance — delivered with care that protects dignity.</p>
+            <span class="audience-tag" data-i18n="audience4.tag">Accessible to all</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5: Future Expansion Ecosystem -->
+    <section class="ecosystem" id="ecosystem">
+      <div class="ecosystem-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head section-head-light" data-reveal>
+          <p class="eyebrow eyebrow-light" data-i18n="ecosystem.eyebrow">FUTURE EXPANSION ECOSYSTEM</p>
+          <h2 class="section-title" data-i18n="ecosystem.title">One brand. Many ways to grow.</h2>
+          <p class="section-desc" data-i18n="ecosystem.desc">MASAR is designed as a scalable master brand — ready to expand from Maoussa to the province and beyond.</p>
+        </div>
+
+        <div class="eco-grid">
+          <article class="eco-card" data-reveal>
+            <div class="eco-head">
+              <span class="eco-icon"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg></span>
+              <span class="eco-index">01</span>
+            </div>
+            <h3 data-i18n="eco1.title">Masar Impact</h3>
+            <p class="eco-arabic" lang="ar" dir="rtl" data-i18n="eco1.ar">مَسار للأثر</p>
+            <p data-i18n="eco1.desc">The core association: initiatives, digital awareness and structured volunteering with measurable community outcomes.</p>
+            <span class="eco-foot" data-i18n="eco1.tag">Today</span>
+          </article>
+
+          <article class="eco-card" data-reveal>
+            <div class="eco-head">
+              <span class="eco-icon"><svg class="icon" aria-hidden="true"><use href="#i-student"></use></svg></span>
+              <span class="eco-index">02</span>
+            </div>
+            <h3 data-i18n="eco2.title">Masar Club</h3>
+            <p class="eco-arabic" lang="ar" dir="rtl" data-i18n="eco2.ar">نادي مَسار</p>
+            <p data-i18n="eco2.desc">Youth and student chapters in schools and universities, spreading tech and AI culture from within.</p>
+            <span class="eco-foot" data-i18n="eco2.tag">Next</span>
+          </article>
+
+          <article class="eco-card" data-reveal>
+            <div class="eco-head">
+              <span class="eco-icon"><svg class="icon" aria-hidden="true"><use href="#i-cap"></use></svg></span>
+              <span class="eco-index">03</span>
+            </div>
+            <h3 data-i18n="eco3.title">Masar Academy</h3>
+            <p class="eco-arabic" lang="ar" dir="rtl" data-i18n="eco3.ar">أكاديمية مَسار</p>
+            <p data-i18n="eco3.desc">A training arm with structured programs and professional workshops in technology and digital skills.</p>
+            <span class="eco-foot" data-i18n="eco3.tag">Next</span>
+          </article>
+
+          <article class="eco-card" data-reveal>
+            <div class="eco-head">
+              <span class="eco-icon"><svg class="icon" aria-hidden="true"><use href="#i-rocket"></use></svg></span>
+              <span class="eco-index">04</span>
+            </div>
+            <h3 data-i18n="eco4.title">Masar Labs</h3>
+            <p class="eco-arabic" lang="ar" dir="rtl" data-i18n="eco4.ar">مَسار لاب</p>
+            <p data-i18n="eco4.desc">An innovation lab building prototypes, digital solutions and AI projects for real community challenges.</p>
+            <span class="eco-foot" data-i18n="eco4.tag">Later</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6: CTA & Contact -->
+    <section class="contact section-light" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-reveal>
+          <p class="eyebrow eyebrow-blue" data-i18n="contact.eyebrow">CONTACT US</p>
+          <h2 class="section-title section-title-start" data-i18n="contact.title">Where will your idea begin?</h2>
+          <p class="section-desc section-desc-start" data-i18n="contact.desc">Pick the path that fits you. Tell us a little about yourself, and we'll take it from there.</p>
+
+          <ul class="contact-points">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="contact.point1">A real person reads every message.</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="contact.point2">Ideas are reviewed through our six-step workflow.</span></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="contact.point3">Privacy and consent come first — always.</span></li>
+          </ul>
+
+          <div class="contact-location">
+            <svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>
+            <span data-i18n="contact.location">Maoussa, Mascara Province, Algeria</span>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate data-reveal>
+          <div class="form-head">
+            <h3 data-i18n="form.title">Choose your path</h3>
+            <p data-i18n="form.subtitle">One form, four ways to get involved.</p>
+          </div>
+
+          <fieldset class="path-field">
+            <legend data-i18n="form.pathLabel">I want to...</legend>
+            <div class="path-options">
+              <label class="path-option">
+                <input type="radio" name="path" value="course" required>
+                <span class="path-content"><svg class="icon" aria-hidden="true"><use href="#i-cap"></use></svg><span data-i18n="form.opt1">Register for a course</span></span>
+              </label>
+              <label class="path-option">
+                <input type="radio" name="path" value="initiative" required>
+                <span class="path-content"><svg class="icon" aria-hidden="true"><use href="#i-lightbulb"></use></svg><span data-i18n="form.opt2">Propose an initiative</span></span>
+              </label>
+              <label class="path-option">
+                <input type="radio" name="path" value="team" required>
+                <span class="path-content"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg><span data-i18n="form.opt3">Join the team</span></span>
+              </label>
+              <label class="path-option">
+                <input type="radio" name="path" value="partnership" required>
+                <span class="path-content"><svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg><span data-i18n="form.opt4">Request a partnership</span></span>
+              </label>
+            </div>
+            <p class="field-error" id="pathError" data-i18n="form.errorPath" hidden>Please choose a path first.</p>
+          </fieldset>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="fullName" data-i18n="form.name">Full name</label>
+              <input id="fullName" name="name" type="text" autocomplete="name" required data-i18n-placeholder="form.namePh" placeholder="Your name">
+            </div>
+            <div class="field">
+              <label for="email" data-i18n="form.email">Email address</label>
+              <input id="email" name="email" type="email" autocomplete="email" required data-i18n-placeholder="form.emailPh" placeholder="you@example.com">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="phone"><span data-i18n="form.phone">Phone</span> <span class="optional" data-i18n="form.optional">(optional)</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" data-i18n-placeholder="form.phonePh" placeholder="+213 ...">
+          </div>
+
+          <div class="field">
+            <label for="message" data-i18n="form.message">Tell us more</label>
+            <textarea id="message" name="message" rows="4" required data-i18n-placeholder="form.messagePh" placeholder="Your idea, skills, or what you'd like to build together..."></textarea>
+          </div>
+
+          <button class="btn btn-primary btn-block" type="submit">
+            <span data-i18n="form.submit">Send my request</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </button>
+
+          <p class="form-note" data-i18n="form.note">By sending, you agree that MASAR may contact you about your request. We never share your details.</p>
+          <div class="form-success" id="formSuccess" role="status" hidden>
+            <svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>
+            <span data-i18n="form.success">Thank you — your request is ready. Our team will be in touch soon.</span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-curves" aria-hidden="true">
+      <svg viewBox="0 0 1440 320" preserveAspectRatio="none"><path d="M-100 260 C 240 60, 420 260, 700 120 C 980 -20, 1160 200, 1540 80"/></svg>
+    </div>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img class="brand-logo" src="assets/masar-logo-white.svg" alt="MASAR" width="160" height="62">
+        <p class="footer-tagline" data-i18n="common.tagline">From Idea to Impact</p>
+        <p class="footer-desc" data-i18n="footer.desc">A youth-led community tech initiative turning local ideas into training, awareness and lasting projects.</p>
+        <div class="footer-location">
+          <svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>
+          <span data-i18n="footer.location">Maoussa, Mascara Province, Algeria</span>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3 data-i18n="footer.explore">Explore</h3>
+        <a href="#about" data-i18n="nav.about">About Masar</a>
+        <a href="#focus" data-i18n="nav.focus">Our Focus Areas</a>
+        <a href="#audiences" data-i18n="nav.categories">Categories</a>
+        <a href="#ecosystem" data-i18n="nav.expansion">Future Expansion</a>
+      </div>
+
+      <div class="footer-col">
+        <h3 data-i18n="footer.getInvolved">Get involved</h3>
+        <a href="#contact" data-i18n="form.opt1">Register for a course</a>
+        <a href="#contact" data-i18n="form.opt2">Propose an initiative</a>
+        <a href="#contact" data-i18n="form.opt3">Join the team</a>
+        <a href="#contact" data-i18n="form.opt4">Request a partnership</a>
+      </div>
+
+      <div class="footer-col">
+        <h3 data-i18n="footer.follow">Follow MASAR</h3>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg></a>
+          <a href="#" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="#i-facebook"></use></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg></a>
+          <a href="#" aria-label="X"><svg class="icon" aria-hidden="true"><use href="#i-x"></use></svg></a>
+        </div>
+        <p class="footer-note" data-i18n="footer.socialNote">Official channels — links coming soon.</p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> MASAR. <span data-i18n="footer.rights">All rights reserved.</span></p>
+      <p class="footer-bottom-tagline" data-i18n="common.tagline">From Idea to Impact</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
