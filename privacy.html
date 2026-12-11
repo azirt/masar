@@ -8,7 +8,9 @@
     (function () {
       try {
         var saved = localStorage.getItem("masar-lang");
-        var lang = saved || ((navigator.language || "").toLowerCase().indexOf("ar") === 0 ? "ar" : "en");
+        var param = new URLSearchParams(location.search).get("lang");
+        if (param !== "ar" && param !== "en") param = null;
+        var lang = param || saved || ((navigator.language || "").toLowerCase().indexOf("ar") === 0 ? "ar" : "en");
         document.documentElement.lang = lang;
         document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
       } catch (e) { /* keep the default document language */ }
@@ -17,6 +19,9 @@
   <meta name="description" content="How MASAR collects, uses and protects the personal data submitted through its website contact form.">
   <title>Privacy Policy | MASAR</title>
   <link rel="canonical" href="https://azirt.github.io/masar/privacy.html">
+  <link rel="alternate" hreflang="en" href="https://azirt.github.io/masar/privacy.html?lang=en">
+  <link rel="alternate" hreflang="ar" href="https://azirt.github.io/masar/privacy.html?lang=ar">
+  <link rel="alternate" hreflang="x-default" href="https://azirt.github.io/masar/privacy.html">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MASAR">

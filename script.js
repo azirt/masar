@@ -158,6 +158,7 @@
       "footer.follow": "Follow MASAR",
       "footer.socialNote": "Official channels — follow us for updates.",
       "footer.rights": "All rights reserved.",
+      "footer.toTop": "Back to top",
 
       "whatsapp.label": "Chat on WhatsApp",
       "whatsapp.aria": "Chat on WhatsApp — MASAR"
@@ -316,6 +317,7 @@
       "footer.follow": "تابع مَسار",
       "footer.socialNote": "القنوات الرسمية — تابعنا للجديد.",
       "footer.rights": "جميع الحقوق محفوظة.",
+      "footer.toTop": "العودة إلى الأعلى",
 
       "whatsapp.label": "تواصل عبر واتساب",
       "whatsapp.aria": "تواصل عبر واتساب — مَسار"
@@ -473,16 +475,30 @@
     lastFocused = null;
   }
 
+  function clearLangParam() {
+    try {
+      const url = new URL(window.location.href);
+      if (!url.searchParams.has("lang")) return;
+      url.searchParams.delete("lang");
+      window.history.replaceState(null, "", url.pathname + url.search + url.hash);
+    } catch (e) { /* history unavailable */ }
+  }
+
+  function toggleLanguage() {
+    setLanguage(root.lang === "ar" ? "en" : "ar");
+    clearLangParam();
+  }
+
   if (langToggle) {
     langToggle.addEventListener("click", function () {
-      setLanguage(root.lang === "ar" ? "en" : "ar");
+      toggleLanguage();
       closeMenu(false);
     });
   }
 
   document.querySelectorAll("[data-lang-toggle]").forEach(function (button) {
     button.addEventListener("click", function () {
-      setLanguage(root.lang === "ar" ? "en" : "ar");
+      toggleLanguage();
       closeMenu(false);
     });
   });
@@ -525,9 +541,16 @@
   /* Header state + active navigation */
   const sectionIds = ["about", "focus", "audiences", "faq", "contact"];
   const navLinks = Array.from(document.querySelectorAll(".nav-links a, .drawer-nav a, .discovery-nav a"));
+  const discoveryNav = document.querySelector(".discovery-nav");
 
   function updateOnScroll() {
     if (header) header.classList.toggle("scrolled", window.scrollY > 24);
+
+    if (discoveryNav) {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+      discoveryNav.style.setProperty("--rail-progress", progress.toFixed(4));
+    }
 
     let current = "";
     sectionIds.forEach(function (id) {
@@ -693,11 +716,17 @@
   const year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
 
-  /* Init: saved choice first, then the browser language, then English */
+  /* Init: explicit ?lang, then the saved choice, then the browser language, then English */
+  let queryLanguage = null;
+  try {
+    const param = new URLSearchParams(window.location.search).get("lang");
+    if (param === "ar" || param === "en") queryLanguage = param;
+  } catch (e) { /* search params unavailable */ }
+
   const savedLanguage = safeGet("masar-lang");
-  const initialLanguage = (savedLanguage === "ar" || savedLanguage === "en")
+  const initialLanguage = queryLanguage || ((savedLanguage === "ar" || savedLanguage === "en")
     ? savedLanguage
-    : ((navigator.language || "").toLowerCase().indexOf("ar") === 0 ? "ar" : "en");
+    : ((navigator.language || "").toLowerCase().indexOf("ar") === 0 ? "ar" : "en"));
 
   setLanguage(initialLanguage);
   updateOnScroll();

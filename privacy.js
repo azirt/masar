@@ -55,16 +55,29 @@
   if (toggle) {
     toggle.addEventListener("click", function () {
       setLanguage(root.lang === "ar" ? "en" : "ar");
+      try {
+        const url = new URL(window.location.href);
+        if (url.searchParams.has("lang")) {
+          url.searchParams.delete("lang");
+          window.history.replaceState(null, "", url.pathname + url.search + url.hash);
+        }
+      } catch (e) { /* history unavailable */ }
     });
   }
 
   const year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
 
+  let queryLanguage = null;
+  try {
+    const param = new URLSearchParams(window.location.search).get("lang");
+    if (param === "ar" || param === "en") queryLanguage = param;
+  } catch (e) { /* search params unavailable */ }
+
   const savedLanguage = safeGet("masar-lang");
-  const initialLanguage = (savedLanguage === "ar" || savedLanguage === "en")
+  const initialLanguage = queryLanguage || ((savedLanguage === "ar" || savedLanguage === "en")
     ? savedLanguage
-    : ((navigator.language || "").toLowerCase().indexOf("ar") === 0 ? "ar" : "en");
+    : ((navigator.language || "").toLowerCase().indexOf("ar") === 0 ? "ar" : "en"));
 
   setLanguage(initialLanguage);
 })();

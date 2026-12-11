@@ -32,6 +32,11 @@ html {
   scroll-padding-top: 96px;
 }
 
+.page-top {
+  display: block;
+  height: 0;
+}
+
 body {
   margin: 0;
   background: var(--white);
@@ -368,12 +373,35 @@ textarea {
 }
 
 .discovery-nav {
+  position: relative;
   display: flex;
   flex-direction: column;
   gap: 4px;
 }
 
+.discovery-progress {
+  position: absolute;
+  inset-block: 15px;
+  inset-inline-start: 10.5px;
+  width: 2px;
+  border-radius: 999px;
+  background: rgba(10, 54, 209, 0.12);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.discovery-progress-fill {
+  display: block;
+  width: 100%;
+  height: calc(var(--rail-progress, 0) * 100%);
+  border-radius: inherit;
+  background: linear-gradient(var(--blue-electric), var(--blue-deep));
+  transition: height 0.18s linear;
+}
+
 .discovery-nav a {
+  position: relative;
+  z-index: 1;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -1713,6 +1741,35 @@ html[dir="rtl"] .field select {
   letter-spacing: 0.05em;
 }
 
+.to-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  color: var(--white);
+  font-size: 12.5px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.to-top .icon {
+  width: 15px;
+  height: 15px;
+  transition: transform 0.2s ease;
+}
+
+.to-top:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.to-top:hover .icon {
+  transform: translateY(-2px);
+}
+
 /* ---------------- Privacy page ---------------- */
 
 .legal-page {
@@ -1845,6 +1902,80 @@ html[dir="rtl"] .legal-wrap h2 {
 }
 
 .legal-footer a:hover {
+  text-decoration: underline;
+}
+
+/* ---------------- 404 page ---------------- */
+
+.notfound-main {
+  padding-block: 64px 96px;
+}
+
+.notfound-wrap {
+  max-width: 720px;
+}
+
+.notfound-code {
+  margin: 0 0 8px;
+  font-size: clamp(72px, 14vw, 132px);
+  line-height: 0.85;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  background: linear-gradient(120deg, var(--blue-deep), var(--blue-electric));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.notfound-wrap h1 {
+  margin: 0 0 18px;
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+html[dir="rtl"] .notfound-wrap h1 {
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+
+.notfound-wrap .legal-lede {
+  max-width: 560px;
+}
+
+.notfound-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-block-end: 34px;
+}
+
+.notfound-secondary {
+  border-color: var(--line);
+  background: var(--white);
+  color: var(--blue-deep);
+}
+
+.notfound-secondary:hover {
+  background: var(--blue-soft);
+}
+
+.notfound-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  padding-block-start: 24px;
+  border-block-start: 1px solid var(--line);
+}
+
+.notfound-links a {
+  color: var(--blue-deep);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.notfound-links a:hover {
   text-decoration: underline;
 }
 
