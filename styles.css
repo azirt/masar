@@ -1120,21 +1120,10 @@ html[dir="rtl"] .tab-link:hover .icon {
 
 .serve-head {
   display: grid;
-  grid-template-columns: 1fr 0.85fr;
+  grid-template-columns: 1fr;
   align-items: end;
   gap: 48px;
   margin-block-end: 34px;
-}
-
-.serve-head .section-desc a {
-  color: var(--blue-deep);
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-.serve-head .section-desc a:hover {
-  color: var(--blue-electric);
 }
 
 .serve-rail {

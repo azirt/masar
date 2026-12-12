@@ -80,8 +80,6 @@
 
       "serve.eyebrow": "WHO WE SERVE",
       "serve.title": "One space, four generations.",
-      "serve.desc": "Each group meets programs shaped around it.",
-      "serve.link": "See what each one gets",
       "serve.kids": "Children & teens",
       "serve.youth": "Youth & students",
       "serve.families": "Families & parents",
@@ -278,8 +276,6 @@
 
       "serve.eyebrow": "لمن نعمل",
       "serve.title": "مساحة واحدة، أربعة أجيال.",
-      "serve.desc": "لكل فئة برامج مصمّمة حولها.",
-      "serve.link": "اكتشف ما تحصل عليه كل فئة",
       "serve.kids": "الأطفال والمراهقون",
       "serve.youth": "الشباب والطلاب",
       "serve.families": "الأسر والأهالي",
