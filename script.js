@@ -86,6 +86,7 @@
       "serve.youth": "Youth & students",
       "serve.families": "Families & parents",
       "serve.seniors": "Seniors",
+      "serve.aria": "Who we serve",
 
       "programs.meta.title": "MASAR Programs | Training, Awareness, Projects & Volunteering",
       "programs.meta.description": "Explore MASAR programs in Maoussa, Mascara — technical training and AI, digital awareness, project development, and volunteering and culture.",
@@ -283,6 +284,7 @@
       "serve.youth": "الشباب والطلاب",
       "serve.families": "الأسر والأهالي",
       "serve.seniors": "كبار السن",
+      "serve.aria": "لمن نعمل",
 
       "programs.meta.title": "برامج مَسار | التكوين والتوعية والمشاريع والتطوع",
       "programs.meta.description": "اكتشف برامج مَسار في ماوسة، معسكر — التكوين التقني والذكاء الاصطناعي، والتوعية الرقمية، وتطوير المشاريع، والتطوع والثقافة.",
@@ -792,9 +794,8 @@
     });
   }
 
-  /* Accessible tabs for "What we do" */
-  const tabsRoot = document.querySelector("[data-tabs]");
-  if (tabsRoot) {
+  /* Accessible tabs: "What we do" focus areas + "Who we serve" audiences */
+  document.querySelectorAll("[data-tabs]").forEach(function (tabsRoot) {
     const tabButtons = Array.from(tabsRoot.querySelectorAll('[role="tab"]'));
     const tabPanels = Array.from(tabsRoot.querySelectorAll('[role="tabpanel"]'));
 
@@ -834,7 +835,7 @@
         activateTab(tabButtons[next].dataset.tab, true);
       });
     });
-  }
+  });
 
   /* Reveal on scroll */
   const reveals = document.querySelectorAll("[data-reveal]");

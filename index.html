@@ -403,24 +403,80 @@
           </p>
         </div>
 
-        <ul class="serve-rail" data-reveal>
-          <li class="serve-item">
-            <span class="serve-num">01</span>
-            <span class="serve-name" data-i18n="serve.kids">Children &amp; teens</span>
-          </li>
-          <li class="serve-item">
-            <span class="serve-num">02</span>
-            <span class="serve-name" data-i18n="serve.youth">Youth &amp; students</span>
-          </li>
-          <li class="serve-item">
-            <span class="serve-num">03</span>
-            <span class="serve-name" data-i18n="serve.families">Families &amp; parents</span>
-          </li>
-          <li class="serve-item">
-            <span class="serve-num">04</span>
-            <span class="serve-name" data-i18n="serve.seniors">Seniors</span>
-          </li>
-        </ul>
+        <div data-tabs>
+          <div class="serve-rail" role="tablist" aria-label="Who we serve" data-i18n-aria="serve.aria" data-reveal>
+            <button class="serve-item is-active" type="button" role="tab" id="serve-tab-kids" data-tab="kids" aria-selected="true" aria-controls="serve-panel-kids" tabindex="0">
+              <span class="serve-num">01</span>
+              <span class="serve-name" data-i18n="serve.kids">Children &amp; teens</span>
+            </button>
+            <button class="serve-item" type="button" role="tab" id="serve-tab-youth" data-tab="youth" aria-selected="false" aria-controls="serve-panel-youth" tabindex="-1">
+              <span class="serve-num">02</span>
+              <span class="serve-name" data-i18n="serve.youth">Youth &amp; students</span>
+            </button>
+            <button class="serve-item" type="button" role="tab" id="serve-tab-families" data-tab="families" aria-selected="false" aria-controls="serve-panel-families" tabindex="-1">
+              <span class="serve-num">03</span>
+              <span class="serve-name" data-i18n="serve.families">Families &amp; parents</span>
+            </button>
+            <button class="serve-item" type="button" role="tab" id="serve-tab-seniors" data-tab="seniors" aria-selected="false" aria-controls="serve-panel-seniors" tabindex="-1">
+              <span class="serve-num">04</span>
+              <span class="serve-name" data-i18n="serve.seniors">Seniors</span>
+            </button>
+          </div>
+
+          <div class="serve-panels">
+            <article class="tab-panel is-active" id="serve-panel-kids" role="tabpanel" aria-labelledby="serve-tab-kids" data-panel="kids">
+              <span class="tab-watermark" aria-hidden="true">01</span>
+              <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-child"></use></svg></span>
+              <div class="tab-copy">
+                <h3 data-i18n="programs.audKidsTitle">Children &amp; teens</h3>
+                <p data-i18n="programs.audKidsDesc">Playful coding, logical thinking and safe technology habits that make curiosity feel limitless.</p>
+                <a class="tab-link" href="programs.html#audiences">
+                  <span data-i18n="tab.link">Full program details</span>
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="tab-panel" id="serve-panel-youth" role="tabpanel" aria-labelledby="serve-tab-youth" data-panel="youth" hidden>
+              <span class="tab-watermark" aria-hidden="true">02</span>
+              <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-student"></use></svg></span>
+              <div class="tab-copy">
+                <h3 data-i18n="programs.audYouthTitle">Youth &amp; students</h3>
+                <p data-i18n="programs.audYouthDesc">Advanced AI training, project teams and a real space to build, test and launch ideas together.</p>
+                <a class="tab-link" href="programs.html#audiences">
+                  <span data-i18n="tab.link">Full program details</span>
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="tab-panel" id="serve-panel-families" role="tabpanel" aria-labelledby="serve-tab-families" data-panel="families" hidden>
+              <span class="tab-watermark" aria-hidden="true">03</span>
+              <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-family"></use></svg></span>
+              <div class="tab-copy">
+                <h3 data-i18n="programs.audFamTitle">Families &amp; parents</h3>
+                <p data-i18n="programs.audFamDesc">Clear awareness sessions on digital developments, online protection and supporting children confidently.</p>
+                <a class="tab-link" href="programs.html#audiences">
+                  <span data-i18n="tab.link">Full program details</span>
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="tab-panel" id="serve-panel-seniors" role="tabpanel" aria-labelledby="serve-tab-seniors" data-panel="seniors" hidden>
+              <span class="tab-watermark" aria-hidden="true">04</span>
+              <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-elder"></use></svg></span>
+              <div class="tab-copy">
+                <h3 data-i18n="programs.audSenTitle">Seniors</h3>
+                <p data-i18n="programs.audSenDesc">Patient digital literacy and simplified smartphone guidance — delivered with care that protects dignity.</p>
+                <a class="tab-link" href="programs.html#audiences">
+                  <span data-i18n="tab.link">Full program details</span>
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
       </div>
     </section>
 
