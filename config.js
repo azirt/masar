@@ -22,6 +22,9 @@ window.MASAR_CONFIG = {
   /* Leave empty until the official number is available — the button stays hidden. */
   whatsappNumber: "",
 
+  /* Public contact email — shown in the contact section when set. */
+  email: "masar.orga@gmail.com",
+
   whatsappMessage: {
     en: "Hello MASAR! I'd like to know more about your initiatives.",
     ar: "مرحباً مَسار! أودّ معرفة المزيد عن مبادراتكم."
@@ -29,9 +32,8 @@ window.MASAR_CONFIG = {
 
   /* Leave a network empty ("") to hide its icon until the official page exists. */
   social: {
-    instagram: "",
-    facebook: "",
-    linkedin: "",
-    x: ""
+    instagram: "https://www.instagram.com/masar.orga",
+    facebook: "https://www.facebook.com/profile.php?id=61597193112754",
+    tiktok: "https://www.tiktok.com/@masar.org"
   }
 };

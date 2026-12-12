@@ -10,11 +10,13 @@
       "common.tagline": "From Idea to Impact",
       "meta.title": "MASAR | Youth-Led Tech Initiative in Maoussa, Mascara",
       "meta.description": "MASAR (مَسار) is a youth-led community tech initiative in Maoussa, Mascara, Algeria — hands-on AI and digital training, awareness campaigns and projects that turn local ideas into lasting impact.",
-      "nav.about": "About Masar",
+      "nav.about": "About MASAR",
+      "nav.what": "What we do",
       "nav.focus": "Our Focus Areas",
-      "nav.categories": "Who it's for",
+      "nav.serve": "Who we serve",
+      "nav.programs": "Programs",
       "nav.faq": "FAQ",
-      "nav.contact": "Contact Us",
+      "nav.contact": "Contact us",
       "nav.join": "Join Us",
       "nav.lang": "العربية",
       "nav.primaryAria": "Primary navigation",
@@ -23,70 +25,109 @@
       "rail.navAria": "Page sections",
       "drawer.aria": "Discover MASAR",
       "drawer.close": "Close menu",
-      "hero.journeyAria": "The MASAR journey",
-      "hero.metaAria": "Initiative principles",
+      "hero.journeyAria": "How it works",
 
       "hero.eyebrow": "Youth-led from Maoussa, Mascara — Algeria",
       "hero.line1": "Creating Tech Initiatives...",
       "hero.line2": "Transforming Ideas into Impact.",
-      "hero.desc": "A youth-driven tech hub launching high-quality initiatives — hands-on training in AI and technology, digital awareness campaigns, and sustainable projects for every segment of society. Born in Maoussa, Mascara.",
+      "hero.desc": "A youth-led tech hub in Maoussa, Mascara — turning local ideas into practical skills, digital awareness and projects that last.",
       "hero.ctaPrimary": "Propose an Idea or Initiative",
       "hero.ctaSecondary": "Discover MASAR",
-      "hero.meta1": "Youth-led",
-      "hero.meta2": "Community-first",
-      "hero.meta3": "Tech-driven",
-      "hero.journeyLabel": "The MASAR journey",
+      "hero.journeyLabel": "How it works",
       "hero.step1": "01 — IDEA",
       "hero.card1Title": "A spark from the community",
-      "hero.card1Text": "We listen, spot a real need, and shape the first outline of an idea.",
       "hero.step2": "02 — TRAINING",
       "hero.card2Title": "Skills turn it into a plan",
-      "hero.card2Text": "Courses, workshops and mentors give the idea the tools to grow.",
       "hero.step3": "03 — IMPACT",
       "hero.card3Title": "A project that stays",
-      "hero.card3Text": "We build, measure and scale a solution that keeps serving people.",
       "hero.journeyFooter": "From Idea to Impact — every time.",
 
-      "about.eyebrow": "ABOUT MASAR",
+      "work.eyebrow": "WHAT WE DO",
       "about.title": "A space where local ideas meet modern tools.",
-      "about.text": "MASAR is a modern youth and community initiative with a tech mindset. We connect energetic people, practical skills and real community needs — then stay with an idea until it becomes a project with visible impact.",
-      "pillars.eyebrow": "OUR FOCUS AREAS",
-      "pillars.title": "Three pillars, one clear path.",
-      "pillars.desc": "Technical excellence at the core, community responsibility at the foundation.",
-      "pillars.coreTag": "Core priority",
+      "about.text": "",
 
-      "pillar1.title": "Technical Training, AI & Computer Science",
-      "pillar1.desc": "Hands-on courses and workshops in artificial intelligence, programming, computing and everyday digital tools — designed for real learners, not just slides.",
-      "pillar2.title": "Digital Awareness & Education",
-      "pillar2.desc": "We demystify technology and promote safe, responsible use — from online safety and privacy to everyday AI literacy for families and seniors.",
-      "pillar3.title": "Project & Initiative Development",
-      "pillar3.desc": "Idea labs, small working teams and digital solutions that address local needs and grow into sustainable, scalable community projects.",
+      "tabs.aria": "Focus areas",
+      "tab.training": "Training & AI",
+      "tab.trainingSub": "Courses & workshops",
+      "tab.awareness": "Digital awareness",
+      "tab.awarenessSub": "Safety & media literacy",
+      "tab.projects": "Projects",
+      "tab.projectsSub": "Idea labs & teams",
+      "tab.volunteer": "Volunteering",
+      "tab.volunteerSub": "Culture & community",
+      "tab.link": "Full program details",
 
-      "baseline.kicker": "THE FOUNDATION",
-      "baseline.title": "Volunteering, culture & recreation are part of the journey.",
-      "baseline.desc": "Solidarity actions, cultural competitions, open days and educational trips keep MASAR human, grounded and close to the people it serves.",
-      "baseline.badge": "Baseline pillar",
+      "programs.p1.title": "Technical training, AI & computer science",
+      "programs.p1.short": "Hands-on courses and workshops in artificial intelligence, programming and everyday digital tools — practical from day one.",
+      "programs.p1.t1": "AI basics",
+      "programs.p1.t2": "Programming",
+      "programs.p1.t3": "Digital tools",
+      "programs.p2.title": "Digital awareness & education",
+      "programs.p2.short": "Clear sessions on online safety, privacy and everyday AI — designed for families, parents and seniors.",
+      "programs.p2.t1": "Online safety",
+      "programs.p2.t2": "Privacy",
+      "programs.p2.t3": "AI literacy",
+      "programs.p3.title": "Projects & initiative development",
+      "programs.p3.short": "Idea labs and small teams that turn local needs into working digital solutions — and keep them running.",
+      "programs.p3.t1": "Idea labs",
+      "programs.p3.t2": "Project teams",
+      "programs.p3.t3": "Local solutions",
+      "programs.p4.title": "Volunteering, culture & community",
+      "programs.p4.short": "Solidarity actions, cultural competitions, open days and educational trips that keep MASAR human.",
+      "programs.p4.t1": "Solidarity",
+      "programs.p4.t2": "Culture",
+      "programs.p4.t3": "Open days",
 
-      "audiences.eyebrow": "CROSS-GENERATIONAL IMPACT",
-      "audiences.title": "Technology for every age.",
-      "audiences.desc": "One initiative, four ways to touch a life — each program shaped around the people it serves.",
-      "audience1.title": "Children & Adolescents",
-      "audience1.desc": "Playful coding, logical thinking and safe technology habits that make curiosity feel limitless.",
-      "audience1.tag": "Start early",
-      "audience2.title": "Youth & Students",
-      "audience2.desc": "Advanced AI training, project teams and a real space to build, test and launch ideas together.",
-      "audience2.tag": "Build & launch",
-      "audience3.title": "Families & Parents",
-      "audience3.desc": "Clear awareness sessions on digital developments, online protection and supporting children confidently.",
-      "audience3.tag": "Stay safe",
-      "audience4.title": "The Elderly",
-      "audience4.desc": "Patient digital literacy and simplified smartphone guidance — delivered with care that protects dignity.",
-      "audience4.tag": "Accessible to all",
+      "serve.eyebrow": "WHO WE SERVE",
+      "serve.title": "One space, four generations.",
+      "serve.desc": "Each group meets programs shaped around it.",
+      "serve.link": "See what each one gets",
+      "serve.kids": "Children & teens",
+      "serve.youth": "Youth & students",
+      "serve.families": "Families & parents",
+      "serve.seniors": "Seniors",
+
+      "programs.meta.title": "MASAR Programs | Training, Awareness, Projects & Volunteering",
+      "programs.meta.description": "Explore MASAR programs in Maoussa, Mascara — technical training and AI, digital awareness, project development, and volunteering and culture.",
+      "programs.back": "Back to home",
+      "programs.eyebrow": "PROGRAMS & PATHS",
+      "programs.title": "What we do, in detail.",
+      "programs.desc": "Four paths, one purpose: turning local ideas into skills, awareness and projects that last.",
+      "programs.details": "What it includes",
+      "programs.audiences": "WHO WE SERVE",
+      "programs.audTitle": "Built around people.",
+      "programs.audDesc": "Every program is shaped around the group it serves — from first curiosity to confident use.",
+      "programs.audKidsTitle": "Children & teens",
+      "programs.audKidsDesc": "Playful coding, logical thinking and safe technology habits that make curiosity feel limitless.",
+      "programs.audYouthTitle": "Youth & students",
+      "programs.audYouthDesc": "Advanced AI training, project teams and a real space to build, test and launch ideas together.",
+      "programs.audFamTitle": "Families & parents",
+      "programs.audFamDesc": "Clear awareness sessions on digital developments, online protection and supporting children confidently.",
+      "programs.audSenTitle": "Seniors",
+      "programs.audSenDesc": "Patient digital literacy and simplified smartphone guidance — delivered with care that protects dignity.",
+      "programs.p1.long": "Our core program: practical sessions that take people from curiosity to confidence. Small groups, real exercises and mentors who work with technology every day.",
+      "programs.p1.d1": "Beginner-friendly workshops in AI and programming",
+      "programs.p1.d2": "Hands-on projects instead of slide-only courses",
+      "programs.p1.d3": "Follow-up sessions and peer learning",
+      "programs.p2.long": "Technology moves fast, and no one should be left behind. These sessions explain the digital world in plain language and give families practical habits that protect them.",
+      "programs.p2.d1": "Online safety and privacy basics",
+      "programs.p2.d2": "Recognising scams and risky content",
+      "programs.p2.d3": "Everyday AI literacy for parents and seniors",
+      "programs.p3.long": "An idea becomes real when a small team commits to it. We host idea labs, form working teams and support each project until it serves the community on its own.",
+      "programs.p3.d1": "Idea labs and problem framing",
+      "programs.p3.d2": "Small project teams with a clear scope",
+      "programs.p3.d3": "Digital solutions for local needs",
+      "programs.p4.long": "Beyond technology, MASAR is a community. Solidarity actions, cultural moments and open days keep the initiative close to the people it serves.",
+      "programs.p4.d1": "Solidarity and volunteering actions",
+      "programs.p4.d2": "Cultural competitions and open days",
+      "programs.p4.d3": "Educational trips and meetups",
+      "programs.ctaTitle": "Have an idea that fits one of these paths?",
+      "programs.ctaDesc": "Tell us about it — we will help you shape the next step.",
+      "programs.ctaBtn": "Start a conversation",
 
       "faq.eyebrow": "FAQ",
       "faq.title": "Questions, answered.",
       "faq.desc": "Everything you need to know before proposing an idea, joining the team, or partnering with MASAR.",
-      "faq.cta": "Still curious? Talk to us",
       "faq.q1": "Who can join MASAR?",
       "faq.a1": "MASAR is open to youth, students, professionals and volunteers who want to learn or contribute. Many future activities will also be designed for children, families and seniors.",
       "faq.q4": "How do I propose an idea or initiative?",
@@ -101,9 +142,6 @@
       "contact.eyebrow": "CONTACT US",
       "contact.title": "Where will your idea begin?",
       "contact.desc": "Pick the path that fits you. Tell us a little about yourself, and we'll take it from there.",
-      "contact.point1": "A real person reads every message.",
-      "contact.point2": "Every idea gets a clear answer.",
-      "contact.point3": "Privacy and consent come first — always.",
       "contact.location": "Maoussa, Mascara Province, Algeria",
 
       "form.title": "Choose your path",
@@ -167,11 +205,13 @@
     ar: {
       "a11y.skip": "تخطَّ إلى المحتوى",
       "common.tagline": "من الفكرة إلى الأثر",
-      "meta.title": "مَسار | مبادرة تقنية شبابية في ماوسة، مسكرة",
-      "meta.description": "مَسار مبادرة مجتمعية تقنية يقودها الشباب في ماوسة بولاية مسكرة، الجزائر — تدريب عملي في الذكاء الاصطناعي والتقنية، وحملات توعية رقمية، ومشاريع تحوّل الأفكار المحلية إلى أثر مستدام.",
+      "meta.title": "مَسار | مبادرة تقنية شبابية في ماوسة، معسكر",
+      "meta.description": "مَسار مبادرة مجتمعية تقنية يقودها الشباب في ماوسة بولاية معسكر، الجزائر — تدريب عملي في الذكاء الاصطناعي والتقنية، وحملات توعية رقمية، ومشاريع تحوّل الأفكار المحلية إلى أثر مستدام.",
       "nav.about": "عن مَسار",
+      "nav.what": "ماذا نفعل",
       "nav.focus": "مجالات تركيزنا",
-      "nav.categories": "لمن نعمل",
+      "nav.serve": "لمن نعمل",
+      "nav.programs": "البرامج",
       "nav.faq": "الأسئلة الشائعة",
       "nav.contact": "تواصل معنا",
       "nav.join": "انضم إلينا",
@@ -182,76 +222,115 @@
       "rail.navAria": "أقسام الصفحة",
       "drawer.aria": "اكتشف مَسار",
       "drawer.close": "إغلاق القائمة",
-      "hero.journeyAria": "مسار مَسار",
-      "hero.metaAria": "مبادئ المبادرة",
+      "hero.journeyAria": "كيف نعمل",
 
-      "hero.eyebrow": "مبادرة شبابية من ماوسة، مسكرة — الجزائر",
+      "hero.eyebrow": "مبادرة شبابية من ماوسة، معسكر — الجزائر",
       "hero.line1": "نصنع مبادرات تقنية...",
       "hero.line2": "ونحوّل الأفكار إلى أثر.",
-      "hero.desc": "مركز شبابي تقني يُطلق مبادرات عالية الجودة: دورات عملية في الذكاء الاصطناعي والتقنية، وحملات توعية رقمية، ومشاريع مستدامة تخدم مختلف فئات المجتمع. من ماوسة في مسكرة.",
+      "hero.desc": "مركز تقني شبابي في ماوسة، معسكر — نحوّل الأفكار المحلية إلى مهارات عملية وتوعية رقمية ومشاريع تبقى.",
       "hero.ctaPrimary": "اقترح فكرة أو مبادرة",
       "hero.ctaSecondary": "اكتشف مَسار",
-      "hero.meta1": "قيادة شبابية",
-      "hero.meta2": "المجتمع أولاً",
-      "hero.meta3": "روح تقنية",
-      "hero.journeyLabel": "مسار مَسار",
-      "hero.step1": "٠١ — الفكرة",
+      "hero.journeyLabel": "كيف نعمل",
+      "hero.step1": "01 — الفكرة",
       "hero.card1Title": "شرارة من المجتمع",
-      "hero.card1Text": "نستمع إلى حاجة حقيقية ونصوغ الخطوط الأولى للفكرة.",
-      "hero.step2": "٠٢ — التدريب",
+      "hero.step2": "02 — التدريب",
       "hero.card2Title": "المهارات تحوّلها إلى خطة",
-      "hero.card2Text": "دورات وورش ومرشدون يمنحون الفكرة أدوات النمو.",
-      "hero.step3": "٠٣ — الأثر",
+      "hero.step3": "03 — الأثر",
       "hero.card3Title": "مشروع يبقى",
-      "hero.card3Text": "نبني ونقيس ونوسّع حلاً يواصل خدمة الناس.",
       "hero.journeyFooter": "من الفكرة إلى الأثر — في كل مرة.",
 
-      "about.eyebrow": "عن مَسار",
+      "work.eyebrow": "ماذا نفعل",
       "about.title": "مساحة تلتقي فيها الأفكار المحلية بالأدوات الحديثة.",
-      "about.text": "مَسار مبادرة مجتمعية شبابية بروح تقنية. نربط طاقة الشباب والمهارات العملية بحاجات المجتمع الحقيقية، ثم نبقى مع الفكرة حتى تصبح مشروعاً بأثر مرئي.",
-      "pillars.eyebrow": "مجالات تركيزنا",
-      "pillars.title": "ثلاث ركائز، ومسار واحد واضح.",
-      "pillars.desc": "تميّز تقني في الصميم، ومسؤولية مجتمعية في الأساس.",
-      "pillars.coreTag": "أولوية أساسية",
+      "about.text": "",
 
-      "pillar1.title": "التدريب التقني والذكاء الاصطناعي وعلوم الحاسوب",
-      "pillar1.desc": "دورات وورش عملية في الذكاء الاصطناعي والبرمجة والحوسبة والأدوات الرقمية اليومية — مصممة للمتعلمين الحقيقيين لا للعروض فقط.",
-      "pillar2.title": "التوعية الرقمية والتثقيف",
-      "pillar2.desc": "نُبسّط التقنية ونعزّز الاستخدام الآمن والمسؤول — من الأمان الإلكتروني والخصوصية إلى الثقافة اليومية بالذكاء الاصطناعي للأسر وكبار السن.",
-      "pillar3.title": "تطوير المشاريع والمبادرات",
-      "pillar3.desc": "مختبرات أفكار وفرق عمل صغيرة وحلول رقمية تعالج حاجات محلية وتنمو إلى مشاريع مجتمعية مستدامة وقابلة للتوسّع.",
+      "tabs.aria": "مجالات التركيز",
+      "tab.training": "التكوين والذكاء الاصطناعي",
+      "tab.trainingSub": "دورات وورش",
+      "tab.awareness": "التوعية الرقمية",
+      "tab.awarenessSub": "أمان وثقافة رقمية",
+      "tab.projects": "المشاريع",
+      "tab.projectsSub": "مختبرات أفكار وفرق",
+      "tab.volunteer": "التطوع",
+      "tab.volunteerSub": "ثقافة ومجتمع",
+      "tab.link": "تفاصيل البرنامج كاملة",
 
-      "baseline.kicker": "الأساس",
-      "baseline.title": "التطوع والثقافة والترفيه جزء من المسار.",
-      "baseline.desc": "مبادرات تضامنية ومسابقات ثقافية وأيام مفتوحة ورحلات تعليمية تُبقي مَسار إنسانياً وقريباً من الناس الذين يخدمهم.",
-      "baseline.badge": "ركيزة أساسية",
+      "programs.p1.title": "التكوين التقني والذكاء الاصطناعي وعلوم الحاسوب",
+      "programs.p1.short": "دورات وورش عملية في الذكاء الاصطناعي والبرمجة والأدوات الرقمية اليومية — تطبيق من اليوم الأول.",
+      "programs.p1.t1": "أساسيات الذكاء الاصطناعي",
+      "programs.p1.t2": "البرمجة",
+      "programs.p1.t3": "الأدوات الرقمية",
+      "programs.p2.title": "التوعية الرقمية والتثقيف",
+      "programs.p2.short": "جلسات واضحة حول الأمان الإلكتروني والخصوصية والذكاء الاصطناعي اليومي — للأسر والأهالي وكبار السن.",
+      "programs.p2.t1": "الأمان الإلكتروني",
+      "programs.p2.t2": "الخصوصية",
+      "programs.p2.t3": "الثقافة الرقمية",
+      "programs.p3.title": "تطوير المشاريع والمبادرات",
+      "programs.p3.short": "مختبرات أفكار وفرق صغيرة تحوّل الحاجات المحلية إلى حلول رقمية تعمل — وتستمر.",
+      "programs.p3.t1": "مختبرات الأفكار",
+      "programs.p3.t2": "فرق المشاريع",
+      "programs.p3.t3": "حلول محلية",
+      "programs.p4.title": "التطوع والثقافة والمجتمع",
+      "programs.p4.short": "مبادرات تضامنية ومسابقات ثقافية وأيام مفتوحة ورحلات تُبقي مَسار إنسانياً.",
+      "programs.p4.t1": "التضامن",
+      "programs.p4.t2": "الثقافة",
+      "programs.p4.t3": "الأيام المفتوحة",
 
-      "audiences.eyebrow": "أثر عبر الأجيال",
-      "audiences.title": "تقنية لكل الأعمار.",
-      "audiences.desc": "مبادرة واحدة، وأربع طرق للمساس بحياة الناس — وكل برنامج مصمّم لمن يخدمه.",
-      "audience1.title": "الأطفال والمراهقون",
-      "audience1.desc": "برمجة مرحة وتفكير منطقي وعادات استخدام آمن تجعل الفضول بلا حدود.",
-      "audience1.tag": "ابدأ مبكراً",
-      "audience2.title": "الشباب والطلاب",
-      "audience2.desc": "تدريب متقدم في الذكاء الاصطناعي وفرق مشاريع ومساحة حقيقية للبناء والاختبار والإطلاق معاً.",
-      "audience2.tag": "ابنِ وأطلق",
-      "audience3.title": "الأسر والأهالي",
-      "audience3.desc": "جلسات توعية واضحة حول التحولات الرقمية وحماية الأطفال ودعمهم بثقة.",
-      "audience3.tag": "ابقَ آمناً",
-      "audience4.title": "كبار السن",
-      "audience4.desc": "محو أمية رقمية صبور وإرشاد مبسط للهاتف الذكي — برعاية تحفظ الكرامة.",
-      "audience4.tag": "متاح للجميع",
+      "serve.eyebrow": "لمن نعمل",
+      "serve.title": "مساحة واحدة، أربعة أجيال.",
+      "serve.desc": "لكل فئة برامج مصمّمة حولها.",
+      "serve.link": "اكتشف ما تحصل عليه كل فئة",
+      "serve.kids": "الأطفال والمراهقون",
+      "serve.youth": "الشباب والطلاب",
+      "serve.families": "الأسر والأهالي",
+      "serve.seniors": "كبار السن",
+
+      "programs.meta.title": "برامج مَسار | التكوين والتوعية والمشاريع والتطوع",
+      "programs.meta.description": "اكتشف برامج مَسار في ماوسة، معسكر — التكوين التقني والذكاء الاصطناعي، والتوعية الرقمية، وتطوير المشاريع، والتطوع والثقافة.",
+      "programs.back": "العودة إلى الرئيسية",
+      "programs.eyebrow": "البرامج والمسارات",
+      "programs.title": "ماذا نفعل، بالتفصيل.",
+      "programs.desc": "أربعة مسارات وغاية واحدة: تحويل الأفكار المحلية إلى مهارات وتوعية ومشاريع تبقى.",
+      "programs.details": "ما يشمله",
+      "programs.audiences": "لمن نعمل",
+      "programs.audTitle": "مصمّمة حول الناس.",
+      "programs.audDesc": "كل برنامج يُصمّم حول الفئة التي يخدمها — من أول فضول إلى استخدام واثق.",
+      "programs.audKidsTitle": "الأطفال والمراهقون",
+      "programs.audKidsDesc": "برمجة مرحة وتفكير منطقي وعادات استخدام آمن تجعل الفضول بلا حدود.",
+      "programs.audYouthTitle": "الشباب والطلاب",
+      "programs.audYouthDesc": "تدريب متقدم في الذكاء الاصطناعي وفرق مشاريع ومساحة حقيقية للبناء والاختبار والإطلاق معاً.",
+      "programs.audFamTitle": "الأسر والأهالي",
+      "programs.audFamDesc": "جلسات توعية واضحة حول التحولات الرقمية وحماية الأطفال ودعمهم بثقة.",
+      "programs.audSenTitle": "كبار السن",
+      "programs.audSenDesc": "محو أمية رقمية صبور وإرشاد مبسط للهاتف الذكي — برعاية تحفظ الكرامة.",
+      "programs.p1.long": "برنامجنا الأساسي: جلسات عملية تنقل المشارك من الفضول إلى الثقة. مجموعات صغيرة وتمارين حقيقية ومرشدون يعملون بالتقنية يومياً.",
+      "programs.p1.d1": "ورش للمبتدئين في الذكاء الاصطناعي والبرمجة",
+      "programs.p1.d2": "مشاريع تطبيقية بدل الدورات النظرية",
+      "programs.p1.d3": "جلسات متابعة وتعلّم بين الأقران",
+      "programs.p2.long": "التقنية تتقدم بسرعة، ولا يجب أن يتخلف أحد. نشرح العالم الرقمي بلغة بسيطة ونمنح الأسر عادات عملية تحميهم.",
+      "programs.p2.d1": "أساسيات الأمان الإلكتروني والخصوصية",
+      "programs.p2.d2": "التعرّف على الاحتيال والمحتوى الخطر",
+      "programs.p2.d3": "ثقافة الذكاء الاصطناعي للأهالي وكبار السن",
+      "programs.p3.long": "تصبح الفكرة واقعاً عندما يلتزم بها فريق صغير. نستضيف مختبرات أفكار ونشكّل فرق عمل وندعم كل مشروع حتى يخدم المجتمع بنفسه.",
+      "programs.p3.d1": "مختبرات أفكار وصياغة المشكلة",
+      "programs.p3.d2": "فرق مشاريع صغيرة بنطاق واضح",
+      "programs.p3.d3": "حلول رقمية للحاجات المحلية",
+      "programs.p4.long": "بعيداً عن التقنية، مَسار مجتمع. مبادرات تضامنية ولحظات ثقافية وأيام مفتوحة تُبقي المبادرة قريبة من الناس.",
+      "programs.p4.d1": "مبادرات تضامنية وتطوعية",
+      "programs.p4.d2": "مسابقات ثقافية وأيام مفتوحة",
+      "programs.p4.d3": "رحلات تعليمية ولقاءات",
+      "programs.ctaTitle": "لديك فكرة تناسب أحد هذه المسارات؟",
+      "programs.ctaDesc": "أخبرنا عنها — وسنساعدك في تحديد الخطوة التالية.",
+      "programs.ctaBtn": "ابدأ الحديث",
 
       "faq.eyebrow": "الأسئلة الشائعة",
       "faq.title": "إجابات عن أسئلتكم.",
       "faq.desc": "كل ما تحتاج معرفته قبل اقتراح فكرة، أو الانضمام إلى الفريق، أو التعاون مع مَسار.",
-      "faq.cta": "لديك سؤال آخر؟ تواصل معنا",
       "faq.q1": "من يمكنه الانضمام إلى مَسار؟",
       "faq.a1": "مَسار مفتوح للشباب والطلبة والمهنيين والمتطوعين الذين يرغبون في التعلّم أو المساهمة. وكثير من الأنشطة المستقبلية ستكون مصمّمة أيضاً للأطفال والعائلات وكبار السن.",
       "faq.q4": "كيف أقترح فكرة أو مبادرة؟",
       "faq.a4": "استخدم نموذج التواصل واختر «اقتراح مبادرة». صف الحاجة، والفئة التي تخدمها، والأثر الذي تتخيله. سنراجع الفكرة ونتواصل معك لمناقشة الخطوة التالية.",
       "faq.q5": "أين تُنظَّم الأنشطة؟",
-      "faq.a5": "تُنظَّم معظم الأنشطة في ماوسة بولاية مسكرة، بالتعاون مع فضاءات محلية. بعض الورش وجلسات التوعية يمكن تقديمها عن بُعد عندما يسمح شكل النشاط بذلك.",
+      "faq.a5": "تُنظَّم معظم الأنشطة في ماوسة بولاية معسكر، بالتعاون مع فضاءات محلية. بعض الورش وجلسات التوعية يمكن تقديمها عن بُعد عندما يسمح شكل النشاط بذلك.",
       "faq.q6": "كيف يمكن لمؤسسة أن تتعاون مع مَسار؟",
       "faq.a6": "اختر «طلب شراكة» في نموذج التواصل وأخبرنا عن مؤسستك والتعاون الذي تفكر فيه — استضافة ورشة، توفير فضاء، رعاية برنامج، أو بناء مشروع مشترك.",
       "faq.q7": "كيف تُعالَج بياناتي الشخصية؟",
@@ -260,10 +339,7 @@
       "contact.eyebrow": "تواصل معنا",
       "contact.title": "من أين تبدأ فكرتك؟",
       "contact.desc": "اختر المسار الذي يناسبك، أخبرنا قليلاً عنك، وسنكمل الطريق معاً.",
-      "contact.point1": "كل رسالة يقرأها شخص حقيقي.",
-      "contact.point2": "كل فكرة تحصل على رد واضح.",
-      "contact.point3": "الخصوصية والموافقة أولاً — دائماً.",
-      "contact.location": "ماوسة، ولاية مسكرة، الجزائر",
+      "contact.location": "ماوسة، ولاية معسكر، الجزائر",
 
       "form.title": "اختر مسارك",
       "form.subtitle": "نموذج واحد، وثلاث طرق للمشاركة.",
@@ -311,7 +387,7 @@
       "form.errorSetup": "الإرسال المباشر غير مفعّل بعد. يرجى المحاولة لاحقاً.",
 
       "footer.desc": "مبادرة مجتمعية تقنية يقودها الشباب، تحوّل الأفكار المحلية إلى تدريب وتوعية ومشاريع مستدامة.",
-      "footer.location": "ماوسة، ولاية مسكرة، الجزائر",
+      "footer.location": "ماوسة، ولاية معسكر، الجزائر",
       "footer.explore": "استكشف",
       "footer.getInvolved": "شارك معنا",
       "footer.follow": "تابع مَسار",
@@ -366,6 +442,18 @@
     const footerGrid = document.querySelector(".footer-grid");
     if (footerGrid) footerGrid.classList.toggle("no-social", !hasSocial);
 
+    const email = String(config.email || "").trim();
+    document.querySelectorAll("[data-email]").forEach(function (link) {
+      if (email) {
+        link.href = "mailto:" + email;
+        const textEl = link.querySelector("[data-email-text]");
+        if (textEl) textEl.textContent = email;
+        link.hidden = false;
+      } else {
+        link.hidden = true;
+      }
+    });
+
     const whatsapp = document.getElementById("whatsappFloat");
     if (!whatsapp) return;
 
@@ -389,21 +477,25 @@
 
     root.lang = lang;
     root.dir = isArabic ? "rtl" : "ltr";
-    document.title = dict["meta.title"];
+
+    const pagePrefix = document.body && document.body.dataset.page === "programs" ? "programs." : "";
+    const pageTitle = dict[pagePrefix + "meta.title"] || dict["meta.title"];
+    const pageDesc = dict[pagePrefix + "meta.description"] || dict["meta.description"];
+    document.title = pageTitle;
 
     const description = document.querySelector('meta[name="description"]');
-    if (description) description.setAttribute("content", dict["meta.description"]);
+    if (description) description.setAttribute("content", pageDesc);
 
     const ogTitle = document.querySelector('meta[property="og:title"]');
-    if (ogTitle) ogTitle.setAttribute("content", dict["meta.title"]);
+    if (ogTitle) ogTitle.setAttribute("content", pageTitle);
     const ogDescription = document.querySelector('meta[property="og:description"]');
-    if (ogDescription) ogDescription.setAttribute("content", dict["meta.description"]);
+    if (ogDescription) ogDescription.setAttribute("content", pageDesc);
     const ogLocale = document.querySelector('meta[property="og:locale"]');
     if (ogLocale) ogLocale.setAttribute("content", isArabic ? "ar_DZ" : "en_US");
     const twitterTitle = document.querySelector('meta[name="twitter:title"]');
-    if (twitterTitle) twitterTitle.setAttribute("content", dict["meta.title"]);
+    if (twitterTitle) twitterTitle.setAttribute("content", pageTitle);
     const twitterDescription = document.querySelector('meta[name="twitter:description"]');
-    if (twitterDescription) twitterDescription.setAttribute("content", dict["meta.description"]);
+    if (twitterDescription) twitterDescription.setAttribute("content", pageDesc);
 
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       const value = dict[el.dataset.i18n];
@@ -539,9 +631,10 @@
   });
 
   /* Header state + active navigation */
-  const sectionIds = ["about", "focus", "audiences", "faq", "contact"];
+  const sectionIds = ["about", "focus", "serve", "contact"];
   const navLinks = Array.from(document.querySelectorAll(".nav-links a, .drawer-nav a, .discovery-nav a"));
   const discoveryNav = document.querySelector(".discovery-nav");
+  let lastScrollY = window.scrollY;
 
   function updateOnScroll() {
     if (header) header.classList.toggle("scrolled", window.scrollY > 24);
@@ -550,7 +643,10 @@
       const max = document.documentElement.scrollHeight - window.innerHeight;
       const progress = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
       discoveryNav.style.setProperty("--rail-progress", progress.toFixed(4));
+      if (window.scrollY < lastScrollY) discoveryNav.classList.add("scrolling-up");
+      else if (window.scrollY > lastScrollY) discoveryNav.classList.remove("scrolling-up");
     }
+    lastScrollY = window.scrollY;
 
     let current = "";
     sectionIds.forEach(function (id) {
@@ -692,6 +788,50 @@
         if (formError) formError.hidden = true;
         if (formSuccess) formSuccess.hidden = true;
         updatePathFields();
+      });
+    });
+  }
+
+  /* Accessible tabs for "What we do" */
+  const tabsRoot = document.querySelector("[data-tabs]");
+  if (tabsRoot) {
+    const tabButtons = Array.from(tabsRoot.querySelectorAll('[role="tab"]'));
+    const tabPanels = Array.from(tabsRoot.querySelectorAll('[role="tabpanel"]'));
+
+    function activateTab(name, moveFocus) {
+      tabButtons.forEach(function (button) {
+        const selected = button.dataset.tab === name;
+        button.classList.toggle("is-active", selected);
+        button.setAttribute("aria-selected", selected ? "true" : "false");
+        button.tabIndex = selected ? 0 : -1;
+        if (selected && moveFocus) button.focus();
+      });
+      tabPanels.forEach(function (panel) {
+        const selected = panel.dataset.panel === name;
+        panel.classList.toggle("is-active", selected);
+        panel.hidden = !selected;
+      });
+    }
+
+    tabButtons.forEach(function (button, index) {
+      button.addEventListener("click", function () {
+        activateTab(button.dataset.tab, false);
+      });
+
+      button.addEventListener("keydown", function (event) {
+        if (["ArrowRight", "ArrowLeft", "Home", "End"].indexOf(event.key) === -1) return;
+        event.preventDefault();
+        const rtl = root.dir === "rtl";
+        let next = index;
+        if (event.key === "Home") {
+          next = 0;
+        } else if (event.key === "End") {
+          next = tabButtons.length - 1;
+        } else {
+          const forward = (event.key === "ArrowRight") !== rtl;
+          next = (index + (forward ? 1 : -1) + tabButtons.length) % tabButtons.length;
+        }
+        activateTab(tabButtons[next].dataset.tab, true);
       });
     });
   }
