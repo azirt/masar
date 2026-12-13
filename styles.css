@@ -930,7 +930,7 @@ html[dir="rtl"] .side-drawer {
 
 .tab-list {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 16px;
   margin-block-end: 20px;
 }
@@ -1116,7 +1116,7 @@ html[dir="rtl"] .tab-link:hover .icon {
   transform: scaleX(-1) translateX(4px);
 }
 
-/* ---------------- Who we serve ---------------- */
+/* ---------------- Our Community ---------------- */
 
 .serve-head {
   display: grid;
@@ -2304,7 +2304,11 @@ html[dir="rtl"] .pulse-dot {
   }
 
   .nav-links {
-    gap: 18px;
+    display: none;
+  }
+
+  .menu-toggle {
+    display: grid;
   }
 
   .hero-grid {
