@@ -14,7 +14,6 @@
       "nav.about": "About MASAR",
       "nav.what": "What we do",
       "nav.faq": "FAQ",
-      "nav.involved": "Get Involved",
       "nav.contact": "Contact",
       "nav.join": "Join Us",
       "nav.lang": "العربية",
@@ -100,28 +99,6 @@
       "serve.seniors": "Seniors",
       "serve.aria": "Who we aim to serve",
       "serve.link": "Ways to take part",
-
-      "why.title": "Why MASAR",
-      "why.desc": "MASAR exists to give local people a place to learn, contribute and build together. These principles guide how the initiative will grow.",
-      "why.v1Title": "Authenticity",
-      "why.v1Desc": "We describe where MASAR really is — a founding initiative, growing honestly step by step.",
-      "why.v2Title": "Inclusivity",
-      "why.v2Desc": "Everyone is welcome: different ages, backgrounds and skills each bring something valuable.",
-      "why.v3Title": "Initiative",
-      "why.v3Desc": "Ideas are welcome here — and supported to become useful action for the community.",
-      "why.v4Title": "Learning",
-      "why.v4Desc": "Personal, intellectual and practical growth sits at the heart of everything we plan.",
-      "why.v5Title": "Collaboration",
-      "why.v5Desc": "We build constructive relationships with individuals, associations and institutions.",
-      "why.v6Title": "Responsibility",
-      "why.v6Desc": "Trust and transparency guide how we handle people, information and community needs.",
-
-      "involved.title": "Get involved",
-      "involved.desc": "Whether you are an individual who wants to learn or contribute, or an organization looking to collaborate, start by choosing the path that fits you.",
-      "involved.joinDesc": "Give your time and skills to a growing community initiative — no experience needed to start, just the willingness to help.",
-      "involved.ideaDesc": "Have an idea that could serve the community? Bring it to us and we will help shape the next step together.",
-      "involved.partnerDesc": "For companies, institutions, associations and professionals: explore hosting, training, resources or a joint initiative with MASAR.",
-      "involved.cta": "Choose this path",
 
       "programs.meta.title": "What We Do | MASAR — Education, Technology, Community, Culture & Youth",
       "programs.meta.description": "The five areas MASAR is being built around in Maoussa, Mascara — intentions and examples of initiatives we may develop, presented honestly for a founding-phase initiative.",
@@ -250,7 +227,6 @@
       "nav.about": "عن مَسار",
       "nav.what": "ماذا نفعل",
       "nav.faq": "الأسئلة الشائعة",
-      "nav.involved": "شارك معنا",
       "nav.contact": "تواصل معنا",
       "nav.join": "انضم إلينا",
       "nav.lang": "English",
@@ -336,28 +312,6 @@
       "serve.seniors": "كبار السن",
       "serve.aria": "من نسعى إلى خدمتهم",
       "serve.link": "طرق المشاركة",
-
-      "why.title": "لماذا مَسار",
-      "why.desc": "وُجدت مَسار لتمنح أهل المنطقة مكاناً للتعلم والمساهمة والبناء معاً. هذه المبادئ توجه كيف ستنمو المبادرة.",
-      "why.v1Title": "الأصالة والصدق",
-      "why.v1Desc": "نصف مَسار كما هي فعلاً — مبادرة قيد التأسيس تنمو بصدق خطوة بخطوة.",
-      "why.v2Title": "الشمولية",
-      "why.v2Desc": "الجميع مرحب بهم: أعمار وخلفيات ومهارات مختلفة، لكلٍّ منها ما يقدمه.",
-      "why.v3Title": "المبادرة",
-      "why.v3Desc": "الأفكار مرحب بها هنا — وتُدعم لتتحول إلى فعل نافع للمجتمع.",
-      "why.v4Title": "التعلم",
-      "why.v4Desc": "النمو الشخصي والفكري والعملي في قلب كل ما نخطط له.",
-      "why.v5Title": "التعاون",
-      "why.v5Desc": "نبني علاقات بنّاءة مع الأفراد والجمعيات والمؤسسات.",
-      "why.v6Title": "المسؤولية",
-      "why.v6Desc": "الثقة والشفافية توجه تعاملنا مع الناس والمعلومات وحاجات المجتمع.",
-
-      "involved.title": "شارك معنا",
-      "involved.desc": "سواء كنت فرداً يريد التعلم أو المساهمة، أو مؤسسة تبحث عن تعاون، ابدأ باختيار المسار الذي يناسبك.",
-      "involved.joinDesc": "قدّم وقتك ومهاراتك لمبادرة مجتمعية ناشئة — لا تحتاج خبرة للبدء، فقط رغبة في المساعدة.",
-      "involved.ideaDesc": "لديك فكرة قد تخدم المجتمع؟ أخبرنا بها وسنساعدك في صياغة الخطوة التالية معاً.",
-      "involved.partnerDesc": "للشركات والمؤسسات والجمعيات والمهنيين: استكشفوا الاستضافة أو التدريب أو الموارد أو مبادرة مشتركة مع مَسار.",
-      "involved.cta": "اختر هذا المسار",
 
       "programs.meta.title": "ماذا نفعل | مَسار — التعليم والتكنولوجيا والمجتمع والثقافة والشباب",
       "programs.meta.description": "المجالات الخمسة التي تُبنى حولها مَسار في ماوسة، معسكر — نيات وأمثلة على مبادرات قد نطوّرها، مقدمة بصدق لمبادرة في مرحلة التأسيس.",
@@ -709,7 +663,7 @@
   });
 
   /* Header state + active navigation */
-  const sectionIds = ["hero", "about", "focus", "why", "serve", "get-involved", "contact"];
+  const sectionIds = ["hero", "about", "focus", "serve", "contact"];
   const navLinks = Array.from(document.querySelectorAll(".nav-links a, .drawer-nav a, .discovery-nav a"));
   const discoveryNav = document.querySelector(".discovery-nav");
   let lastScrollY = window.scrollY;
