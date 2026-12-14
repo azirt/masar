@@ -13,22 +13,22 @@ Source spec: `spec/SPEC-masar-site-v1.md`
 ## Task List
 
 ### Phase 1 — الأساس والصفحات الأربع
-- [ ] Task 1: توحيد التنقل في `index.html` وإضافة أنماط الهيكل المشترك في `styles.css` ومفاتيح EN/AR في `script.js`.
-- [ ] Task 2: إنشاء `about.html` (القصة، من نحن، الرؤية/الرسالة/القيم، المرحلة).
-- [ ] Task 3: إنشاء `get-involved.html` (انضمام، تطوع، شراكة، دعم أفكار، قسم Partnership & Collaboration + زر).
-- [ ] Task 4: إنشاء `contact.html` بالاستمارة متعددة المسارات وتوجيه كل CTAs إليها.
+- [x] Task 1: توحيد التنقل في `index.html` وإضافة أنماط الهيكل المشترك في `styles.css` ومفاتيح EN/AR في `script.js`.
+- [x] Task 2: إنشاء `about.html` (القصة، من نحن، الرؤية/الرسالة/القيم، المرحلة).
+- [x] Task 3: إنشاء `get-involved.html` (انضمام، تطوع، شراكة، دعم أفكار، قسم Partnership & Collaboration + زر).
+- [x] Task 4: إنشاء `contact.html` بالاستمارة متعددة المسارات وتوجيه كل CTAs إليها.
 
 **Checkpoint:** الفحوص الثابتة تمر + التنقل يصل للصفحات الأربع.
 
 ### Phase 2 — الصفحات الداعمة
-- [ ] Task 5: `discover-programs.html` و `who-we-serve.html` و `partnership.html` و `faq.html` و `terms.html`.
-- [ ] Task 6: تحديث `what-we-do.html` و `privacy.html` و `404.html` لتتوافق مع التنقل الجديد.
+- [x] Task 5: `discover-programs.html` و `who-we-serve.html` و `partnership.html` و `faq.html` و `terms.html`.
+- [x] Task 6: تحديث `what-we-do.html` و `privacy.html` و `404.html` لتتوافق مع التنقل الجديد.
 
 **Checkpoint:** لا روابط ميتة ولا مفاتيح ترجمة ناقصة.
 
 ### Phase 3 — الجاهزية
-- [ ] Task 7: تحديث `sitemap.xml` و `robots.txt` و canonical/OG و `config.js` (ملاحظة النطاق) ومكان البيانات القانونية.
-- [ ] Task 8: فحص نهائي والتزام محلي على `redesign`.
+- [x] Task 7: تحديث `sitemap.xml` و `robots.txt` و canonical/OG و `config.js` (ملاحظة النطاق) ومكان البيانات القانونية.
+- [x] Task 8: فحص نهائي والتزام محلي على `redesign`.
 
 **Checkpoint:** كل success criteria محققة؛ لا دمج ولا رفع.
 
