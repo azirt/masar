@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#001BB7">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("masar-lang");
+        var param = new URLSearchParams(location.search).get("lang");
+        if (param !== "ar" && param !== "en") param = null;
+        var lang = param || saved || ((navigator.language || "").toLowerCase().indexOf("ar") === 0 ? "ar" : "en");
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      } catch (e) { }
+    })();
+  </script>
+  <meta name="description" content="Discover the five areas MASAR is being built around in Maoussa, Mascara — intentions and examples of initiatives we may develop in our founding phase.">
+  <meta name="robots" content="index, follow">
+  <title>Discover Programs | MASAR</title>
+  <link rel="canonical" href="https://azirt.github.io/masar/discover-programs.html">
+  <link rel="alternate" hreflang="en" href="https://azirt.github.io/masar/discover-programs.html?lang=en">
+  <link rel="alternate" hreflang="ar" href="https://azirt.github.io/masar/discover-programs.html?lang=ar">
+  <link rel="alternate" hreflang="x-default" href="https://azirt.github.io/masar/discover-programs.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MASAR">
+  <meta property="og:title" content="Discover Programs | MASAR">
+  <meta property="og:description" content="The five areas MASAR is building around — presented honestly for a founding-phase initiative.">
+  <meta property="og:url" content="https://azirt.github.io/masar/discover-programs.html">
+  <meta property="og:image" content="https://azirt.github.io/masar/assets/og-image.png">
+  <meta property="og:image:alt" content="MASAR — From Idea to Impact">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ar_DZ">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Discover Programs | MASAR">
+  <meta name="twitter:description" content="The five areas MASAR is building around — presented honestly for a founding-phase initiative.">
+  <meta name="twitter:image" content="https://azirt.github.io/masar/assets/og-image.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" href="assets/fonts/readex-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/ibm-plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body class="legal-page" data-page="discover-programs">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+  </svg>
+
+  <header class="legal-topbar">
+    <div class="container legal-topbar-inner">
+      <a class="brand" href="index.html" aria-label="MASAR — home">
+        <img class="brand-logo" src="assets/masar-logo-white.svg" alt="MASAR" width="150" height="58">
+      </a>
+      <div class="legal-actions">
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="العربية — Switch to Arabic">
+          <svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg>
+          <span data-i18n="nav.lang">العربية</span>
+        </button>
+        <a class="btn btn-white btn-sm" href="contact.html" data-i18n="nav.contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow eyebrow-blue" data-i18n="discover.kicker">Discover Programs</p>
+        <h1 data-i18n="discover.title">Programs we are building toward</h1>
+        <p class="section-desc" data-i18n="discover.desc">MASAR is in its founding phase, so nothing here is presented as a finished program. These are the five areas we are building around — and examples of initiatives we may develop as we grow.</p>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container page-grid">
+        <a class="info-card" href="what-we-do.html#education">
+          <h3 data-i18n="programs.p1.title">Education &amp; personal development</h3>
+          <p data-i18n="programs.p1.short">Workshops, mentoring and learning paths we aim to develop — building knowledge, confidence and practical skills for every age.</p>
+          <span class="tab-link"><span data-i18n="tab.link">Explore this area</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+        </a>
+        <a class="info-card" href="what-we-do.html#technology">
+          <h3 data-i18n="programs.p2.title">Technology &amp; innovation</h3>
+          <p data-i18n="programs.p2.short">Digital skills, AI literacy and online safety we plan to offer — helping people use technology with confidence, safety and creativity.</p>
+          <span class="tab-link"><span data-i18n="tab.link">Explore this area</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+        </a>
+        <a class="info-card" href="what-we-do.html#community">
+          <h3 data-i18n="programs.p3.title">Community engagement &amp; volunteering</h3>
+          <p data-i18n="programs.p3.short">Volunteering actions and community initiatives we aim to grow — bringing people together around local needs.</p>
+          <span class="tab-link"><span data-i18n="tab.link">Explore this area</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+        </a>
+        <a class="info-card" href="what-we-do.html#culture">
+          <h3 data-i18n="programs.p4.title">Culture &amp; creativity</h3>
+          <p data-i18n="programs.p4.short">Cultural activities and creative expression MASAR plans to nurture — celebrating local identity and opening doors for young talent.</p>
+          <span class="tab-link"><span data-i18n="tab.link">Explore this area</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+        </a>
+        <a class="info-card" href="what-we-do.html#youth">
+          <h3 data-i18n="programs.p5.title">Youth initiatives &amp; projects</h3>
+          <p data-i18n="programs.p5.short">Idea labs and small youth teams we are setting up — turning local needs into real projects, launched and sustained by young people.</p>
+          <span class="tab-link"><span data-i18n="tab.link">Explore this area</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="programs-cta">
+      <div class="container">
+        <div class="programs-cta-box" data-reveal>
+          <div>
+            <h2 data-i18n="programs.ctaTitle">Have an idea that fits one of these paths?</h2>
+            <p data-i18n="programs.ctaDesc">Tell us about it — we will help you shape the next step.</p>
+          </div>
+          <a class="btn btn-white" href="contact.html?path=initiative">
+            <span data-i18n="programs.ctaBtn">Start a conversation</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="legal-footer">
+    <div class="container legal-footer-inner">
+      <p>© <span id="year">2026</span> MASAR. <span data-i18n="footer.rights">All rights reserved.</span></p>
+      <nav class="footer-legal-links" aria-label="Legal">
+        <a href="privacy.html" data-i18n="form.privacy">Privacy Policy</a>
+        <a href="terms.html" data-i18n="footer.terms">Terms of Use</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

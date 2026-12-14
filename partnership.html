@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#001BB7">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("masar-lang");
+        var param = new URLSearchParams(location.search).get("lang");
+        if (param !== "ar" && param !== "en") param = null;
+        var lang = param || saved || ((navigator.language || "").toLowerCase().indexOf("ar") === 0 ? "ar" : "en");
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      } catch (e) { }
+    })();
+  </script>
+  <meta name="description" content="Partner with MASAR — collaboration with institutions, businesses, professionals and community initiatives in Maoussa, Mascara.">
+  <meta name="robots" content="index, follow">
+  <title>Partnership | MASAR</title>
+  <link rel="canonical" href="https://azirt.github.io/masar/partnership.html">
+  <link rel="alternate" hreflang="en" href="https://azirt.github.io/masar/partnership.html?lang=en">
+  <link rel="alternate" hreflang="ar" href="https://azirt.github.io/masar/partnership.html?lang=ar">
+  <link rel="alternate" hreflang="x-default" href="https://azirt.github.io/masar/partnership.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MASAR">
+  <meta property="og:title" content="Partnership | MASAR">
+  <meta property="og:description" content="We welcome collaboration with institutions, businesses, professionals, and community initiatives that share our vision of empowering youth and creating positive change.">
+  <meta property="og:url" content="https://azirt.github.io/masar/partnership.html">
+  <meta property="og:image" content="https://azirt.github.io/masar/assets/og-image.png">
+  <meta property="og:image:alt" content="MASAR — From Idea to Impact">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ar_DZ">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Partnership | MASAR">
+  <meta name="twitter:description" content="Explore partnership opportunities with MASAR.">
+  <meta name="twitter:image" content="https://azirt.github.io/masar/assets/og-image.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" href="assets/fonts/readex-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/ibm-plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body class="legal-page" data-page="partnership">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+  </svg>
+
+  <header class="legal-topbar">
+    <div class="container legal-topbar-inner">
+      <a class="brand" href="index.html" aria-label="MASAR — home">
+        <img class="brand-logo" src="assets/masar-logo-white.svg" alt="MASAR" width="150" height="58">
+      </a>
+      <div class="legal-actions">
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="العربية — Switch to Arabic">
+          <svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg>
+          <span data-i18n="nav.lang">العربية</span>
+        </button>
+        <a class="btn btn-white btn-sm" href="contact.html?path=partnership" data-i18n="involved.partnerCta">Request a partnership</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow eyebrow-blue" data-i18n="partnershipPage.kicker">Partnership</p>
+        <h1 data-i18n="partnershipPage.title">Partnership &amp; Collaboration</h1>
+        <p class="section-desc" data-i18n="partnershipPage.desc">We welcome collaboration with institutions, businesses, professionals, and community initiatives that share our vision of empowering youth and creating positive change.</p>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container split-head">
+        <div>
+          <h2 class="section-title section-title-start" data-i18n="partnershipPage.whoTitle">Who we work with</h2>
+          <p class="section-desc section-desc-start" data-i18n="partnershipPage.whoDesc">Companies, institutions, universities, associations, clubs and professionals who want to support a local youth initiative — or build something practical together.</p>
+        </div>
+        <div class="info-card">
+          <h3 data-i18n="partnershipPage.waysTitle">Ways to collaborate</h3>
+          <p data-i18n="partnershipPage.waysDesc">Support can take many forms. Start with whichever fits your organization, and we will shape the details together:</p>
+          <ul>
+            <li data-i18n="partner.space">Venue or equipment</li>
+            <li data-i18n="partner.funding">Sponsorship or funding</li>
+            <li data-i18n="partner.program">Co-designed program</li>
+            <li data-i18n="partner.other">Other</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container page-grid">
+        <article class="info-card">
+          <h3 data-i18n="partnershipPage.step1Title">1. Tell us about you</h3>
+          <p data-i18n="partnershipPage.step1Desc">Use the contact form and choose partnership. Tell us about your organization and the collaboration you have in mind.</p>
+        </article>
+        <article class="info-card">
+          <h3 data-i18n="partnershipPage.step2Title">2. We discuss the fit</h3>
+          <p data-i18n="partnershipPage.step2Desc">We reply and talk through needs, timing and what each side can genuinely offer. No inflated promises.</p>
+        </article>
+        <article class="info-card">
+          <h3 data-i18n="partnershipPage.step3Title">3. Shape the next step</h3>
+          <p data-i18n="partnershipPage.step3Desc">If there is a fit, we agree on a small, clear next step — a workshop, a space, a shared initiative — and build from there.</p>
+        </article>
+        <article class="info-card">
+          <h3 data-i18n="involved.supportTitle">Support an initiative</h3>
+          <p data-i18n="involved.supportDesc">Support can be a space, equipment, expertise, mentoring, or helping an idea reach the people who need it.</p>
+          <div class="inline-cta"><a class="btn btn-primary btn-sm" href="contact.html?path=partnership"><span data-i18n="involved.partnerCta">Request a partnership</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="legal-footer">
+    <div class="container legal-footer-inner">
+      <p>© <span id="year">2026</span> MASAR. <span data-i18n="footer.rights">All rights reserved.</span></p>
+      <nav class="footer-legal-links" aria-label="Legal">
+        <a href="privacy.html" data-i18n="form.privacy">Privacy Policy</a>
+        <a href="terms.html" data-i18n="footer.terms">Terms of Use</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

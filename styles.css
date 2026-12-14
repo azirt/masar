@@ -2404,6 +2404,10 @@ html[dir="rtl"] .pulse-dot {
 .muted-band{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .split-head{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:end;margin-bottom:28px}
 .form-shell{max-width:860px}
+a.info-card{display:block;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
+a.info-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lift)}
+a.info-card .tab-link{margin-top:10px}
+.faq-standalone{max-width:860px}
 @media (max-width:900px){.cta-cards,.page-grid,.split-head{grid-template-columns:1fr}}
 
 /* ---------------- Responsive ---------------- */

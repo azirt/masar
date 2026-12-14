@@ -16,7 +16,8 @@ window.MASAR_CONFIG = {
   /* Contact form endpoint (Formspree) */
   formEndpoint: "https://formspree.io/f/maejwoze",
 
-  /* Public site URL — keep in sync with canonical/OG tags, sitemap.xml and robots.txt */
+  /* Public site URL — keep in sync with canonical/OG tags, sitemap.xml and robots.txt.
+     Temporary GitHub Pages URL until the official short domain is available; then update every canonical/OG/sitemap/robots reference together. */
   siteUrl: "https://azirt.github.io/masar/",
 
   /* Leave empty until the official number is available — the button stays hidden. */
