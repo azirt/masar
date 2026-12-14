@@ -41,9 +41,8 @@
       "hero.card3Title": "A project that stays",
       "hero.journeyFooter": "From Idea to Impact — every time.",
 
-      "work.eyebrow": "ABOUT MASAR",
-      "about.title": "People, ideas and skills — becoming initiatives that last.",
-      "about.text": "MASAR is not only a technology hub. Education, technology, community, culture and youth initiatives are connected paths — and every person can learn, contribute and build.",
+      "about.title": "About MASAR",
+      "about.text": "People, ideas and skills are becoming initiatives that last. MASAR is not only a technology hub: education, technology, community, culture and youth initiatives are connected paths, and every person can learn, contribute and build.",
       "about.story": "MASAR's story starts now, in its founding phase. A group of young people in Maoussa is building an initiative that brings education, technology, community, culture and youth projects under one roof — and opening its doors to everyone who wants to learn or contribute as the first initiatives take shape.",
       "about.visionTitle": "Our vision",
       "about.visionDesc": "A connected local community where people of all ages learn, create and turn ideas into lasting impact.",
@@ -51,8 +50,7 @@
       "about.missionDesc": "To bring people, ideas and skills together — and help them become meaningful initiatives that serve Maoussa and beyond.",
       "about.stageTitle": "Where we are now",
       "about.stageDesc": "MASAR is in its founding phase: defining its first initiatives, welcoming volunteers and exploring partnerships. What you see here is the beginning, honestly presented.",
-      "focus.eyebrow": "AREAS OF WORK",
-      "focus.title": "Five connected areas of work.",
+      "focus.title": "Areas of work",
       "focus.desc": "These are the areas MASAR is being built around. Each one describes intentions and examples of initiatives we may develop as the founding phase grows — not a list of finished programs.",
 
       "tabs.aria": "Areas of work",
@@ -94,8 +92,7 @@
       "programs.p5.t2": "Project teams",
       "programs.p5.t3": "Local impact",
 
-      "serve.eyebrow": "WHO WE AIM TO SERVE",
-      "serve.title": "Made for the whole community.",
+      "serve.title": "Who we aim to serve",
       "serve.desc": "MASAR is still in its founding phase, so these are the people our future initiatives aim to engage — depending on the initiative, different groups may be involved in different ways.",
       "serve.kids": "Children & teens",
       "serve.youth": "Youth & students",
@@ -104,8 +101,7 @@
       "serve.aria": "Who we aim to serve",
       "serve.link": "Ways to take part",
 
-      "why.eyebrow": "WHY MASAR",
-      "why.title": "Built on simple principles.",
+      "why.title": "Why MASAR",
       "why.desc": "MASAR exists to give local people a place to learn, contribute and build together. These principles guide how the initiative will grow.",
       "why.v1Title": "Authenticity",
       "why.v1Desc": "We describe where MASAR really is — a founding initiative, growing honestly step by step.",
@@ -120,8 +116,7 @@
       "why.v6Title": "Responsibility",
       "why.v6Desc": "Trust and transparency guide how we handle people, information and community needs.",
 
-      "involved.eyebrow": "GET INVOLVED",
-      "involved.title": "There is a place for you.",
+      "involved.title": "Get involved",
       "involved.desc": "Whether you are an individual who wants to learn or contribute, or an organization looking to collaborate, start by choosing the path that fits you.",
       "involved.joinDesc": "Give your time and skills to a growing community initiative — no experience needed to start, just the willingness to help.",
       "involved.ideaDesc": "Have an idea that could serve the community? Bring it to us and we will help shape the next step together.",
@@ -131,8 +126,7 @@
       "programs.meta.title": "What We Do | MASAR — Education, Technology, Community, Culture & Youth",
       "programs.meta.description": "The five areas MASAR is being built around in Maoussa, Mascara — intentions and examples of initiatives we may develop, presented honestly for a founding-phase initiative.",
       "programs.back": "Back to home",
-      "programs.eyebrow": "WHAT WE DO",
-      "programs.title": "What we do, in detail.",
+      "programs.title": "What we do",
       "programs.desc": "Five connected areas, one purpose: turning local ideas into skills, initiatives and impact that last — presented as the founding plans they are.",
       "programs.details": "Examples we may develop",
       "programs.audiences": "WHO WE AIM TO SERVE",
@@ -170,8 +164,7 @@
       "programs.ctaDesc": "Tell us about it — we will help you shape the next step.",
       "programs.ctaBtn": "Start a conversation",
 
-      "faq.eyebrow": "FAQ",
-      "faq.title": "Questions, answered.",
+      "faq.title": "Frequently asked questions",
       "faq.desc": "Everything you need to know before proposing an idea, joining the team, or partnering with MASAR.",
       "faq.q1": "Who can join MASAR?",
       "faq.a1": "MASAR is open to youth, students, professionals and volunteers who want to learn or contribute. Many future activities will also be designed for children, families and seniors.",
@@ -184,8 +177,7 @@
       "faq.q7": "How is my personal data handled?",
       "faq.a7": "We only use the details you send to reply to your request and organize our activities. We never sell or share them for marketing. Read our Privacy Policy for the full details and your rights.",
 
-      "contact.eyebrow": "CONTACT US",
-      "contact.title": "Where will your idea begin?",
+      "contact.title": "Contact us",
       "contact.desc": "Pick the path that fits you. Tell us a little about yourself, and we'll take it from there.",
       "contact.location": "Maoussa, Mascara Province, Algeria",
 
@@ -285,9 +277,8 @@
       "hero.card3Title": "مشروع يبقى",
       "hero.journeyFooter": "من الفكرة إلى الأثر — في كل مرة.",
 
-      "work.eyebrow": "عن مَسار",
-      "about.title": "الناس والأفكار والمهارات — تتحول إلى مبادرات تدوم.",
-      "about.text": "مَسار ليست مركزاً تقنياً فقط؛ فالتعليم والتكنولوجيا والمجتمع والثقافة ومبادرات الشباب مسارات متصلة، ولكل شخص فيها مكان للتعلم والمساهمة والبناء.",
+      "about.title": "عن مَسار",
+      "about.text": "الناس والأفكار والمهارات تتحول إلى مبادرات تدوم. مَسار ليست مركزاً تقنياً فقط؛ فالتعليم والتكنولوجيا والمجتمع والثقافة ومبادرات الشباب مسارات متصلة، ولكل شخص فيها مكان للتعلم والمساهمة والبناء.",
       "about.story": "تبدأ قصة مَسار الآن، في مرحلة تأسيسها. مجموعة من الشباب في ماوسة يبنون مبادرة تجمع التعليم والتكنولوجيا والمجتمع والثقافة ومشاريع الشباب تحت سقف واحد — وتفتح أبوابها لكل من يريد التعلم أو المساهمة مع نضوج المبادرات الأولى.",
       "about.visionTitle": "رؤيتنا",
       "about.visionDesc": "مجتمع محلي متصل، حيث يتعلم الناس من كل الأعمار ويبدعون ويحوّلون الأفكار إلى أثر يدوم.",
@@ -295,8 +286,7 @@
       "about.missionDesc": "أن نجمع الناس والأفكار والمهارات — ونساعدها على أن تصبح مبادرات ذات معنى تخدم ماوسة وما حولها.",
       "about.stageTitle": "أين نحن الآن",
       "about.stageDesc": "مَسار في مرحلة التأسيس: نحدد مبادراتنا الأولى، ونرحب بالمتطوعين، ونستكشف الشراكات. ما تراه هنا هو البداية، بصدق ووضوح.",
-      "focus.eyebrow": "مجالات العمل",
-      "focus.title": "خمسة مجالات متصلة.",
+      "focus.title": "مجالات العمل",
       "focus.desc": "هذه المجالات التي تُبنى حولها مَسار. كل مجال يصف نية وأمثلة على مبادرات قد نطوّرها مع نمو مرحلة التأسيس — وليست قائمة برامج منجزة.",
 
       "tabs.aria": "مجالات العمل",
@@ -338,8 +328,7 @@
       "programs.p5.t2": "فرق المشاريع",
       "programs.p5.t3": "أثر محلي",
 
-      "serve.eyebrow": "من نسعى إلى خدمتهم",
-      "serve.title": "صُنعت لكل المجتمع.",
+      "serve.title": "من نسعى إلى خدمتهم",
       "serve.desc": "ما تزال مَسار في مرحلة التأسيس، وهؤلاء هم الأشخاص الذين تهدف مبادراتنا المستقبلية إلى إشراكهم — فحسب نوع المبادرة قد تُشرك مجموعات مختلفة بطرق مختلفة.",
       "serve.kids": "الأطفال والمراهقون",
       "serve.youth": "الشباب والطلاب",
@@ -348,8 +337,7 @@
       "serve.aria": "من نسعى إلى خدمتهم",
       "serve.link": "طرق المشاركة",
 
-      "why.eyebrow": "لماذا مَسار",
-      "why.title": "مبادئ بسيطة تحكمنا.",
+      "why.title": "لماذا مَسار",
       "why.desc": "وُجدت مَسار لتمنح أهل المنطقة مكاناً للتعلم والمساهمة والبناء معاً. هذه المبادئ توجه كيف ستنمو المبادرة.",
       "why.v1Title": "الأصالة والصدق",
       "why.v1Desc": "نصف مَسار كما هي فعلاً — مبادرة قيد التأسيس تنمو بصدق خطوة بخطوة.",
@@ -364,8 +352,7 @@
       "why.v6Title": "المسؤولية",
       "why.v6Desc": "الثقة والشفافية توجه تعاملنا مع الناس والمعلومات وحاجات المجتمع.",
 
-      "involved.eyebrow": "شارك معنا",
-      "involved.title": "لك مكان هنا.",
+      "involved.title": "شارك معنا",
       "involved.desc": "سواء كنت فرداً يريد التعلم أو المساهمة، أو مؤسسة تبحث عن تعاون، ابدأ باختيار المسار الذي يناسبك.",
       "involved.joinDesc": "قدّم وقتك ومهاراتك لمبادرة مجتمعية ناشئة — لا تحتاج خبرة للبدء، فقط رغبة في المساعدة.",
       "involved.ideaDesc": "لديك فكرة قد تخدم المجتمع؟ أخبرنا بها وسنساعدك في صياغة الخطوة التالية معاً.",
@@ -375,8 +362,7 @@
       "programs.meta.title": "ماذا نفعل | مَسار — التعليم والتكنولوجيا والمجتمع والثقافة والشباب",
       "programs.meta.description": "المجالات الخمسة التي تُبنى حولها مَسار في ماوسة، معسكر — نيات وأمثلة على مبادرات قد نطوّرها، مقدمة بصدق لمبادرة في مرحلة التأسيس.",
       "programs.back": "العودة إلى الرئيسية",
-      "programs.eyebrow": "ماذا نفعل",
-      "programs.title": "ماذا نفعل، بالتفصيل.",
+      "programs.title": "ماذا نفعل",
       "programs.desc": "خمسة مجالات متصلة وغاية واحدة: تحويل الأفكار المحلية إلى مهارات ومبادرات وأثر يدوم — مقدمة كما هي: خطط قيد التأسيس.",
       "programs.details": "أمثلة قد نطوّرها",
       "programs.audiences": "من نسعى إلى خدمتهم",
@@ -414,8 +400,7 @@
       "programs.ctaDesc": "أخبرنا عنها — وسنساعدك في تحديد الخطوة التالية.",
       "programs.ctaBtn": "ابدأ الحديث",
 
-      "faq.eyebrow": "الأسئلة الشائعة",
-      "faq.title": "إجابات عن أسئلتكم.",
+      "faq.title": "الأسئلة الشائعة",
       "faq.desc": "كل ما تحتاج معرفته قبل اقتراح فكرة، أو الانضمام إلى الفريق، أو التعاون مع مَسار.",
       "faq.q1": "من يمكنه الانضمام إلى مَسار؟",
       "faq.a1": "مَسار مفتوح للشباب والطلبة والمهنيين والمتطوعين الذين يرغبون في التعلّم أو المساهمة. وكثير من الأنشطة المستقبلية ستكون مصمّمة أيضاً للأطفال والعائلات وكبار السن.",
@@ -428,8 +413,7 @@
       "faq.q7": "كيف تُعالَج بياناتي الشخصية؟",
       "faq.a7": "نستخدم البيانات التي ترسلها فقط للرد على طلبك وتنظيم أنشطتنا. لا نبيعها ولا نشاركها لأغراض تسويقية. راجع سياسة الخصوصية لمعرفة التفاصيل الكاملة وحقوقك.",
 
-      "contact.eyebrow": "تواصل معنا",
-      "contact.title": "من أين تبدأ فكرتك؟",
+      "contact.title": "تواصل معنا",
       "contact.desc": "اختر المسار الذي يناسبك، أخبرنا قليلاً عنك، وسنكمل الطريق معاً.",
       "contact.location": "ماوسة، ولاية معسكر، الجزائر",
 
