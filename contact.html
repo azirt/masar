@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#001BB7">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("masar-lang");
+        var param = new URLSearchParams(location.search).get("lang");
+        if (param !== "ar" && param !== "en") param = null;
+        var lang = param || saved || ((navigator.language || "").toLowerCase().indexOf("ar") === 0 ? "ar" : "en");
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+      } catch (e) { }
+    })();
+  </script>
+  <meta name="description" content="Contact MASAR — propose an initiative, volunteer, request a partnership, or send a general inquiry.">
+  <meta name="robots" content="index, follow">
+  <title>Contact | MASAR</title>
+  <link rel="canonical" href="https://azirt.github.io/masar/contact.html">
+  <link rel="alternate" hreflang="en" href="https://azirt.github.io/masar/contact.html?lang=en">
+  <link rel="alternate" hreflang="ar" href="https://azirt.github.io/masar/contact.html?lang=ar">
+  <link rel="alternate" hreflang="x-default" href="https://azirt.github.io/masar/contact.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MASAR">
+  <meta property="og:title" content="Contact MASAR">
+  <meta property="og:description" content="Propose an initiative, volunteer, request a partnership, or send a general inquiry.">
+  <meta property="og:url" content="https://azirt.github.io/masar/contact.html">
+  <meta property="og:image" content="https://azirt.github.io/masar/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" href="assets/fonts/readex-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/ibm-plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body class="legal-page" data-page="contact">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <symbol id="i-lightbulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M8.5 14.5a6 6 0 1 1 7 0c-.9.7-1.5 1.7-1.5 2.9v.6h-4v-.6c0-1.2-.6-2.2-1.5-2.9Z"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.4 5.6a5 5 0 0 0-7.1 0L12 6.9l-1.3-1.3a5 5 0 0 0-7.1 7.1L12 21l8.4-8.3a5 5 0 0 0 0-7.1Z"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/><circle cx="12" cy="12" r="3.2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v5h4v-5h3l1-4h-4V8a1 1 0 0 1 1-1Z"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></symbol>
+  </svg>
+  <header class="legal-topbar">
+    <div class="container legal-topbar-inner">
+      <a class="brand" href="index.html" aria-label="MASAR — home">
+        <img class="brand-logo" src="assets/masar-logo-white.svg" alt="MASAR" width="150" height="58">
+      </a>
+      <div class="legal-actions">
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="العربية — Switch to Arabic">
+          <svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg>
+          <span data-i18n="nav.lang">العربية</span>
+        </button>
+        <a class="btn btn-white btn-sm" href="get-involved.html" data-i18n="nav.involved">Get Involved</a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow eyebrow-blue" data-i18n="contact.kicker">Contact MASAR</p>
+        <h1 data-i18n="contact.title">Let's start a conversation</h1>
+        <p class="section-desc" data-i18n="contact.desc">Pick the path that fits you. Tell us a little about yourself, and we'll take it from there.</p>
+        <div class="inline-cta">
+          <span class="contact-location"><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg><span data-i18n="contact.location">Maoussa, Mascara Province, Algeria</span></span>
+          <a class="contact-email" data-email href="mailto:" hidden><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg><span data-email-text>masar.orga@gmail.com</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container form-shell">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-head">
+            <h3 data-i18n="form.title">Choose your path</h3>
+            <p data-i18n="form.subtitle">One form, four ways to get involved.</p>
+          </div>
+          <div class="hp-field" aria-hidden="true">
+            <label for="website">Leave this field empty</label>
+            <input id="website" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <fieldset class="path-field">
+            <legend data-i18n="form.pathLabel">I want to...</legend>
+            <div class="path-options">
+              <label class="path-option"><input type="radio" name="path" value="initiative" required><span class="path-content"><svg class="icon" aria-hidden="true"><use href="#i-lightbulb"></use></svg><span data-i18n="form.opt2">Propose an initiative</span></span></label>
+              <label class="path-option"><input type="radio" name="path" value="team" required><span class="path-content"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg><span data-i18n="form.opt3">Join / Volunteer</span></span></label>
+              <label class="path-option"><input type="radio" name="path" value="partnership" required><span class="path-content"><svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg><span data-i18n="form.opt4">Request a partnership</span></span></label>
+              <label class="path-option"><input type="radio" name="path" value="general" required><span class="path-content"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg><span data-i18n="form.opt5">General inquiry</span></span></label>
+            </div>
+            <p class="field-error" id="pathError" data-i18n="form.errorPath" hidden>Please choose a path first.</p>
+          </fieldset>
+          <div class="form-row">
+            <div class="field"><label for="fullName" data-i18n="form.name">Full name</label><input id="fullName" name="name" type="text" autocomplete="name" required data-i18n-placeholder="form.namePh" placeholder="Your name"></div>
+            <div class="field"><label for="email" data-i18n="form.email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required data-i18n-placeholder="form.emailPh" placeholder="you@example.com"></div>
+          </div>
+          <div class="field"><label for="phone"><span data-i18n="form.phone">Phone</span> <span class="optional" data-i18n="form.optional">(optional)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" data-i18n-placeholder="form.phonePh" placeholder="+213 ..."></div>
+          <div class="path-fields" data-path-fields="initiative" hidden>
+            <div class="field"><label for="ideaTitle" data-i18n="form.ideaTitle">Idea title</label><input id="ideaTitle" name="ideaTitle" type="text" required data-i18n-placeholder="form.ideaTitlePh" placeholder="A short name for your idea"></div>
+            <div class="field"><label for="audience" data-i18n="form.audience">Target audience</label><select id="audience" name="audience" required><option value="" data-i18n="form.audience">Target audience</option><option value="kids" data-i18n="audience.kids">Children</option><option value="youth" data-i18n="audience.youth">Youth &amp; students</option><option value="families" data-i18n="audience.families">Families</option><option value="seniors" data-i18n="audience.seniors">Seniors</option><option value="all" data-i18n="audience.all">Everyone</option></select></div>
+          </div>
+          <div class="path-fields" data-path-fields="team" hidden>
+            <div class="form-row">
+              <div class="field"><label for="skills" data-i18n="form.skills">Skills or areas you'd like to help with</label><input id="skills" name="skills" type="text" data-i18n-placeholder="form.skillsPh" placeholder="Design, media, teaching, logistics..."></div>
+              <div class="field"><label for="availability" data-i18n="form.availability">Availability</label><select id="availability" name="availability"><option value="" data-i18n="form.availability">Availability</option><option value="weekends" data-i18n="avail.weekends">Weekends</option><option value="weekdays" data-i18n="avail.weekdays">Weekdays</option><option value="flexible" data-i18n="avail.flexible">Flexible</option></select></div>
+            </div>
+          </div>
+          <div class="path-fields" data-path-fields="partnership" hidden>
+            <div class="form-row">
+              <div class="field"><label for="organization" data-i18n="form.org">Organization name</label><input id="organization" name="organization" type="text" required data-i18n-placeholder="form.orgPh" placeholder="Your organization"></div>
+              <div class="field"><label for="partnerType" data-i18n="form.partnerType">Partnership type</label><select id="partnerType" name="partnerType" required><option value="" data-i18n="form.partnerType">Partnership type</option><option value="space" data-i18n="partner.space">Venue or equipment</option><option value="funding" data-i18n="partner.funding">Sponsorship or funding</option><option value="program" data-i18n="partner.program">Co-designed program</option><option value="other" data-i18n="partner.other">Other</option></select></div>
+            </div>
+          </div>
+          <div class="field"><label for="message" data-i18n="form.message">Tell us more</label><textarea id="message" name="message" rows="4" required data-i18n-placeholder="form.messagePh" placeholder="Your idea, skills, or what you'd like to build together..."></textarea></div>
+          <button class="btn btn-primary btn-block" type="submit"><span id="submitLabel" data-i18n="form.submit">Send my request</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+          <p class="form-note"><span data-i18n="form.note">By sending, you agree that MASAR may contact you about your request. We never share your details.</span> <a class="form-note-link" href="privacy.html" data-i18n="form.privacy">Privacy Policy</a></p>
+          <div class="form-success" id="formSuccess" role="status" hidden><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span data-i18n="form.success">Thank you — your request was sent. Our team will be in touch soon.</span></div>
+          <div class="form-error" id="formError" role="alert" hidden><span data-i18n="form.error">Something went wrong. Please try again.</span></div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="legal-footer">
+    <div class="container legal-footer-inner">
+      <p>© <span id="year">2026</span> MASAR. <span data-i18n="footer.rights">All rights reserved.</span></p>
+      <nav class="footer-legal-links" aria-label="Legal">
+        <a href="privacy.html" data-i18n="form.privacy">Privacy Policy</a>
+        <a href="terms.html" data-i18n="footer.terms">Terms of Use</a>
+        <a href="index.html" data-i18n="nav.home">Home</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

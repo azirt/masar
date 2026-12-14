@@ -14,8 +14,48 @@
       "nav.about": "About MASAR",
       "nav.what": "What we do",
       "nav.faq": "FAQ",
+      "nav.involved": "Get Involved",
+      "nav.partner": "Partnership",
       "nav.contact": "Contact",
       "nav.join": "Join Us",
+      "footer.terms": "Terms of Use",
+      "home.ctaTitle": "Take part in MASAR",
+      "home.ctaDesc": "MASAR is in its founding phase. Whether you want to learn, volunteer, propose an idea, or partner as an institution or business, there is a place for you.",
+      "home.ctaInvolved": "Join, volunteer, share an idea, or explore partnership opportunities.",
+      "home.ctaContact": "Send a message through our form and we will get back to you.",
+      "home.ctaLink": "Learn more",
+      "home.ctaLink2": "Open contact form",
+      "home.legalNote": "Official registration details will be added here once available.",
+      "contact.kicker": "Contact MASAR",
+      "about.kicker": "About MASAR",
+      "about.heroDesc": "MASAR is a youth-driven community initiative from Maoussa, Mascara — built to connect people, ideas and skills in a way that serves real community needs.",
+      "about.storyTitle": "Our story",
+      "about.believeTitle": "What we believe",
+      "about.believeDesc": "Good ideas deserve a clear path. When people learn together, share skills and act with sincerity, small local efforts can create lasting impact.",
+      "about.valuesTitle": "Our values",
+      "about.valuesDesc": "Sincerity, learning, collaboration, initiative and responsibility guide how we work and how we grow.",
+      "about.areasTitle": "The areas we are building around",
+      "about.areasDesc": "Education and capacity building, technology and innovation, community and volunteering, culture and creativity, and youth initiatives and projects.",
+      "about.areasCta": "Explore what we do",
+      "involved.kicker": "Get Involved",
+      "involved.title": "Be part of the path",
+      "involved.desc": "MASAR is being built with people, not just for them. Choose the way that fits you — as an individual, a professional, or an organization.",
+      "involved.joinTitle": "Join / Volunteer",
+      "involved.joinDesc": "Give your time and skills to a growing community initiative — no experience needed to start, just the willingness to help.",
+      "involved.joinCta": "Join the community",
+      "involved.ideaTitle": "Propose an idea",
+      "involved.ideaDesc": "Have an idea that could serve the community? Bring it to us and we will help shape the next step together.",
+      "involved.ideaCta": "Propose an idea",
+      "involved.supportTitle": "Support an initiative",
+      "involved.supportDesc": "Support can be a space, equipment, expertise, mentoring, or helping an idea reach the people who need it.",
+      "involved.supportCta": "Offer support",
+      "involved.partnerTitle": "Partner with MASAR",
+      "involved.partnerDesc": "For companies, institutions, associations and professionals: explore hosting, training, resources or a joint initiative with MASAR.",
+      "involved.partnerCta": "Request a partnership",
+      "involved.collabKicker": "Partnership & Collaboration",
+      "involved.collabTitle": "Work with MASAR",
+      "involved.collabDesc": "We welcome collaboration with institutions, businesses, professionals, and community initiatives that share our vision of empowering youth and creating positive change.",
+      "involved.collabCta": "Explore Partnership Opportunities",
       "nav.lang": "العربية",
       "nav.primaryAria": "Primary navigation",
       "nav.mobileAria": "Mobile navigation",
@@ -227,8 +267,48 @@
       "nav.about": "عن مَسار",
       "nav.what": "ماذا نفعل",
       "nav.faq": "الأسئلة الشائعة",
+      "nav.involved": "شارك معنا",
+      "nav.partner": "الشراكة",
       "nav.contact": "تواصل معنا",
       "nav.join": "انضم إلينا",
+      "footer.terms": "شروط الاستخدام",
+      "home.ctaTitle": "كن جزءاً من مَسار",
+      "home.ctaDesc": "مَسار في مرحلة التأسيس. سواء أردت التعلم أو التطوع أو طرح فكرة أو الشراكة كمؤسسة أو شركة، فهناك مكان لك.",
+      "home.ctaInvolved": "انضم أو تطوّع أو شارك فكرة أو استكشف فرص الشراكة.",
+      "home.ctaContact": "أرسل رسالة عبر الاستمارة وسنرد عليك.",
+      "home.ctaLink": "اعرف المزيد",
+      "home.ctaLink2": "افتح استمارة التواصل",
+      "home.legalNote": "ستُضاف بيانات التسجيل الرسمية هنا فور توفّرها.",
+      "contact.kicker": "تواصل مع مَسار",
+      "about.kicker": "عن مَسار",
+      "about.heroDesc": "مَسار مبادرة مجتمعية يقودها الشباب من ماوسة، معسكر — بُنيت لتجمع الناس والأفكار والمهارات في خدمة حاجات المجتمع الحقيقية.",
+      "about.storyTitle": "قصتنا",
+      "about.believeTitle": "ما نؤمن به",
+      "about.believeDesc": "الأفكار الجيدة تستحق مساراً واضحاً. حين يتعلم الناس معاً ويتشاركون المهارات ويتحركون بإخلاص، يمكن للجهود المحلية الصغيرة أن تترك أثراً دائماً.",
+      "about.valuesTitle": "قيمنا",
+      "about.valuesDesc": "الإخلاص والتعلم والتعاون والمبادرة والمسؤولية هي ما يوجّه عملنا ونمونا.",
+      "about.areasTitle": "المجالات التي نبني عليها",
+      "about.areasDesc": "التعليم وتنمية القدرات، التكنولوجيا والابتكار، المجتمع والعمل التطوعي، الثقافة والإبداع، ومبادرات ومشاريع الشباب.",
+      "about.areasCta": "استكشف ماذا نفعل",
+      "involved.kicker": "شارك معنا",
+      "involved.title": "كن جزءاً من المسار",
+      "involved.desc": "تُبنى مَسار مع الناس لا من أجلهم فقط. اختر الطريقة التي تناسبك — كفرد أو مختص أو مؤسسة.",
+      "involved.joinTitle": "انضم / تطوّع",
+      "involved.joinDesc": "قدّم وقتك ومهاراتك لمبادرة مجتمعية ناشئة — لا تحتاج خبرة للبدء، فقط رغبة في المساعدة.",
+      "involved.joinCta": "انضم إلى المجتمع",
+      "involved.ideaTitle": "اقترح فكرة",
+      "involved.ideaDesc": "لديك فكرة قد تخدم المجتمع؟ شاركها معنا وسنساعدك في صياغة الخطوة التالية معاً.",
+      "involved.ideaCta": "اقترح فكرة",
+      "involved.supportTitle": "ادعم مبادرة",
+      "involved.supportDesc": "يمكن أن يكون الدعم مكاناً أو معدات أو خبرة أو إرشاداً أو مساعدةً لفكرة كي تصل إلى من يحتاجها.",
+      "involved.supportCta": "قدّم دعماً",
+      "involved.partnerTitle": "شارك مَسار شراكة",
+      "involved.partnerDesc": "للشركات والمؤسسات والجمعيات والمهنيين: استكشفوا الاستضافة أو التدريب أو الموارد أو مبادرة مشتركة مع مَسار.",
+      "involved.partnerCta": "اطلب شراكة",
+      "involved.collabKicker": "الشراكة والتعاون",
+      "involved.collabTitle": "اعمل مع مَسار",
+      "involved.collabDesc": "نرحب بالتعاون مع المؤسسات والشركات والمهنيين والمبادرات المجتمعية التي تشاركنا رؤية تمكين الشباب وصناعة تغيير إيجابي.",
+      "involved.collabCta": "استكشف فرص الشراكة",
       "nav.lang": "English",
       "nav.primaryAria": "التنقل الرئيسي",
       "nav.mobileAria": "تنقل الهاتف",
@@ -686,9 +766,13 @@
       if (section && section.getBoundingClientRect().top <= 150) current = id;
     });
 
+    const page = (location.pathname.split("/").pop() || "index.html").toLowerCase();
     navLinks.forEach(function (link) {
       if (link.classList.contains("btn") || link.dataset.selectPath) return;
-      const active = link.getAttribute("href") === "#" + current;
+      const href = link.getAttribute("href") || "";
+      const hashActive = href === "#" + current && current !== "";
+      const pageActive = href.toLowerCase() === page;
+      const active = hashActive || (!current && pageActive);
       link.classList.toggle("active", active);
       if (active) link.setAttribute("aria-current", "location");
       else link.removeAttribute("aria-current");
@@ -701,16 +785,19 @@
     updateOnScroll();
   });
 
-  /* CTA links preselect the matching form path */
+  /* CTA links / URL preselect the matching form path */
+  function selectPath(value) {
+    if (!contactForm) return;
+    const input = contactForm.querySelector('input[name="path"][value="' + value + '"]');
+    if (input) { input.checked = true; updatePathFields(); }
+  }
   document.querySelectorAll("[data-select-path]").forEach(function (trigger) {
-    trigger.addEventListener("click", function () {
-      const input = contactForm && contactForm.querySelector('input[name="path"][value="' + trigger.dataset.selectPath + '"]');
-      if (input) {
-        input.checked = true;
-        updatePathFields();
-      }
-    });
+    trigger.addEventListener("click", function () { selectPath(trigger.dataset.selectPath); });
   });
+  try {
+    const qp = new URLSearchParams(window.location.search).get("path");
+    if (qp) selectPath(qp);
+  } catch (e) { /* ignore */ }
 
   /* Contact form */
   function currentDict() {

@@ -111,17 +111,18 @@
 
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="#top" aria-label="MASAR — home">
+      <a class="brand" href="index.html" aria-label="MASAR — home">
         <img class="brand-logo" src="assets/masar-logo-white.svg" alt="MASAR" width="150" height="58">
         <span class="brand-divider" aria-hidden="true"></span>
         <span class="brand-tagline" data-i18n="common.tagline">From Idea to Impact</span>
       </a>
 
       <nav class="nav-links" id="primary-nav" aria-label="Primary navigation" data-i18n-aria="nav.primaryAria">
-        <a href="#hero" data-i18n="nav.home">Home</a>
-        <a href="#about" data-i18n="nav.about">About MASAR</a>
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="about.html" data-i18n="nav.about">About MASAR</a>
         <a href="what-we-do.html" data-i18n="nav.what">What We Do</a>
-        <a href="#contact" data-i18n="nav.contact">Contact</a>
+        <a href="get-involved.html" data-i18n="nav.involved">Get Involved</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
       </nav>
 
       <div class="nav-actions">
@@ -145,10 +146,11 @@
     </span>
     <nav class="discovery-nav" aria-label="Page sections" data-i18n-aria="rail.navAria">
       <span class="discovery-progress" aria-hidden="true"><span class="discovery-progress-fill"></span><span class="discovery-arrow"><svg class="icon"><use href="#i-arrow"></use></svg></span></span>
-      <a href="#hero"><span class="discover-dot" aria-hidden="true"></span><span class="discover-text" data-i18n="nav.home">Home</span></a>
-      <a href="#about"><span class="discover-dot" aria-hidden="true"></span><span class="discover-text" data-i18n="nav.about">About MASAR</span></a>
+      <a href="index.html"><span class="discover-dot" aria-hidden="true"></span><span class="discover-text" data-i18n="nav.home">Home</span></a>
+      <a href="about.html"><span class="discover-dot" aria-hidden="true"></span><span class="discover-text" data-i18n="nav.about">About MASAR</span></a>
       <a href="what-we-do.html"><span class="discover-dot" aria-hidden="true"></span><span class="discover-text" data-i18n="nav.what">What We Do</span></a>
-      <a href="#contact"><span class="discover-dot" aria-hidden="true"></span><span class="discover-text" data-i18n="nav.contact">Contact</span></a>
+      <a href="get-involved.html"><span class="discover-dot" aria-hidden="true"></span><span class="discover-text" data-i18n="nav.involved">Get Involved</span></a>
+      <a href="contact.html"><span class="discover-dot" aria-hidden="true"></span><span class="discover-text" data-i18n="nav.contact">Contact</span></a>
     </nav>
   </aside>
 
@@ -157,7 +159,7 @@
   <!-- Side drawer: the same discovery menu on phones and tablets -->
   <aside class="side-drawer" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Discover MASAR" data-i18n-aria="drawer.aria" hidden>
     <div class="drawer-head">
-      <a class="drawer-brand" href="#top" aria-label="MASAR — home">
+      <a class="drawer-brand" href="index.html" aria-label="MASAR — home">
         <img src="assets/masar-logo-white.svg" alt="MASAR" width="128" height="50">
       </a>
       <button class="drawer-close" id="drawerClose" type="button" aria-label="Close menu" data-i18n-aria="drawer.close">
@@ -166,10 +168,11 @@
     </div>
 
     <nav class="drawer-nav" aria-label="Mobile navigation" data-i18n-aria="nav.mobileAria">
-      <a href="#hero"><span class="drawer-index">01</span><span data-i18n="nav.home">Home</span></a>
-      <a href="#about"><span class="drawer-index">02</span><span data-i18n="nav.about">About MASAR</span></a>
+      <a href="index.html"><span class="drawer-index">01</span><span data-i18n="nav.home">Home</span></a>
+      <a href="about.html"><span class="drawer-index">02</span><span data-i18n="nav.about">About MASAR</span></a>
       <a href="what-we-do.html"><span class="drawer-index">03</span><span data-i18n="nav.what">What We Do</span></a>
-      <a href="#contact"><span class="drawer-index">04</span><span data-i18n="nav.contact">Contact</span></a>
+      <a href="get-involved.html"><span class="drawer-index">04</span><span data-i18n="nav.involved">Get Involved</span></a>
+      <a href="contact.html"><span class="drawer-index">05</span><span data-i18n="nav.contact">Contact</span></a>
     </nav>
 
     <div class="drawer-foot">
@@ -211,11 +214,11 @@
           </p>
 
           <div class="hero-actions">
-            <a class="btn btn-white" href="#contact" data-select-path="initiative">
+            <a class="btn btn-white" href="contact.html?path=initiative">
               <span data-i18n="hero.ctaPrimary">Propose an Idea or Initiative</span>
               <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
             </a>
-            <a class="btn btn-outline-light" href="#about">
+            <a class="btn btn-outline-light" href="about.html">
               <span data-i18n="hero.ctaSecondary">Discover MASAR</span>
               <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
             </a>
@@ -448,286 +451,30 @@
       </div>
     </section>
 
-    <!-- 4: Who we aim to serve -->
-    <section class="serve section-white" id="serve">
+    <!-- 4: Get involved / Contact CTA -->
+    <section class="section-white" id="next-step">
       <div class="container">
         <div class="serve-head" data-reveal>
           <div class="section-head-title">
-            <h2 class="section-title section-title-start" data-i18n="serve.title">Who we aim to serve</h2>
+            <h2 class="section-title section-title-start" data-i18n="home.ctaTitle">Take part in MASAR</h2>
           </div>
-          <p class="section-desc section-desc-start" data-i18n="serve.desc">MASAR is still in its founding phase, so these are the people our future initiatives aim to engage — depending on the initiative, different groups may be involved in different ways.</p>
+          <p class="section-desc section-desc-start" data-i18n="home.ctaDesc">MASAR is in its founding phase. Whether you want to learn, volunteer, propose an idea, or partner as an institution or business, there is a place for you.</p>
         </div>
-
-        <div data-tabs>
-          <div class="serve-rail" role="tablist" aria-label="Who we aim to serve" data-i18n-aria="serve.aria" data-reveal>
-            <button class="serve-item is-active" type="button" role="tab" id="serve-tab-kids" data-tab="kids" aria-selected="true" aria-controls="serve-panel-kids" tabindex="0">
-              <span class="serve-num">01</span>
-              <span class="serve-name" data-i18n="serve.kids">Children &amp; teens</span>
-            </button>
-            <button class="serve-item" type="button" role="tab" id="serve-tab-youth" data-tab="youth" aria-selected="false" aria-controls="serve-panel-youth" tabindex="-1">
-              <span class="serve-num">02</span>
-              <span class="serve-name" data-i18n="serve.youth">Youth &amp; students</span>
-            </button>
-            <button class="serve-item" type="button" role="tab" id="serve-tab-families" data-tab="families" aria-selected="false" aria-controls="serve-panel-families" tabindex="-1">
-              <span class="serve-num">03</span>
-              <span class="serve-name" data-i18n="serve.families">Families &amp; parents</span>
-            </button>
-            <button class="serve-item" type="button" role="tab" id="serve-tab-seniors" data-tab="seniors" aria-selected="false" aria-controls="serve-panel-seniors" tabindex="-1">
-              <span class="serve-num">04</span>
-              <span class="serve-name" data-i18n="serve.seniors">Seniors</span>
-            </button>
-          </div>
-
-          <div class="serve-panels">
-            <article class="tab-panel is-active" id="serve-panel-kids" role="tabpanel" aria-labelledby="serve-tab-kids" data-panel="kids">
-              <span class="tab-watermark" aria-hidden="true">01</span>
-              <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-child"></use></svg></span>
-              <div class="tab-copy">
-                <h3 data-i18n="programs.audKidsTitle">Children &amp; teens</h3>
-                <p data-i18n="programs.audKidsDesc">Initiatives for children may include playful coding, logical thinking and safe technology habits that make curiosity feel limitless.</p>
-                <a class="tab-link" href="#contact">
-                  <span data-i18n="serve.link">Ways to take part</span>
-                  <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
-                </a>
-              </div>
-            </article>
-
-            <article class="tab-panel" id="serve-panel-youth" role="tabpanel" aria-labelledby="serve-tab-youth" data-panel="youth" hidden>
-              <span class="tab-watermark" aria-hidden="true">02</span>
-              <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-student"></use></svg></span>
-              <div class="tab-copy">
-                <h3 data-i18n="programs.audYouthTitle">Youth &amp; students</h3>
-                <p data-i18n="programs.audYouthDesc">For youth and students, MASAR aims to offer training, project teams and a real space to build, test and launch ideas together.</p>
-                <a class="tab-link" href="#contact">
-                  <span data-i18n="serve.link">Ways to take part</span>
-                  <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
-                </a>
-              </div>
-            </article>
-
-            <article class="tab-panel" id="serve-panel-families" role="tabpanel" aria-labelledby="serve-tab-families" data-panel="families" hidden>
-              <span class="tab-watermark" aria-hidden="true">03</span>
-              <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-family"></use></svg></span>
-              <div class="tab-copy">
-                <h3 data-i18n="programs.audFamTitle">Families &amp; parents</h3>
-                <p data-i18n="programs.audFamDesc">For families and parents, sessions may cover digital developments, online protection and supporting children confidently.</p>
-                <a class="tab-link" href="#contact">
-                  <span data-i18n="serve.link">Ways to take part</span>
-                  <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
-                </a>
-              </div>
-            </article>
-
-            <article class="tab-panel" id="serve-panel-seniors" role="tabpanel" aria-labelledby="serve-tab-seniors" data-panel="seniors" hidden>
-              <span class="tab-watermark" aria-hidden="true">04</span>
-              <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-elder"></use></svg></span>
-              <div class="tab-copy">
-                <h3 data-i18n="programs.audSenTitle">Seniors</h3>
-                <p data-i18n="programs.audSenDesc">For seniors, we aim to offer patient digital literacy and simplified smartphone guidance — delivered with care that protects dignity.</p>
-                <a class="tab-link" href="#contact">
-                  <span data-i18n="serve.link">Ways to take part</span>
-                  <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
-                </a>
-              </div>
-            </article>
-          </div>
+        <div class="cta-cards">
+          <a class="cta-card" href="get-involved.html">
+            <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg></span>
+            <h3 data-i18n="nav.involved">Get Involved</h3>
+            <p data-i18n="home.ctaInvolved">Join, volunteer, share an idea, or explore partnership opportunities.</p>
+            <span class="tab-link"><span data-i18n="home.ctaLink">Learn more</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+          </a>
+          <a class="cta-card" href="contact.html">
+            <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></span>
+            <h3 data-i18n="nav.contact">Contact</h3>
+            <p data-i18n="home.ctaContact">Send a message through our form and we will get back to you.</p>
+            <span class="tab-link"><span data-i18n="home.ctaLink2">Open contact form</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></span>
+          </a>
         </div>
-      </div>
-    </section>
-
-    <!-- 5: Contact + FAQ -->
-    <section class="contact section-white" id="contact">
-      <div class="container">
-        <div class="contact-head" data-reveal>
-          <div class="section-head-title">
-            <h2 class="section-title section-title-start" data-i18n="contact.title">Contact us</h2>
-          </div>
-          <div class="contact-head-side">
-            <p class="section-desc section-desc-start" data-i18n="contact.desc">Pick the path that fits you. Tell us a little about yourself, and we'll take it from there.</p>
-            <span class="contact-location">
-              <svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>
-              <span data-i18n="contact.location">Maoussa, Mascara Province, Algeria</span>
-            </span>
-            <a class="contact-email" data-email href="mailto:" hidden>
-              <svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>
-              <span data-email-text>masar.orga@gmail.com</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="contact-grid">
-          <form class="contact-form" id="contactForm" novalidate data-reveal>
-          <div class="form-head">
-            <h3 data-i18n="form.title">Choose your path</h3>
-            <p data-i18n="form.subtitle">One form, four ways to get involved.</p>
-          </div>
-
-          <div class="hp-field" aria-hidden="true">
-            <label for="website">Leave this field empty</label>
-            <input id="website" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
-          </div>
-
-          <fieldset class="path-field">
-            <legend data-i18n="form.pathLabel">I want to...</legend>
-            <div class="path-options">
-              <label class="path-option">
-                <input type="radio" name="path" value="initiative" required>
-                <span class="path-content"><svg class="icon" aria-hidden="true"><use href="#i-lightbulb"></use></svg><span data-i18n="form.opt2">Propose an initiative</span></span>
-              </label>
-              <label class="path-option">
-                <input type="radio" name="path" value="team" required>
-                <span class="path-content"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg><span data-i18n="form.opt3">Join / Volunteer</span></span>
-              </label>
-              <label class="path-option">
-                <input type="radio" name="path" value="partnership" required>
-                <span class="path-content"><svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg><span data-i18n="form.opt4">Request a partnership</span></span>
-              </label>
-              <label class="path-option">
-                <input type="radio" name="path" value="general" required>
-                <span class="path-content"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg><span data-i18n="form.opt5">General inquiry</span></span>
-              </label>
-            </div>
-            <p class="field-error" id="pathError" data-i18n="form.errorPath" hidden>Please choose a path first.</p>
-          </fieldset>
-
-          <div class="form-row">
-            <div class="field">
-              <label for="fullName" data-i18n="form.name">Full name</label>
-              <input id="fullName" name="name" type="text" autocomplete="name" required data-i18n-placeholder="form.namePh" placeholder="Your name">
-            </div>
-            <div class="field">
-              <label for="email" data-i18n="form.email">Email address</label>
-              <input id="email" name="email" type="email" autocomplete="email" required data-i18n-placeholder="form.emailPh" placeholder="you@example.com">
-            </div>
-          </div>
-
-          <div class="field">
-            <label for="phone"><span data-i18n="form.phone">Phone</span> <span class="optional" data-i18n="form.optional">(optional)</span></label>
-            <input id="phone" name="phone" type="tel" autocomplete="tel" data-i18n-placeholder="form.phonePh" placeholder="+213 ...">
-          </div>
-
-          <div class="path-fields" data-path-fields="initiative" hidden>
-            <div class="field">
-              <label for="ideaTitle" data-i18n="form.ideaTitle">Idea title</label>
-              <input id="ideaTitle" name="ideaTitle" type="text" required data-i18n-placeholder="form.ideaTitlePh" placeholder="A short name for your idea">
-            </div>
-            <div class="field">
-              <label for="audience" data-i18n="form.audience">Target audience</label>
-              <select id="audience" name="audience" required>
-                <option value="" data-i18n="form.audience">Target audience</option>
-                <option value="kids" data-i18n="audience.kids">Children</option>
-                <option value="youth" data-i18n="audience.youth">Youth &amp; students</option>
-                <option value="families" data-i18n="audience.families">Families</option>
-                <option value="seniors" data-i18n="audience.seniors">Seniors</option>
-                <option value="all" data-i18n="audience.all">Everyone</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="path-fields" data-path-fields="team" hidden>
-            <div class="form-row">
-              <div class="field">
-                <label for="skills" data-i18n="form.skills">Skills or areas you'd like to help with</label>
-                <input id="skills" name="skills" type="text" data-i18n-placeholder="form.skillsPh" placeholder="Design, media, teaching, logistics...">
-              </div>
-              <div class="field">
-                <label for="availability" data-i18n="form.availability">Availability</label>
-                <select id="availability" name="availability">
-                  <option value="" data-i18n="form.availability">Availability</option>
-                  <option value="weekends" data-i18n="avail.weekends">Weekends</option>
-                  <option value="weekdays" data-i18n="avail.weekdays">Weekdays</option>
-                  <option value="flexible" data-i18n="avail.flexible">Flexible</option>
-                </select>
-              </div>
-            </div>
-          </div>
-
-          <div class="path-fields" data-path-fields="partnership" hidden>
-            <div class="form-row">
-              <div class="field">
-                <label for="organization" data-i18n="form.org">Organization name</label>
-                <input id="organization" name="organization" type="text" required data-i18n-placeholder="form.orgPh" placeholder="Your organization">
-              </div>
-              <div class="field">
-                <label for="partnerType" data-i18n="form.partnerType">Partnership type</label>
-                <select id="partnerType" name="partnerType" required>
-                  <option value="" data-i18n="form.partnerType">Partnership type</option>
-                  <option value="space" data-i18n="partner.space">Venue or equipment</option>
-                  <option value="funding" data-i18n="partner.funding">Sponsorship or funding</option>
-                  <option value="program" data-i18n="partner.program">Co-designed program</option>
-                  <option value="other" data-i18n="partner.other">Other</option>
-                </select>
-              </div>
-            </div>
-          </div>
-
-          <div class="field">
-            <label for="message" data-i18n="form.message">Tell us more</label>
-            <textarea id="message" name="message" rows="4" required data-i18n-placeholder="form.messagePh" placeholder="Your idea, skills, or what you'd like to build together..."></textarea>
-          </div>
-
-          <button class="btn btn-primary btn-block" type="submit">
-            <span id="submitLabel" data-i18n="form.submit">Send my request</span>
-            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
-          </button>
-
-          <p class="form-note"><span data-i18n="form.note">By sending, you agree that MASAR may contact you about your request. We never share your details.</span> <a class="form-note-link" href="privacy.html" data-i18n="form.privacy">Privacy Policy</a></p>
-          <div class="form-success" id="formSuccess" role="status" hidden>
-            <svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>
-            <span data-i18n="form.success">Thank you — your request was sent. Our team will be in touch soon.</span>
-          </div>
-          <div class="form-error" id="formError" role="alert" hidden>
-            <span data-i18n="form.error">Something went wrong. Please try again.</span>
-          </div>
-          </form>
-
-          <aside class="faq-panel" id="faq" data-reveal>
-            <h3 class="faq-title" data-i18n="faq.title">Frequently asked questions</h3>
-            <p class="faq-lede" data-i18n="faq.desc">Everything you need to know before proposing an idea, joining the team, or partnering with MASAR.</p>
-
-            <div class="faq-list">
-              <details class="faq-item" name="faq" open>
-                <summary>
-                  <span data-i18n="faq.q1">Who can join MASAR?</span>
-                  <svg class="icon faq-chevron" aria-hidden="true"><use href="#i-chevron"></use></svg>
-                </summary>
-                <div class="faq-answer"><p data-i18n="faq.a1">MASAR is open to youth, students, professionals and volunteers who want to learn or contribute. Many future activities will also be designed for children, families and seniors.</p></div>
-              </details>
-
-              <details class="faq-item" name="faq">
-                <summary>
-                  <span data-i18n="faq.q4">How do I propose an idea or initiative?</span>
-                  <svg class="icon faq-chevron" aria-hidden="true"><use href="#i-chevron"></use></svg>
-                </summary>
-                <div class="faq-answer"><p data-i18n="faq.a4">Use the contact form and choose “Propose an initiative”. Describe the need, the people it serves and the impact you imagine. We will review it and contact you to discuss the next step.</p></div>
-              </details>
-
-              <details class="faq-item" name="faq">
-                <summary>
-                  <span data-i18n="faq.q5">Where do activities take place?</span>
-                  <svg class="icon faq-chevron" aria-hidden="true"><use href="#i-chevron"></use></svg>
-                </summary>
-                <div class="faq-answer"><p data-i18n="faq.a5">Most activities are held in Maoussa, Mascara Province, in partnership with local spaces. Some workshops and awareness sessions can also be delivered online when the format allows it.</p></div>
-              </details>
-
-              <details class="faq-item" name="faq">
-                <summary>
-                  <span data-i18n="faq.q6">How can an institution partner with MASAR?</span>
-                  <svg class="icon faq-chevron" aria-hidden="true"><use href="#i-chevron"></use></svg>
-                </summary>
-                <div class="faq-answer"><p data-i18n="faq.a6">Choose “Request a partnership” in the contact form and tell us about your organization and the collaboration you have in mind — hosting a workshop, providing a space, sponsoring a program, or co-building a project.</p></div>
-              </details>
-
-              <details class="faq-item" name="faq">
-                <summary>
-                  <span data-i18n="faq.q7">How is my personal data handled?</span>
-                  <svg class="icon faq-chevron" aria-hidden="true"><use href="#i-chevron"></use></svg>
-                </summary>
-                <div class="faq-answer"><p data-i18n="faq.a7">We only use the details you send to reply to your request and organize our activities. We never sell or share them for marketing. Read our Privacy Policy for the full details and your rights.</p><a class="faq-link" href="privacy.html" data-i18n="form.privacy">Privacy Policy</a></div>
-              </details>
-            </div>
-          </aside>
-        </div>
+        <p class="legal-note" data-i18n="home.legalNote">Official registration details will be added here once available.</p>
       </div>
     </section>
   </main>
@@ -749,15 +496,16 @@
 
       <div class="footer-col">
         <h3 data-i18n="footer.explore">Explore</h3>
-        <a href="#hero" data-i18n="nav.home">Home</a>
-        <a href="#about" data-i18n="nav.about">About MASAR</a>
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="about.html" data-i18n="nav.about">About MASAR</a>
         <a href="what-we-do.html" data-i18n="nav.what">What We Do</a>
+        <a href="get-involved.html" data-i18n="nav.involved">Get Involved</a>
       </div>
 
       <div class="footer-col">
         <h3 data-i18n="footer.info">Information</h3>
-        <a href="#contact" data-i18n="nav.contact">Contact</a>
-        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        <a href="faq.html" data-i18n="nav.faq">FAQ</a>
         <a href="privacy.html" data-i18n="form.privacy">Privacy Policy</a>
       </div>
 
