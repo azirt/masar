@@ -16,7 +16,7 @@
   - Acceptance: أربعة مسارات، إرسال Formspree، حالات نجاح/خطأ، CTA من كل صفحة
   - Verify: فحص JS + فحص الوسوم + فتح الملف
   - Files: `contact.html`, `script.js`, `index.html`
-- [x] **Checkpoint 1:** فحوص ثابتة تمر (JS 239/239، 7 صفحات 0 مشاكل، diff-check نظيف). التنقل يحتاج فحص بصري منك.
+- [x] **Checkpoint 1:** فحوص ثابتة تمر + فحص بصري فعلي لكل الصفحات (0 أخطاء كونسول، لا تجاوز أفقي، عربي RTL، اختيار مسار الاستمارة المسبق يعمل).
 - [x] Task 5: الصفحات الداعمة (Discover Programs / Who We Serve / Partnership / FAQ / Terms)
   - Acceptance: خمس صفحات مستقلة بمحتوى مرحلة التأسيس
   - Verify: فحص الوسوم والترجمة والروابط
