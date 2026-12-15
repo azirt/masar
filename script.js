@@ -7,6 +7,7 @@
   const i18n = {
     en: {
       "a11y.skip": "Skip to content",
+      "a11y.back": "Back to previous page",
       "common.tagline": "From Idea to Impact",
       "meta.title": "MASAR | Youth-Driven Community Initiative in Maoussa, Mascara",
       "meta.description": "MASAR (مَسار) is a youth-driven community initiative in Maoussa, Mascara, Algeria — currently in its founding phase, bringing people, ideas and skills together across education, technology, community, culture and youth initiatives.",
@@ -28,18 +29,18 @@
       "home.legalNote": "Official registration details will be added here once available.",
       "contact.kicker": "Contact MASAR",
       "about.kicker": "About MASAR",
-      "about.heroDesc": "تربط مَسار شباب ماوسة بالتعلّم والمهارات وبعضهم ببعض — لتحويل الطاقة المحلية إلى مبادرات تخدم المجتمع.",
+      "about.heroDesc": "MASAR connects young people in Maoussa with learning, skills and each other — turning local energy into initiatives that serve the community.",
       "about.storyTitle": "Our story",
       "about.believeTitle": "What we believe",
       "about.believeDesc": "Good ideas deserve a clear path. When people learn together, share skills and act with sincerity, small local efforts can create lasting impact.",
       "about.valuesTitle": "Our values",
       "about.valuesDesc": "Sincerity, learning, collaboration, initiative and responsibility guide how we work and how we grow.",
       "about.areasTitle": "The areas we are building around",
-      "about.areasDesc": "خمسة مجالات مترابطة — من التعلّم والتكنولوجيا إلى التطوع والثقافة ومشاريع الشباب. كلٌّ منها يفتح باباً مختلفاً نحو الهدف نفسه: شبابٌ قادرون وواثقون.",
+      "about.areasDesc": "Five connected areas — from learning and technology to volunteering, culture and youth projects. Each one opens a different door to the same goal: capable, confident young people.",
       "about.areasCta": "Explore what we do",
       "involved.kicker": "Get Involved",
       "involved.title": "Be part of the path",
-      "involved.desc": "اختر بابك: تعلّم، أو قدّم وقتك، أو شارك فكرة، أو ادخل بمؤسستك. كل مسار يبدأ برسالة قصيرة.",
+      "involved.desc": "Pick your door: learn, give time, share an idea, or bring your organization. Every path starts with a short message.",
       "involved.joinTitle": "Join / Volunteer",
       "involved.joinDesc": "Give your time and skills to a growing community initiative — no experience needed to start, just the willingness to help.",
       "involved.joinCta": "Join the community",
@@ -58,13 +59,13 @@
       "involved.collabCta": "Explore Partnership Opportunities",
       "discover.kicker": "Discover Programs",
       "discover.title": "Programs we are building toward",
-      "discover.desc": "خمسة مجالات، وجهة واحدة. لا شيء هنا برنامج مكتمل بعد — هذه مسارات نبنيها، وأنواع مبادرات نأمل إطلاقها معكم.",
+      "discover.desc": "Five areas, one direction. Nothing here is a finished program yet — these are the paths we are building, and the kinds of initiatives we hope to launch with you.",
       "who.kicker": "Who We Serve",
       "who.ctaTitle": "Not sure where you fit?",
       "who.ctaDesc": "You do not need to decide today. Tell us a little about yourself and we will point you to the right path.",
       "partnershipPage.kicker": "Partnership",
       "partnershipPage.title": "Partnership & Collaboration",
-      "partnershipPage.desc": "الشراكة مع مَسار تعني دعم مبادرة محلية يقودها الشباب — بفضاء أو خبرة أو موارد أو مشروع يُبنى معاً. أخبرنا كيف تودّ المساعدة، وسنشكّل معاً الخطوة الأولى.",
+      "partnershipPage.desc": "Partnering with MASAR means backing a local, youth-led initiative — with a space, expertise, resources, or a project built together. Tell us how you'd like to help, and we'll shape the first step with you.",
       "partnershipPage.whoTitle": "Who we work with",
       "partnershipPage.whoDesc": "Companies, institutions, universities, associations, clubs and professionals who want to support a local youth initiative — or build something practical together.",
       "partnershipPage.waysTitle": "Ways to collaborate",
@@ -82,7 +83,7 @@
       "terms.s1Title": "1. Using this website",
       "terms.s1Desc": "You may browse this website and use its contact form for genuine inquiries about MASAR. Please do not misuse the form, submit false information, or attempt to disrupt the site.",
       "terms.s2Title": "2. Content and founding phase",
-      "terms.s2Desc": "تُبنى مَسار الآن على المكشوف. المحتوى حول البرامج في هذا الموقع يصف نياتٍ وأمثلة — لا أنشطة مكتملة — وقد يتغير مع تعلّم المبادرة ونموها.",
+      "terms.s2Desc": "MASAR is being built now, in the open. Program content on this site describes intentions and examples — not completed activities — and may change as the initiative learns and grows.",
       "terms.s3Title": "3. External links",
       "terms.s3Desc": "This website links to our official social media channels. We are not responsible for the content of external websites, and a link does not mean endorsement.",
       "terms.s4Title": "4. Privacy",
@@ -123,7 +124,7 @@
       "about.missionTitle": "Our mission",
       "about.missionDesc": "To bring people, ideas and skills together — and help them become meaningful initiatives that serve Maoussa and beyond.",
       "about.stageTitle": "Where we are now",
-      "about.stageDesc": "بصدق وما زلنا صغاراً: نحدد مبادراتنا الأولى، ونرحب بالمتطوعين، ونفتح باب الشراكات. هذا الموقع يعرض البداية — لا منظمة مكتملة.",
+      "about.stageDesc": "Honest and still small: we are defining our first initiatives, welcoming volunteers and opening partnership talks. This site shows the beginning — not a finished organization.",
       "focus.title": "Areas of work",
       "focus.desc": "These are the areas MASAR is being built around. Each one describes intentions and examples of initiatives we may develop as the founding phase grows — not a list of finished programs.",
 
@@ -167,7 +168,7 @@
       "programs.p5.t3": "Local impact",
 
       "serve.title": "Who we aim to serve",
-      "serve.desc": "أربع فئات، مجتمع واحد. بحسب المبادرة، سيشارك الأطفال والشباب والعائلات وكبار السن بطرق مختلفة — دائماً قريباً من البيت، هنا في ماوسة.",
+      "serve.desc": "Four groups, one community. Depending on the initiative, children, youth, families and seniors will take part in different ways — always close to home, here in Maoussa.",
       "serve.kids": "Children & teens",
       "serve.youth": "Youth & students",
       "serve.families": "Families & parents",
@@ -223,7 +224,7 @@
       "faq.q4": "How do I propose an idea or initiative?",
       "faq.a4": "Use the contact form and choose “Propose an initiative”. Describe the need, the people it serves and the impact you imagine. We will review it and contact you to discuss the next step.",
       "faq.q5": "Where do activities take place?",
-      "faq.a5": "حالياً في ماوسة. ما زالت مَسار في مرحلة التأسيس ونؤمّن فضاءات محلية لاستضافة الأنشطة؛ وبعض الورش قد تكون عن بُعد عندما يناسب ذلك أكثر.",
+      "faq.a5": "For now, Maoussa. MASAR is in its founding phase and we are securing local spaces to host activities; some workshops may run online when that fits better.",
       "faq.q6": "How can an institution partner with MASAR?",
       "faq.a6": "Choose “Request a partnership” in the contact form and tell us about your organization and the collaboration you have in mind — hosting a workshop, providing a space, sponsoring a program, or co-building a project.",
       "faq.q7": "How is my personal data handled?",
@@ -295,6 +296,7 @@
 
     ar: {
       "a11y.skip": "تخطَّ إلى المحتوى",
+      "a11y.back": "العودة إلى الصفحة السابقة",
       "common.tagline": "من الفكرة إلى الأثر",
       "meta.title": "مَسار | مبادرة مجتمعية يقودها الشباب في ماوسة، معسكر",
       "meta.description": "مَسار مبادرة مجتمعية يقودها الشباب في ماوسة بولاية معسكر، الجزائر — في مرحلة تأسيسها حالياً، تجمع الناس والأفكار والمهارات عبر التعليم والتكنولوجيا والمجتمع والثقافة ومبادرات الشباب.",
@@ -316,18 +318,18 @@
       "home.legalNote": "ستُضاف بيانات التسجيل الرسمية هنا فور توفّرها.",
       "contact.kicker": "تواصل مع مَسار",
       "about.kicker": "عن مَسار",
-      "about.heroDesc": "مَسار مبادرة مجتمعية يقودها الشباب من ماوسة، معسكر — بُنيت لتجمع الناس والأفكار والمهارات في خدمة حاجات المجتمع الحقيقية.",
+      "about.heroDesc": "تربط مَسار شباب ماوسة بالتعلّم والمهارات وبعضهم ببعض — لتحويل الطاقة المحلية إلى مبادرات تخدم المجتمع.",
       "about.storyTitle": "قصتنا",
       "about.believeTitle": "ما نؤمن به",
       "about.believeDesc": "الأفكار الجيدة تستحق مساراً واضحاً. حين يتعلم الناس معاً ويتشاركون المهارات ويتحركون بإخلاص، يمكن للجهود المحلية الصغيرة أن تترك أثراً دائماً.",
       "about.valuesTitle": "قيمنا",
       "about.valuesDesc": "الإخلاص والتعلم والتعاون والمبادرة والمسؤولية هي ما يوجّه عملنا ونمونا.",
       "about.areasTitle": "المجالات التي نبني عليها",
-      "about.areasDesc": "التعليم وتنمية القدرات، التكنولوجيا والابتكار، المجتمع والعمل التطوعي، الثقافة والإبداع، ومبادرات ومشاريع الشباب.",
+      "about.areasDesc": "خمسة مجالات مترابطة — من التعلّم والتكنولوجيا إلى التطوع والثقافة ومشاريع الشباب. كلٌّ منها يفتح باباً مختلفاً نحو الهدف نفسه: شبابٌ قادرون وواثقون.",
       "about.areasCta": "استكشف ماذا نفعل",
       "involved.kicker": "شارك معنا",
       "involved.title": "كن جزءاً من المسار",
-      "involved.desc": "تُبنى مَسار مع الناس لا من أجلهم فقط. اختر الطريقة التي تناسبك — كفرد أو مختص أو مؤسسة.",
+      "involved.desc": "اختر بابك: تعلّم، أو قدّم وقتك، أو شارك فكرة، أو ادخل بمؤسستك. كل مسار يبدأ برسالة قصيرة.",
       "involved.joinTitle": "انضم / تطوّع",
       "involved.joinDesc": "قدّم وقتك ومهاراتك لمبادرة مجتمعية ناشئة — لا تحتاج خبرة للبدء، فقط رغبة في المساعدة.",
       "involved.joinCta": "انضم إلى المجتمع",
@@ -346,13 +348,13 @@
       "involved.collabCta": "استكشف فرص الشراكة",
       "discover.kicker": "اكتشف البرامج",
       "discover.title": "برامج نبني نحوها",
-      "discover.desc": "مَسار في مرحلة التأسيس، لذلك لا شيء هنا يُقدَّم كبرنامج مكتمل. هذه هي المجالات الخمسة التي نبني حولها — وأمثلة على مبادرات قد نطوّرها مع النمو.",
+      "discover.desc": "خمسة مجالات، وجهة واحدة. لا شيء هنا برنامج مكتمل بعد — هذه مسارات نبنيها، وأنواع مبادرات نأمل إطلاقها معكم.",
       "who.kicker": "من نخدم",
       "who.ctaTitle": "غير متأكد أين مكانك؟",
       "who.ctaDesc": "لا تحتاج للقرار اليوم. أخبرنا قليلاً عنك وسنرشدك إلى المسار المناسب.",
       "partnershipPage.kicker": "الشراكة",
       "partnershipPage.title": "الشراكة والتعاون",
-      "partnershipPage.desc": "نرحب بالتعاون مع المؤسسات والشركات والمهنيين والمبادرات المجتمعية التي تشاركنا رؤية تمكين الشباب وصناعة تغيير إيجابي.",
+      "partnershipPage.desc": "الشراكة مع مَسار تعني دعم مبادرة محلية يقودها الشباب — بفضاء أو خبرة أو موارد أو مشروع يُبنى معاً. أخبرنا كيف تودّ المساعدة، وسنشكّل معاً الخطوة الأولى.",
       "partnershipPage.whoTitle": "من نعمل معهم",
       "partnershipPage.whoDesc": "الشركات والمؤسسات والجامعات والجمعيات والنوادي والمهنيون الراغبون في دعم مبادرة شبابية محلية — أو بناء شيء عملي معاً.",
       "partnershipPage.waysTitle": "طرق التعاون",
@@ -370,7 +372,7 @@
       "terms.s1Title": "1. استخدام هذا الموقع",
       "terms.s1Desc": "يمكنك تصفح هذا الموقع واستخدام استمارة التواصل لاستفسارات حقيقية حول مَسار. يرجى عدم إساءة استخدام الاستمارة أو إرسال معلومات خاطئة أو محاولة تعطيل الموقع.",
       "terms.s2Title": "2. المحتوى ومرحلة التأسيس",
-      "terms.s2Desc": "مَسار في مرحلة التأسيس حالياً. المحتوى حول البرامج والأنشطة يصف نيات وأمثلة قد نطوّرها، لا برامج مكتملة. قد نحدّث هذا المحتوى مع نمو المبادرة.",
+      "terms.s2Desc": "تُبنى مَسار الآن على المكشوف. المحتوى حول البرامج في هذا الموقع يصف نياتٍ وأمثلة — لا أنشطة مكتملة — وقد يتغير مع تعلّم المبادرة ونموها.",
       "terms.s3Title": "3. الروابط الخارجية",
       "terms.s3Desc": "يرتبط هذا الموقع بقنوات التواصل الاجتماعي الرسمية لنا. لسنا مسؤولين عن محتوى المواقع الخارجية، والرابط لا يعني تبنياً أو تأييداً.",
       "terms.s4Title": "4. الخصوصية",
@@ -411,7 +413,7 @@
       "about.missionTitle": "رسالتنا",
       "about.missionDesc": "أن نجمع الناس والأفكار والمهارات — ونساعدها على أن تصبح مبادرات ذات معنى تخدم ماوسة وما حولها.",
       "about.stageTitle": "أين نحن الآن",
-      "about.stageDesc": "مَسار في مرحلة التأسيس: نحدد مبادراتنا الأولى، ونرحب بالمتطوعين، ونستكشف الشراكات. ما تراه هنا هو البداية، بصدق ووضوح.",
+      "about.stageDesc": "بصدق وما زلنا صغاراً: نحدد مبادراتنا الأولى، ونرحب بالمتطوعين، ونفتح باب الشراكات. هذا الموقع يعرض البداية — لا منظمة مكتملة.",
       "focus.title": "مجالات العمل",
       "focus.desc": "هذه المجالات التي تُبنى حولها مَسار. كل مجال يصف نية وأمثلة على مبادرات قد نطوّرها مع نمو مرحلة التأسيس — وليست قائمة برامج منجزة.",
 
@@ -455,7 +457,7 @@
       "programs.p5.t3": "أثر محلي",
 
       "serve.title": "من نسعى إلى خدمتهم",
-      "serve.desc": "ما تزال مَسار في مرحلة التأسيس، وهؤلاء هم الأشخاص الذين تهدف مبادراتنا المستقبلية إلى إشراكهم — فحسب نوع المبادرة قد تُشرك مجموعات مختلفة بطرق مختلفة.",
+      "serve.desc": "أربع فئات، مجتمع واحد. بحسب المبادرة، سيشارك الأطفال والشباب والعائلات وكبار السن بطرق مختلفة — دائماً قريباً من البيت، هنا في ماوسة.",
       "serve.kids": "الأطفال والمراهقون",
       "serve.youth": "الشباب والطلاب",
       "serve.families": "الأسر والأهالي",
@@ -511,7 +513,7 @@
       "faq.q4": "كيف أقترح فكرة أو مبادرة؟",
       "faq.a4": "استخدم نموذج التواصل واختر «اقتراح مبادرة». صف الحاجة، والفئة التي تخدمها، والأثر الذي تتخيله. سنراجع الفكرة ونتواصل معك لمناقشة الخطوة التالية.",
       "faq.q5": "أين تُنظَّم الأنشطة؟",
-      "faq.a5": "مَسار في مرحلة التأسيس حالياً. الأنشطة مخططة في ماوسة بولاية معسكر، ونستكشف فضاءات محلية لاستضافتها. بعض الورش وجلسات التوعية قد تُقدَّم عن بُعد عندما يسمح شكل النشاط بذلك.",
+      "faq.a5": "حالياً في ماوسة. ما زالت مَسار في مرحلة التأسيس ونؤمّن فضاءات محلية لاستضافة الأنشطة؛ وبعض الورش قد تكون عن بُعد عندما يناسب ذلك أكثر.",
       "faq.q6": "كيف يمكن لمؤسسة أن تتعاون مع مَسار؟",
       "faq.a6": "اختر «طلب شراكة» في نموذج التواصل وأخبرنا عن مؤسستك والتعاون الذي تفكر فيه — استضافة ورشة، توفير فضاء، رعاية برنامج، أو بناء مشروع مشترك.",
       "faq.q7": "كيف تُعالَج بياناتي الشخصية؟",
@@ -853,6 +855,14 @@
   window.addEventListener("resize", function () {
     if (window.innerWidth > 1120) closeMenu();
     updateOnScroll();
+  });
+
+  /* Back button: previous page in this visit, home as fallback */
+  document.querySelectorAll("[data-back]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      if (window.history.length > 1) window.history.back();
+      else window.location.href = "index.html";
+    });
   });
 
   /* CTA links / URL preselect the matching form path */

@@ -2424,6 +2424,12 @@ a.info-card .tab-link{margin-top:12px}
   .info-card:hover .tab-icon,.cta-card:hover .tab-icon{background:var(--blue-electric);color:var(--white);transform:translateY(-2px)}
 }
 .faq-standalone{max-width:860px}
+.back-btn{position:fixed;inset-inline-start:20px;bottom:max(20px,env(safe-area-inset-bottom));z-index:90;width:48px;height:48px;display:grid;place-items:center;border:0;border-radius:50%;background:linear-gradient(120deg,var(--blue-deep),var(--blue-electric));color:var(--white);box-shadow:var(--shadow-lift);cursor:pointer;transition:transform .18s var(--ease-out),box-shadow .25s var(--ease-out)}
+.back-btn .icon{width:22px;height:22px;transform:rotate(180deg);transition:transform .25s var(--ease-out)}
+html[dir="rtl"] .back-btn .icon{transform:scaleX(-1) rotate(180deg)}
+.back-btn:active{transform:scale(.94)}
+@media (hover:hover) and (pointer:fine){.back-btn:hover{transform:translateY(-2px)}}
+@media (prefers-reduced-motion:reduce){.back-btn,.back-btn .icon{transition:none}.back-btn:hover{transform:none}}
 @media (prefers-reduced-motion:reduce){
   .info-card,.cta-card,.info-card .tab-icon{transition:none}
   .info-card:hover,.cta-card:hover{transform:none}

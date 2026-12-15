@@ -40,6 +40,9 @@
     document.querySelectorAll("[data-en][data-ar]").forEach(function (el) {
       el.textContent = isArabic ? el.dataset.ar : el.dataset.en;
     });
+    document.querySelectorAll("[data-en-aria][data-ar-aria]").forEach(function (el) {
+      el.setAttribute("aria-label", isArabic ? el.dataset.arAria : el.dataset.enAria);
+    });
 
     if (toggle) {
       const label = isArabic ? "English" : "العربية";
@@ -64,6 +67,13 @@
       } catch (e) { /* history unavailable */ }
     });
   }
+
+  document.querySelectorAll("[data-back]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      if (window.history.length > 1) window.history.back();
+      else window.location.href = "index.html";
+    });
+  });
 
   const year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
