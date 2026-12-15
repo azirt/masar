@@ -1924,9 +1924,10 @@ html[dir="rtl"] .field select {
 
 .legal-topbar-inner {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 12px 20px;
 }
 
 .legal-topbar .brand-logo {
@@ -2437,6 +2438,12 @@ html[dir="rtl"] .back-link .icon{transform:scaleX(-1) rotate(180deg)}
 .crumbs [aria-current="page"]{color:var(--ink);font-weight:700}
 @media (max-width:640px){.crumbs{display:none}}
 @media (prefers-reduced-motion:reduce){.back-link,.back-link .icon{transition:none}.back-link:active{transform:none}}
+.topnav{display:flex;flex-wrap:wrap;align-items:center;gap:2px}
+.topnav a{color:rgba(255,255,255,.85);text-decoration:none;font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px;transition:background-color .2s ease,color .2s ease}
+.topnav a:hover{background:rgba(255,255,255,.14);color:var(--white)}
+.topnav a[aria-current="page"]{background:var(--white);color:var(--blue-deep)}
+@media (max-width:1100px){.topnav{order:3;flex-basis:100%}}
+.status-badge{display:inline-block;margin-bottom:10px;padding:4px 12px;border-radius:999px;background:var(--blue-soft);color:var(--blue-electric);font-size:12px;font-weight:700}
 @media (prefers-reduced-motion:reduce){
   .info-card,.cta-card,.info-card .tab-icon{transition:none}
   .info-card:hover,.cta-card:hover{transform:none}
