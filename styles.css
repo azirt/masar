@@ -2424,12 +2424,19 @@ a.info-card .tab-link{margin-top:12px}
   .info-card:hover .tab-icon,.cta-card:hover .tab-icon{background:var(--blue-electric);color:var(--white);transform:translateY(-2px)}
 }
 .faq-standalone{max-width:860px}
-.back-btn{position:fixed;inset-inline-start:20px;bottom:max(20px,env(safe-area-inset-bottom));z-index:90;width:48px;height:48px;display:grid;place-items:center;border:0;border-radius:50%;background:linear-gradient(120deg,var(--blue-deep),var(--blue-electric));color:var(--white);box-shadow:var(--shadow-lift);cursor:pointer;transition:transform .18s var(--ease-out),box-shadow .25s var(--ease-out)}
-.back-btn .icon{width:22px;height:22px;transform:rotate(180deg);transition:transform .25s var(--ease-out)}
-html[dir="rtl"] .back-btn .icon{transform:scaleX(-1) rotate(180deg)}
-.back-btn:active{transform:scale(.94)}
-@media (hover:hover) and (pointer:fine){.back-btn:hover{transform:translateY(-2px)}}
-@media (prefers-reduced-motion:reduce){.back-btn,.back-btn .icon{transition:none}.back-btn:hover{transform:none}}
+.backbar{border-bottom:1px solid var(--line);background:var(--white)}
+.backbar-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:10px;padding-bottom:10px}
+.back-link{display:inline-flex;align-items:center;gap:8px;color:var(--blue-electric);font-weight:700;font-size:14px;text-decoration:none;padding:6px 12px;margin-inline-start:-12px;border-radius:999px;transition:background-color .2s ease,transform .18s var(--ease-out)}
+.back-link .icon{width:18px;height:18px;transform:rotate(180deg);transition:transform .25s var(--ease-out)}
+html[dir="rtl"] .back-link .icon{transform:scaleX(-1) rotate(180deg)}
+.back-link:hover{background:var(--blue-soft)}
+.back-link:active{transform:scale(.97)}
+.crumbs{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.crumbs a{color:var(--muted);text-decoration:none}
+.crumbs a:hover{color:var(--blue-electric);text-decoration:underline}
+.crumbs [aria-current="page"]{color:var(--ink);font-weight:700}
+@media (max-width:640px){.crumbs{display:none}}
+@media (prefers-reduced-motion:reduce){.back-link,.back-link .icon{transition:none}.back-link:active{transform:none}}
 @media (prefers-reduced-motion:reduce){
   .info-card,.cta-card,.info-card .tab-icon{transition:none}
   .info-card:hover,.cta-card:hover{transform:none}

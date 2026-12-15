@@ -8,6 +8,8 @@
     en: {
       "a11y.skip": "Skip to content",
       "a11y.back": "Back to previous page",
+      "a11y.backShort": "Back",
+      "a11y.crumbs": "Breadcrumb",
       "common.tagline": "From Idea to Impact",
       "meta.title": "MASAR | Youth-Driven Community Initiative in Maoussa, Mascara",
       "meta.description": "MASAR (مَسار) is a youth-driven community initiative in Maoussa, Mascara, Algeria — currently in its founding phase, bringing people, ideas and skills together across education, technology, community, culture and youth initiatives.",
@@ -297,6 +299,8 @@
     ar: {
       "a11y.skip": "تخطَّ إلى المحتوى",
       "a11y.back": "العودة إلى الصفحة السابقة",
+      "a11y.backShort": "رجوع",
+      "a11y.crumbs": "مسار التنقل",
       "common.tagline": "من الفكرة إلى الأثر",
       "meta.title": "مَسار | مبادرة مجتمعية يقودها الشباب في ماوسة، معسكر",
       "meta.description": "مَسار مبادرة مجتمعية يقودها الشباب في ماوسة بولاية معسكر، الجزائر — في مرحلة تأسيسها حالياً، تجمع الناس والأفكار والمهارات عبر التعليم والتكنولوجيا والمجتمع والثقافة ومبادرات الشباب.",
@@ -858,10 +862,9 @@
   });
 
   /* Back button: previous page in this visit, home as fallback */
-  document.querySelectorAll("[data-back]").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      if (window.history.length > 1) window.history.back();
-      else window.location.href = "index.html";
+  document.querySelectorAll("[data-back]").forEach(function (link) {
+    link.addEventListener("click", function (event) {
+      if (window.history.length > 1) { event.preventDefault(); window.history.back(); }
     });
   });
 

@@ -68,10 +68,9 @@
     });
   }
 
-  document.querySelectorAll("[data-back]").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      if (window.history.length > 1) window.history.back();
-      else window.location.href = "index.html";
+  document.querySelectorAll("[data-back]").forEach(function (link) {
+    link.addEventListener("click", function (event) {
+      if (window.history.length > 1) { event.preventDefault(); window.history.back(); }
     });
   });
 
