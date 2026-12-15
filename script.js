@@ -21,13 +21,6 @@
       "activities.c3Title": "Community volunteering days",
       "activities.c3Desc": "Young volunteers serving their neighbourhood together — clean-ups, awareness and support activities for families.",
       "activities.cta": "Propose an activity or join the team",
-      "areas.title": "Five paths, one goal",
-      "areas.desc": "Everything MASAR does starts in the same place: people in Maoussa learning, creating and volunteering together. These are the five paths through which the work takes shape on the ground.",
-      "areas.p1": "Workshops and mentoring that turn curiosity into skills — for children, youth and families.",
-      "areas.p2": "Computers, creativity and digital confidence — starting from zero, step by step.",
-      "areas.p3": "Neighbours helping neighbours: volunteering that strengthens Maoussa from inside.",
-      "areas.p4": "Stories, art and local heritage — a space for expression that sounds like home.",
-      "areas.p5": "Where young people’s own ideas become projects with support and a team.",
       "home.contactTitle": "Talk to MASAR",
       "home.contactDesc": "Questions, ideas, volunteering or partnership — write to us through the form and we will reply.",
       "common.tagline": "From Idea to Impact",
@@ -331,13 +324,6 @@
       "activities.c3Title": "أيام تطوع مجتمعي",
       "activities.c3Desc": "شباب متطوعون يخدمون حيّهم معاً — حملات نظافة وتوعية وأنشطة دعم للعائلات.",
       "activities.cta": "اقترح نشاطاً أو انضم إلى الفريق",
-      "areas.title": "خمسة مسارات، هدف واحد",
-      "areas.desc": "كل ما تفعله مَسار يبدأ من المكان نفسه: ناس في ماوسة يتعلمون ويبدعون ويتطوعون معاً. هذه هي المسارات الخمسة التي يتجسد عبرها العمل على الأرض.",
-      "areas.p1": "ورش وإرشاد يحوّلان الفضول إلى مهارات — للأطفال والشباب والعائلات.",
-      "areas.p2": "حاسوب وإبداع وثقة رقمية — من الصفر، خطوة بخطوة.",
-      "areas.p3": "جيران يساعدون جيرانهم: تطوع يقوّي ماوسة من الداخل.",
-      "areas.p4": "قصص وفن وتراث محلي — فضاء للتعبير يشبه البيت.",
-      "areas.p5": "حيث تصبح أفكار الشباب مشاريع حقيقية بدعم وفريق عمل.",
       "home.contactTitle": "تحدث إلى مَسار",
       "home.contactDesc": "أسئلة أو أفكار أو تطوع أو شراكة — راسلنا عبر الاستمارة وسنرد عليك.",
       "common.tagline": "من الفكرة إلى الأثر",
@@ -708,6 +694,7 @@
     const pageTitle = dict[pagePrefix + "meta.title"] || dict["meta.title"];
     const pageDesc = dict[pagePrefix + "meta.description"] || dict["meta.description"];
     document.title = pageTitle;
+    document.documentElement.classList.remove("i18n-pending");
 
     const description = document.querySelector('meta[name="description"]');
     if (description) description.setAttribute("content", pageDesc);

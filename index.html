@@ -2,6 +2,8 @@
 <html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
+  <script>try{var q=new URLSearchParams(location.search).get("lang");var l=(q==="ar"||q==="en")?q:localStorage.getItem("masar-lang");if(l!=="ar"&&l!=="en")l=(navigator.language||"").toLowerCase().indexOf("ar")===0?"ar":"en";if(l==="ar"){document.documentElement.lang="ar";document.documentElement.dir="rtl";document.documentElement.classList.add("i18n-pending");setTimeout(function(){document.documentElement.classList.remove("i18n-pending")},2500);}}catch(e){}</script>
+  <noscript><style>html.i18n-pending body{opacity:1!important}</style></noscript>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#001BB7">
   <script>
@@ -274,16 +276,16 @@
     <!-- 2: What we do -->
     <section class="work section-light" id="about">
       <div class="container">
-        <div class="work-head" data-reveal>
+        <div class="work-head">
           <div class="section-head-title">
             <h2 class="section-title section-title-start" data-i18n="about.title">About MASAR</h2>
           </div>
           <p class="work-text" data-i18n="about.text">People, ideas and skills are becoming initiatives that last. MASAR is not only a technology hub: education, technology, community, culture and youth initiatives are connected paths, and every person can learn, contribute and build.</p>
         </div>
 
-        <p class="about-story" data-reveal data-i18n="about.story">MASAR's story starts now, in its founding phase. A group of young people in Maoussa is building an initiative that brings education, technology, community, culture and youth projects under one roof — and opening its doors to everyone who wants to learn or contribute as the first initiatives take shape.</p>
+        <p class="about-story" data-i18n="about.story">MASAR's story starts now, in its founding phase. A group of young people in Maoussa is building an initiative that brings education, technology, community, culture and youth projects under one roof — and opening its doors to everyone who wants to learn or contribute as the first initiatives take shape.</p>
 
-        <div class="about-cards" data-reveal>
+        <div class="about-cards">
           <article class="about-card">
             <div class="card-heading">
               <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-lightbulb"></use></svg></span>
@@ -312,83 +314,161 @@
     <!-- 3: Areas of work -->
     <section class="work section-white" id="focus">
       <div class="container">
-        <div class="focus-head" data-reveal>
+        <div class="focus-head">
           <div class="section-head-title">
-            <h2 class="section-title section-title-start" data-i18n="areas.title">Five paths, one goal</h2>
+            <h2 class="section-title section-title-start" data-i18n="focus.title">Areas of work</h2>
           </div>
-          <p class="section-desc section-desc-start" data-i18n="areas.desc">Everything MASAR does starts in the same place: people in Maoussa learning, creating and volunteering together. These are the five paths through which the work takes shape on the ground.</p>
+          <p class="section-desc section-desc-start" data-i18n="focus.desc">These are the areas MASAR is being built around. Each one describes intentions and examples of initiatives we may develop as the founding phase grows — not a list of finished programs.</p>
         </div>
 
-        <ol class="area-rows" data-reveal>
-        <li>
-          <a class="area-row" href="what-we-do.html#education">
-            <span class="area-index" aria-hidden="true">01</span>
-            <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-cap"></use></svg></span>
-            <span class="area-copy">
-              <h3 data-i18n="programs.p1.title">Education &amp; personal development</h3>
-              <p data-i18n="areas.p1">Workshops and mentoring that turn curiosity into skills — for children, youth and families.</p>
-            </span>
-            <svg class="icon area-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>
-          </a>
-        </li>
-        <li>
-          <a class="area-row" href="what-we-do.html#technology">
-            <span class="area-index" aria-hidden="true">02</span>
-            <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg></span>
-            <span class="area-copy">
-              <h3 data-i18n="programs.p2.title">Technology &amp; innovation</h3>
-              <p data-i18n="areas.p2">Computers, creativity and digital confidence — starting from zero, step by step.</p>
-            </span>
-            <svg class="icon area-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>
-          </a>
-        </li>
-        <li>
-          <a class="area-row" href="what-we-do.html#community">
-            <span class="area-index" aria-hidden="true">03</span>
-            <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg></span>
-            <span class="area-copy">
-              <h3 data-i18n="programs.p3.title">Community engagement &amp; volunteering</h3>
-              <p data-i18n="areas.p3">Neighbours helping neighbours: volunteering that strengthens Maoussa from inside.</p>
-            </span>
-            <svg class="icon area-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>
-          </a>
-        </li>
-        <li>
-          <a class="area-row" href="what-we-do.html#culture">
-            <span class="area-index" aria-hidden="true">04</span>
-            <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-lightbulb"></use></svg></span>
-            <span class="area-copy">
-              <h3 data-i18n="programs.p4.title">Culture &amp; creativity</h3>
-              <p data-i18n="areas.p4">Stories, art and local heritage — a space for expression that sounds like home.</p>
-            </span>
-            <svg class="icon area-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>
-          </a>
-        </li>
-        <li>
-          <a class="area-row" href="what-we-do.html#youth">
-            <span class="area-index" aria-hidden="true">05</span>
-            <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-rocket"></use></svg></span>
-            <span class="area-copy">
-              <h3 data-i18n="programs.p5.title">Youth initiatives &amp; projects</h3>
-              <p data-i18n="areas.p5">Where young people’s own ideas become projects with support and a team.</p>
-            </span>
-            <svg class="icon area-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>
-          </a>
-        </li>
-        </ol>
+        <div class="tabs" data-tabs>
+          <div class="tab-list" role="tablist" aria-label="Our areas" data-i18n-aria="tabs.aria">
+            <button class="tab-btn is-active" type="button" role="tab" id="tab-education" aria-selected="true" aria-controls="panel-education" data-tab="education" tabindex="0">
+              <span class="tab-index">01</span>
+              <span class="tab-label">
+                <span class="tab-name" data-i18n="tab.training">Education &amp; development</span>
+                <span class="tab-sub" data-i18n="tab.trainingSub">Learning &amp; personal growth</span>
+              </span>
+            </button>
+
+            <button class="tab-btn" type="button" role="tab" id="tab-technology" aria-selected="false" aria-controls="panel-technology" data-tab="technology" tabindex="-1">
+              <span class="tab-index">02</span>
+              <span class="tab-label">
+                <span class="tab-name" data-i18n="tab.awareness">Technology &amp; innovation</span>
+                <span class="tab-sub" data-i18n="tab.awarenessSub">Digital skills, AI &amp; safety</span>
+              </span>
+            </button>
+
+            <button class="tab-btn" type="button" role="tab" id="tab-community" aria-selected="false" aria-controls="panel-community" data-tab="community" tabindex="-1">
+              <span class="tab-index">03</span>
+              <span class="tab-label">
+                <span class="tab-name" data-i18n="tab.volunteer">Community &amp; volunteering</span>
+                <span class="tab-sub" data-i18n="tab.volunteerSub">Engagement &amp; solidarity</span>
+              </span>
+            </button>
+
+            <button class="tab-btn" type="button" role="tab" id="tab-culture" aria-selected="false" aria-controls="panel-culture" data-tab="culture" tabindex="-1">
+              <span class="tab-index">04</span>
+              <span class="tab-label">
+                <span class="tab-name" data-i18n="tab.culture">Culture &amp; creativity</span>
+                <span class="tab-sub" data-i18n="tab.cultureSub">Expression &amp; identity</span>
+              </span>
+            </button>
+
+            <button class="tab-btn" type="button" role="tab" id="tab-youth" aria-selected="false" aria-controls="panel-youth" data-tab="youth" tabindex="-1">
+              <span class="tab-index">05</span>
+              <span class="tab-label">
+                <span class="tab-name" data-i18n="tab.projects">Youth initiatives</span>
+                <span class="tab-sub" data-i18n="tab.projectsSub">Projects &amp; idea labs</span>
+              </span>
+            </button>
+          </div>
+
+          <div class="tab-panels">
+            <article class="tab-panel is-active" id="panel-education" role="tabpanel" aria-labelledby="tab-education" data-panel="education">
+              <span class="tab-watermark" aria-hidden="true">01</span>
+              <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-cap"></use></svg></span>
+              <div class="tab-copy">
+                <h3 data-i18n="programs.p1.title">Education &amp; personal development</h3>
+                <p data-i18n="programs.p1.short">Workshops, courses and mentoring that build knowledge, confidence and practical skills for every age.</p>
+                <ul class="tab-topics">
+                  <li data-i18n="programs.p1.t1">Workshops &amp; courses</li>
+                  <li data-i18n="programs.p1.t2">Mentoring</li>
+                  <li data-i18n="programs.p1.t3">Personal growth</li>
+                </ul>
+                <a class="tab-link" href="what-we-do.html#education">
+                  <span data-i18n="tab.link">Explore this area</span>
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="tab-panel" id="panel-technology" role="tabpanel" aria-labelledby="tab-technology" data-panel="technology" hidden>
+              <span class="tab-watermark" aria-hidden="true">02</span>
+              <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-spark"></use></svg></span>
+              <div class="tab-copy">
+                <h3 data-i18n="programs.p2.title">Technology &amp; innovation</h3>
+                <p data-i18n="programs.p2.short">Digital skills, AI literacy and online safety — helping people use technology with confidence, safety and creativity.</p>
+                <ul class="tab-topics">
+                  <li data-i18n="programs.p2.t1">AI &amp; digital tools</li>
+                  <li data-i18n="programs.p2.t2">Online safety</li>
+                  <li data-i18n="programs.p2.t3">Innovation</li>
+                </ul>
+                <a class="tab-link" href="what-we-do.html#technology">
+                  <span data-i18n="tab.link">Explore this area</span>
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="tab-panel" id="panel-community" role="tabpanel" aria-labelledby="tab-community" data-panel="community" hidden>
+              <span class="tab-watermark" aria-hidden="true">03</span>
+              <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg></span>
+              <div class="tab-copy">
+                <h3 data-i18n="programs.p3.title">Community engagement &amp; volunteering</h3>
+                <p data-i18n="programs.p3.short">Volunteering actions and community initiatives that bring people together around local needs.</p>
+                <ul class="tab-topics">
+                  <li data-i18n="programs.p3.t1">Volunteering</li>
+                  <li data-i18n="programs.p3.t2">Community actions</li>
+                  <li data-i18n="programs.p3.t3">Open days</li>
+                </ul>
+                <a class="tab-link" href="what-we-do.html#community">
+                  <span data-i18n="tab.link">Explore this area</span>
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="tab-panel" id="panel-culture" role="tabpanel" aria-labelledby="tab-culture" data-panel="culture" hidden>
+              <span class="tab-watermark" aria-hidden="true">04</span>
+              <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-lightbulb"></use></svg></span>
+              <div class="tab-copy">
+                <h3 data-i18n="programs.p4.title">Culture &amp; creativity</h3>
+                <p data-i18n="programs.p4.short">Cultural activities and creative expression that celebrate local identity and open doors for young talent.</p>
+                <ul class="tab-topics">
+                  <li data-i18n="programs.p4.t1">Culture</li>
+                  <li data-i18n="programs.p4.t2">Creativity</li>
+                  <li data-i18n="programs.p4.t3">Expression</li>
+                </ul>
+                <a class="tab-link" href="what-we-do.html#culture">
+                  <span data-i18n="tab.link">Explore this area</span>
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="tab-panel" id="panel-youth" role="tabpanel" aria-labelledby="tab-youth" data-panel="youth" hidden>
+              <span class="tab-watermark" aria-hidden="true">05</span>
+              <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-rocket"></use></svg></span>
+              <div class="tab-copy">
+                <h3 data-i18n="programs.p5.title">Youth initiatives &amp; projects</h3>
+                <p data-i18n="programs.p5.short">Idea labs and small youth teams that turn local needs into real projects — launched and sustained by young people.</p>
+                <ul class="tab-topics">
+                  <li data-i18n="programs.p5.t1">Idea labs</li>
+                  <li data-i18n="programs.p5.t2">Project teams</li>
+                  <li data-i18n="programs.p5.t3">Local impact</li>
+                </ul>
+                <a class="tab-link" href="what-we-do.html#youth">
+                  <span data-i18n="tab.link">Explore this area</span>
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- 3b: Field activities -->
     <section class="work section-light" id="activities">
       <div class="container">
-        <div class="focus-head" data-reveal>
+        <div class="focus-head">
           <div class="section-head-title">
             <h2 class="section-title section-title-start" data-i18n="activities.title">Our field activities are taking shape</h2>
           </div>
           <p class="section-desc section-desc-start" data-i18n="activities.desc">MASAR is founded — now the work moves to the ground in Maoussa. Our first field activities are in preparation. Dates, places and photos will appear here only when they are real and ready; until then, every card below honestly says so.</p>
         </div>
-        <div class="about-cards" data-reveal>
+        <div class="about-cards">
           <article class="about-card">
             <div class="card-heading">
               <span class="tab-icon"><svg class="icon" aria-hidden="true"><use href="#i-cap"></use></svg></span>
@@ -423,7 +503,7 @@
     <!-- 4: Contact CTA -->
     <section class="section-white" id="next-step">
       <div class="container">
-        <div class="contact-band-inner" data-reveal>
+        <div class="contact-band-inner">
           <h2 data-i18n="home.contactTitle">Talk to MASAR</h2>
           <p data-i18n="home.contactDesc">Questions, ideas, volunteering or partnership — write to us through the form and we will reply.</p>
           <a class="btn btn-primary" href="contact.html"><span data-i18n="nav.contact">Contact</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>

@@ -23,6 +23,7 @@
     root.lang = lang;
     root.dir = isArabic ? "rtl" : "ltr";
     document.title = title;
+    document.documentElement.classList.remove("i18n-pending");
 
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) metaDescription.setAttribute("content", description);

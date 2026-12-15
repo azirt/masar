@@ -2,6 +2,8 @@
 <html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
+  <script>try{var q=new URLSearchParams(location.search).get("lang");var l=(q==="ar"||q==="en")?q:localStorage.getItem("masar-lang");if(l!=="ar"&&l!=="en")l=(navigator.language||"").toLowerCase().indexOf("ar")===0?"ar":"en";if(l==="ar"){document.documentElement.lang="ar";document.documentElement.dir="rtl";document.documentElement.classList.add("i18n-pending");setTimeout(function(){document.documentElement.classList.remove("i18n-pending")},2500);}}catch(e){}</script>
+  <noscript><style>html.i18n-pending body{opacity:1!important}</style></noscript>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#001BB7">
   <script>
@@ -71,7 +73,6 @@
           <svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg>
           <span data-i18n="nav.lang">العربية</span>
         </button>
-        <a class="btn btn-white btn-sm" href="get-involved.html" data-i18n="nav.involved">Get Involved</a>
       </div>
     </div>
   </header>
@@ -159,5 +160,10 @@
       </nav>
     </div>
   </footer>
+  <div class="side-socials">
+    <a href="#" data-social="instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg></a>
+    <a href="#" data-social="facebook" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="#i-facebook"></use></svg></a>
+    <a href="#" data-social="tiktok" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg class="icon" aria-hidden="true"><use href="#i-tiktok"></use></svg></a>
+  </div>
 </body>
 </html>
