@@ -19,18 +19,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://azirt.github.io/masar/discover-programs.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://azirt.github.io/masar/who-we-serve.html</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://azirt.github.io/masar/get-involved.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
