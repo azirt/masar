@@ -36,12 +36,19 @@
   <meta name="twitter:description" content="This page does not exist on the MASAR website.">
   <meta name="twitter:image" content="https://azirt.github.io/masar/assets/og-image.png">
 
-  <link rel="icon" href="/masar/assets/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/masar/assets/apple-touch-icon.png">
-  <link rel="manifest" href="/masar/site.webmanifest">
-  <link rel="preload" href="/masar/assets/fonts/readex-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/masar/fonts.css">
-  <link rel="stylesheet" href="/masar/styles.css">
+  <script>
+    (function () {
+      var base = location.hostname === "azirt.github.io" ? "/masar/" : "/";
+      document.write(
+        '<link rel="icon" href="' + base + 'assets/favicon.svg" type="image/svg+xml">' +
+        '<link rel="apple-touch-icon" href="' + base + 'assets/apple-touch-icon.png">' +
+        '<link rel="manifest" href="' + base + 'site.webmanifest">' +
+        '<link rel="preload" href="' + base + 'assets/fonts/readex-latin.woff2" as="font" type="font/woff2" crossorigin>' +
+        '<link rel="stylesheet" href="' + base + 'fonts.css">' +
+        '<link rel="stylesheet" href="' + base + 'styles.css">'
+      );
+    })();
+  </script>
   <noscript><style>html.i18n-pending body{opacity:1!important}</style></noscript>
 </head>
 <body class="legal-page">
@@ -88,7 +95,19 @@
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
   </svg>
 
-  <script src="/masar/404.js"></script>
+  <script>
+    (function () {
+      var base = location.hostname === "azirt.github.io" ? "/masar/" : "/";
+      if (base === "/") {
+        document.querySelectorAll('[href^="/masar/"]').forEach(function (el) {
+          el.setAttribute("href", el.getAttribute("href").replace("/masar/", "/"));
+        });
+      }
+      var script = document.createElement("script");
+      script.src = base + "404.js";
+      document.body.appendChild(script);
+    })();
+  </script>
   <div class="side-socials">
     <a href="https://www.instagram.com/masar.orga" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg></a>
     <a href="https://www.facebook.com/profile.php?id=61597193112754" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="#i-facebook"></use></svg></a>
