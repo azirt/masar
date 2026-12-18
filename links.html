@@ -4,280 +4,321 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#001BB7">
-  <title>روابط MASAR | من ideia إلى تأثير</title>
+  <meta name="description" content="روابط MASAR الرسمية — مبادرة شبابية مجتمعية في معسرة، معسكر.">
+  <title>روابط MASAR | بدايات صغيرة. أثر أوسع.</title>
+  <link rel="icon" href="assets/masar-logo-blue.svg" type="image/svg+xml">
   <link rel="stylesheet" href="fonts.css">
-  <link rel="stylesheet" href="styles.css">
   <style>
-    /* =========================================================
-       MASAR Links — Professional Redesign
-       Identity: Royal blue #001BB7, Electric #0a36d1, Accent #f09c41
-       Fonts: Readex Pro + IBM Plex Sans Arabic
-       Layout: Professional single-column with hero glow, curves, and MASAR SVG icons
-       ========================================================= */
     :root {
-      --ml-primary: #001bb7;
-      --ml-electric: #0a36d1;
-      --ml-accent: #f09c41;
-      --ml-ink: #0f172a;
-      --ml-muted: #5b6580;
-      --ml-bg: #f4f7ff;
-      --ml-card: #ffffff;
-      --ml-border: rgba(10, 54, 209, 0.14);
-      --ml-radius-lg: 28px;
-      --ml-radius-md: 22px;
-      --ml-shadow-soft: 0 18px 45px rgba(10, 30, 100, 0.08);
-      --ml-shadow-lift: 0 26px 55px rgba(0, 27, 183, 0.14);
-      --ml-ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+      --blue-deep: #001bb7;
+      --blue-electric: #0a36d1;
+      --blue-soft: #eef2ff;
+      --accent: #f09c41;
+      --ink: #0f172a;
+      --muted: #5b6580;
+      --line: rgba(10, 54, 209, 0.14);
+      --surface: #f4f7ff;
+      --white: #ffffff;
+      --radius-lg: 24px;
+      --radius-md: 18px;
+      --shadow-soft: 0 14px 36px rgba(10, 30, 100, 0.08);
+      --shadow-lift: 0 22px 48px rgba(0, 27, 183, 0.16);
+      --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
     }
 
     *, *::before, *::after { box-sizing: border-box; }
-
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
-      background: var(--ml-bg);
-      color: var(--ml-ink);
+      min-height: 100vh;
       font-family: "IBM Plex Sans Arabic", "Readex Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
       font-size: 16px;
-      line-height: 1.65;
+      line-height: 1.75;
+      color: var(--ink);
+      background: var(--surface);
       -webkit-font-smoothing: antialiased;
       text-rendering: optimizeLegibility;
     }
-
-    html[lang="ar"] body {
-      font-family: "IBM Plex Sans Arabic", "Readex Pro", system-ui, sans-serif;
-      line-height: 1.8;
-    }
-
-    img { max-width: 100%; display: block; }
+    img { display: block; max-width: 100%; }
     a { color: inherit; text-decoration: none; }
     :focus-visible {
       outline: 3px solid rgba(10, 54, 209, 0.35);
       outline-offset: 3px;
-      border-radius: 6px;
+      border-radius: 8px;
     }
 
-    /* ===== Page shell ===== */
     .page {
-      max-width: 520px;
-      margin: 0 auto;
-      padding: 0 1.25rem;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
       position: relative;
+      min-height: 100vh;
       overflow-x: hidden;
+      padding: 0 20px 40px;
     }
 
-    /* ===== Top decorative curves (hero style) ===== */
-    .page::before {
+    /* Hero background — same language as masar site */
+    .hero-bg {
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 420px;
+      background: linear-gradient(125deg, #001494 0%, #001bb7 38%, #0a36d1 100%);
+      z-index: 0;
+    }
+    .hero-bg::before {
       content: "";
       position: absolute;
-      inset-block-start: 0;
-      inset-inline: 0;
-      width: 100%;
-      height: 260px;
-      z-index: 0;
+      inset: 0;
       background:
-        linear-gradient(125deg, var(--ml-primary) 0%, #0530c4 52%, var(--ml-electric) 100%);
-      clip-path: polygon(0 0, 100% 0, 100% 78%, 88% 100%, 0 100%);
-    }
-
-    .page::after {
-      content: "";
-      position: absolute;
-      inset-block-start: -120px;
-      inset-inline-end: -180px;
-      width: 640px;
-      height: 640px;
-      z-index: 0;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(120, 170, 255, 0.25), transparent 60%);
+        radial-gradient(ellipse 520px 420px at 15% 20%, rgba(120, 170, 255, 0.28), transparent 70%),
+        radial-gradient(ellipse 380px 320px at 85% 65%, rgba(240, 156, 65, 0.12), transparent 70%);
       pointer-events: none;
     }
-
-    /* ===== Header ===== */
-    header {
-      position: relative;
+    .hero-bg::after {
+      content: "";
+      position: absolute;
+      left: -8%;
+      right: -8%;
+      bottom: -1px;
+      height: 140px;
+      background: var(--surface);
+      clip-path: ellipse(62% 100% at 50% 100%);
+    }
+    /* subtle curve line */
+    .hero-curve {
+      position: absolute;
+      top: 40px;
+      inset-inline-end: -60px;
+      width: 340px;
+      height: 340px;
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 50%;
       z-index: 1;
-      width: 100%;
-      text-align: center;
-      padding: 120px 1rem 2rem;
+      pointer-events: none;
+    }
+    .hero-curve::before {
+      content: "";
+      position: absolute;
+      top: 40px;
+      left: 40px;
+      right: 40px;
+      bottom: 40px;
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 50%;
     }
 
+    .wrap {
+      position: relative;
+      z-index: 2;
+      width: min(100%, 560px);
+      margin: 0 auto;
+    }
+
+    /* Profile header */
+    .profile {
+      padding: 72px 0 28px;
+      text-align: center;
+      color: #fff;
+    }
+    .logo-wrap {
+      width: 112px;
+      height: 112px;
+      margin: 0 auto 20px;
+      border-radius: 30px;
+      background: rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.2);
+      display: grid;
+      place-items: center;
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+    }
     .logo {
-      width: 130px;
+      width: 72px;
       height: auto;
-      margin: 0 auto 1.25rem;
-      filter: drop-shadow(0 8px 20px rgba(0, 27, 183, 0.25));
     }
-
-    header h1 {
-      margin: 0 0 0.5rem;
-      font-size: clamp(1.75rem, 4vw, 2.25rem);
-      font-weight: 800;
-      color: #ffffff;
-      letter-spacing: -0.02em;
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: rgba(255,255,255,0.82);
+      margin-bottom: 14px;
     }
-
-    header p {
+    .eyebrow::before, .eyebrow::after {
+      content: "";
+      width: 18px;
+      height: 1px;
+      background: rgba(255,255,255,0.45);
+      flex: none;
+    }
+    .profile h1 {
       margin: 0;
+      font-size: clamp(2rem, 6vw, 2.8rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      color: #fff;
+    }
+    .profile .tagline {
+      margin: 12px 0 0;
       font-size: 1rem;
-      color: rgba(255, 255, 255, 0.92);
       font-weight: 500;
+      color: rgba(255,255,255,0.9);
+    }
+    .profile .meta {
+      margin: 10px 0 0;
+      font-size: 0.84rem;
+      color: rgba(255,255,255,0.72);
     }
 
-    /* ===== Links stack ===== */
-    .links {
-      position: relative;
-      z-index: 1;
-      width: 100%;
-      padding-bottom: 4rem;
+    /* Links card area */
+    .links-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 32px;
+      padding: 28px 22px;
+      box-shadow: var(--shadow-soft);
     }
-
     .links-title {
-      margin: 0 0 1.5rem;
-      font-size: 1.1rem;
-      font-weight: 700;
-      color: var(--ml-ink);
+      margin: 0 0 18px;
       text-align: center;
-      letter-spacing: -0.01em;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--muted);
     }
-
     .links-list {
       display: flex;
       flex-direction: column;
-      gap: 0.85rem;
-      width: 100%;
+      gap: 12px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
     }
 
     .link {
-      position: relative;
       display: flex;
       align-items: center;
-      gap: 1rem;
-      background: var(--ml-card);
-      border: 1px solid var(--ml-border);
-      border-radius: var(--ml-radius-lg);
-      padding: 1.1rem 1.35rem;
-      color: var(--ml-ink);
-      box-shadow: var(--ml-shadow-soft);
-      transition: transform 0.18s var(--ml-ease-out), box-shadow 0.25s var(--ml-ease-out), border-color 0.18s ease;
-      width: 100%;
-      cursor: pointer;
-      touch-action: manipulation;
+      gap: 14px;
+      min-height: 64px;
+      padding: 14px 16px;
+      background: #fbfcff;
+      border: 1px solid rgba(10, 54, 209, 0.1);
+      border-radius: var(--radius-md);
+      transition: transform 0.18s var(--ease-out), box-shadow 0.22s var(--ease-out), border-color 0.18s ease, background-color 0.18s ease;
+      -webkit-tap-highlight-color: transparent;
     }
-
     .link:hover {
-      transform: translateY(-3px);
-      box-shadow: var(--ml-shadow-lift);
-      border-color: rgba(10, 54, 209, 0.28);
+      transform: translateY(-2px);
+      background: var(--white);
+      border-color: rgba(10, 54, 209, 0.24);
+      box-shadow: 0 12px 28px rgba(0, 27, 183, 0.1);
     }
-
-    .link:active { transform: scale(0.97); }
+    .link:active {
+      transform: scale(0.985);
+    }
 
     .link-icon {
-      width: 2.75rem;
-      height: 2.75rem;
+      width: 46px;
+      height: 46px;
       flex: none;
       display: grid;
       place-items: center;
-      border-radius: 12px;
-      background: linear-gradient(120deg, var(--ml-primary), var(--ml-electric));
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--blue-deep), var(--blue-electric));
       color: #fff;
-      box-shadow: 0 8px 18px rgba(0, 27, 183, 0.3);
+      box-shadow: 0 8px 18px rgba(0, 27, 183, 0.22);
     }
-
     .link-icon svg {
-      width: 1.4rem;
-      height: 1.4rem;
-      fill: #fff;
-    }
-
-    .link-text {
-      flex: 1;
-      text-align: start;
-    }
-
-    .link-text strong {
+      width: 22px;
+      height: 22px;
+      fill: currentColor;
       display: block;
-      font-size: 0.95rem;
-      font-weight: 600;
-      letter-spacing: -0.01em;
+    }
+    .link-icon svg.stroke-icon {
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
     }
 
-    .link-text span {
-      font-size: 0.78rem;
-      color: var(--ml-muted);
+    .link-body {
+      flex: 1;
+      min-width: 0;
+    }
+    .link-label {
+      display: block;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.3;
+    }
+    .link-hint {
+      display: block;
+      margin-top: 3px;
+      font-size: 0.76rem;
+      color: var(--muted);
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
+      direction: ltr;
+      text-align: right;
     }
 
     .link-arrow {
-      width: 2.75rem;
-      height: 2.75rem;
+      width: 34px;
+      height: 34px;
       flex: none;
       display: grid;
       place-items: center;
+      color: var(--blue-electric);
       border-radius: 10px;
-      background: var(--ml-blue-soft, #eef2ff);
-      color: var(--ml-electric);
-      transition: transform 0.18s var(--ml-ease-out);
+      background: var(--blue-soft);
+      transition: transform 0.18s var(--ease-out), background-color 0.18s ease;
     }
-
     .link-arrow svg {
-      width: 1.3rem;
-      height: 1.3rem;
-      fill: currentColor;
+      width: 18px;
+      height: 18px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .link:hover .link-arrow {
+      transform: translateX(-3px);
+      background: #e6ecff;
     }
 
-    .link:hover .link-arrow { transform: translateX(4px); }
-    html[dir="rtl"] .link:hover .link-arrow { transform: translateX(-4px); }
-
-    /* ===== Bottom glow / curves ===== */
-    .page-bottom-glow {
-      position: absolute;
-      inset-block-end: 0;
-      inset-inline: 0;
-      width: 100%;
-      height: 220px;
-      z-index: 0;
-      background:
-        linear-gradient(to bottom, transparent 0%, var(--ml-bg) 100%);
-      clip-path: polygon(0 22%, 100% 22%, 100% 100%, 0 100%);
-    }
-
-    /* ===== Footer ===== */
-    footer {
-      position: relative;
-      z-index: 1;
-      margin-top: auto;
-      padding: 3rem 1rem 2rem;
+    /* Footer */
+    .footer {
+      padding: 28px 8px 0;
       text-align: center;
-      width: 100%;
-      color: var(--ml-muted);
-      font-size: 0.82rem;
+      color: var(--muted);
+      font-size: 0.8rem;
     }
-
-    footer p { margin: 0.25rem 0; }
-
-    footer a {
-      color: var(--ml-primary);
-      text-decoration: none;
+    .footer p { margin: 0; }
+    .footer p + p { margin-top: 8px; }
+    .footer a {
+      color: var(--blue-deep);
       font-weight: 600;
+      text-decoration: underline;
+      text-decoration-color: rgba(0, 27, 183, 0.3);
+      text-underline-offset: 3px;
+    }
+    .footer a:hover {
+      text-decoration-color: var(--blue-deep);
     }
 
-    footer a:hover { text-decoration: underline; }
-
-    /* ===== Responsive ===== */
-    @media (max-width: 600px) {
-      .page { padding: 0 1rem; }
-      header { padding: 110px 1rem 1.5rem; }
-      header h1 { font-size: 1.5rem; }
-      .link { padding: 1rem 1.15rem; }
-      .link-icon { width: 2.5rem; height: 2.5rem; }
-      .link-arrow { width: 2.5rem; height: 2.5rem; }
+    @media (max-width: 480px) {
+      .page { padding: 0 14px 32px; }
+      .profile { padding-top: 58px; }
+      .logo-wrap { width: 100px; height: 100px; border-radius: 26px; }
+      .logo { width: 64px; }
+      .links-card { padding: 22px 16px; border-radius: 26px; }
+      .link { padding: 12px 14px; gap: 12px; }
+      .link-icon { width: 42px; height: 42px; }
+      .link-hint { font-size: 0.72rem; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -285,76 +326,99 @@
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
       }
     }
   </style>
 </head>
 <body>
   <div class="page">
-    <header>
-      <img class="logo" src="assets/masar-logo-white.svg" alt="MASAR">
-      <h1>MASAR</h1>
-      <p>From Idea to Impact</p>
-    </header>
+    <div class="hero-bg" aria-hidden="true">
+      <span class="hero-curve"></span>
+    </div>
 
-    <nav class="links" aria-label="روابط MASAR">
-      <h2 class="links-title">تواصل معنا</h2>
+    <div class="wrap">
+      <header class="profile">
+        <div class="logo-wrap">
+          <img class="logo" src="assets/masar-logo-white.svg" alt="شعار MASAR" width="72" height="72">
+        </div>
+        <p class="eyebrow">مبادرة شبابية مجتمعية</p>
+        <h1>MASAR</h1>
+        <p class="tagline">بدايات صغيرة. أثر أوسع.</p>
+        <p class="meta">معسرة، ولاية معسكر · الجزائر</p>
+      </header>
 
-      <a class="link" href="https://azirt.github.io/masar/" target="_blank" rel="noopener noreferrer">
-        <span class="link-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-        </span>
-        <span class="link-text"><strong>الموقع الرسمي</strong><span>azirt.github.io/masar</span></span>
-        <span class="link-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
-      </a>
+      <main class="links-card" aria-labelledby="links-title">
+        <h2 class="links-title" id="links-title">الروابط الرسمية</h2>
+        <ul class="links-list">
+          <li>
+            <a class="link" href="https://masar-dz.vercel.app/" target="_blank" rel="noopener noreferrer">
+              <span class="link-icon" aria-hidden="true">
+                <svg class="stroke-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg>
+              </span>
+              <span class="link-body">
+                <span class="link-label">الموقع الرسمي</span>
+                <span class="link-hint">masar-dz.vercel.app</span>
+              </span>
+              <span class="link-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6"/><path d="M3 12h16"/></svg>
+              </span>
+            </a>
+          </li>
 
-      <a class="link" href="https://www.instagram.com/azirt.masar" target="_blank" rel="noopener noreferrer">
-        <span class="link-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="16.5" cy="7.5" r="1.5"/></svg>
-        </span>
-        <span class="link-text"><strong>إنستغرام</strong><span>instagram.com/azirt.masar</span></span>
-        <span class="link-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
-      </a>
+          <li>
+            <a class="link" href="https://www.instagram.com/masar.orga" target="_blank" rel="noopener noreferrer">
+              <span class="link-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm0 2h10c1.66 0 3 1.34 3 3v10c0 1.66-1.34 3-3 3H7c-1.66 0-3-1.34-3-3V7c0-1.66 1.34-3 3-3zm10.5 1.5a1 1 0 100 2 1 1 0 000-2zM12 7a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6z"/></svg>
+              </span>
+              <span class="link-body">
+                <span class="link-label">إنستغرام</span>
+                <span class="link-hint">@masar.orga</span>
+              </span>
+              <span class="link-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6"/><path d="M3 12h16"/></svg>
+              </span>
+            </a>
+          </li>
 
-      <a class="link" href="https://www.facebook.com/azirtm" target="_blank" rel="noopener noreferrer">
-        <span class="link-icon">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.808 4.207 10.638 9.754 11.834v-8.285h-2.54v-3.312h2.54V7.98c0-2.993 1.792-4.605 4.533-4.605 1.304 0 2.686.228 2.686.228v3.246l-1.918 1.314c-1.212.831-1.616 1.593-1.616 2.448v1.491h2.859c-.274 1.527-.466 3.051-.466 4.709v3.825h-5.157c-.597 0-1.183.092-1.183.556v3.533c0 .462.586.556 1.183.556h4.913v4.709h-7.858v-4.709h2.859c.276 0 .699-.094 1.183-.556v-3.533c0-.463-.907-.556-1.183-.556h-2.859V12.073z"/></svg>
-        </span>
-        <span class="link-text"><strong>فيسبوك</strong><span>facebook.com/azirtm</span></span>
-        <span class="link-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
-      </a>
+          <li>
+            <a class="link" href="https://www.facebook.com/profile.php?id=61597193112754" target="_blank" rel="noopener noreferrer">
+              <span class="link-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 10-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46H15.2c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0022 12z"/></svg>
+              </span>
+              <span class="link-body">
+                <span class="link-label">فيسبوك</span>
+                <span class="link-hint">MASAR on Facebook</span>
+              </span>
+              <span class="link-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6"/><path d="M3 12h16"/></svg>
+              </span>
+            </a>
+          </li>
 
-      <a class="link" href="https://www.tiktok.com/@ecoknowledge" target="_blank" rel="noopener noreferrer">
-        <span class="link-icon">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
-        </span>
-        <span class="link-text"><strong>تيك توك</strong><span>tiktok.com/@ecoknowledge</span></span>
-        <span class="link-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
-      </a>
+          <li>
+            <a class="link" href="https://www.tiktok.com/@masar.org" target="_blank" rel="noopener noreferrer">
+              <span class="link-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.3 0 .59.04.88.1V9.01a6.33 6.33 0 00-.88-.06 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.75a4.85 4.85 0 01-1.01-.06z"/></svg>
+              </span>
+              <span class="link-body">
+                <span class="link-label">تيك توك</span>
+                <span class="link-hint">@masar.org</span>
+              </span>
+              <span class="link-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6"/><path d="M3 12h16"/></svg>
+              </span>
+            </a>
+          </li>
 
-      <a class="link" href="https://wa.me/213550000000" target="_blank" rel="noopener noreferrer">
-        <span class="link-icon">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-4.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/></svg>
-        </span>
-        <span class="link-text"><strong>واتساب</strong><span>wa.me/213550000000</span></span>
-        <span class="link-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
-      </a>
+        </ul>
+      </main>
 
-      <a class="link" href="mailto:masar.orga@gmail.com" target="_blank" rel="noopener noreferrer">
-        <span class="link-icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-        </span>
-        <span class="link-text"><strong>البريد الإلكتروني</strong><span>masar.orga@gmail.com</span></span>
-        <span class="link-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
-      </a>
-    </nav>
-
-    <div class="page-bottom-glow"></div>
-
-    <footer>
-      <p>© 2026 MASAR — مبادرة شبابية في معصرة، معسكر</p>
-      <p><a href="https://azirt.github.io/masar/privacy.html">سياسة الخصوصية</a> · <a href="https://azirt.github.io/masar/terms.html">شروط الاستخدام</a></p>
-    </footer>
+      <footer class="footer">
+        <p>© 2026 MASAR — مبادرة شبابية مجتمعية</p>
+        <p><a href="https://masar-dz.vercel.app/privacy.html">سياسة الخصوصية</a> · <a href="https://masar-dz.vercel.app/terms.html">شروط الاستخدام</a></p>
+      </footer>
+    </div>
   </div>
 </body>
 </html>
