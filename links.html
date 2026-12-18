@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#001BB7">
+  <title>روابط MASAR</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    :root {
+      --primary: #001BB7;
+      --primary-hover: #0022cc;
+      --accent: #f09c41;
+      --bg: #f4f7ff;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #5b6580;
+      --border: rgba(10, 54, 209, 0.14);
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(0, 27, 183, 0.08);
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "IBM Plex Sans Arabic", "Readex Pro", system-ui, sans-serif;
+      line-height: 1.7;
+    }
+    .page {
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+    .logo {
+      width: 120px;
+      height: auto;
+      margin-bottom: 1rem;
+    }
+    header h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: -0.02em;
+    }
+    header p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .link {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.25rem;
+      text-decoration: none;
+      color: var(--text);
+      box-shadow: var(--shadow);
+      transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+    }
+    .link:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 36px rgba(0, 27, 183, 0.12);
+      border-color: rgba(10, 54, 209, 0.28);
+    }
+    .link-icon {
+      width: 2.2rem;
+      height: 2.2rem;
+      flex: none;
+      display: grid;
+      place-items: center;
+      border-radius: 10px;
+      background: linear-gradient(120deg, var(--primary), #0a36d1);
+      color: white;
+    }
+    .link-icon svg {
+      width: 1.2rem;
+      height: 1.2rem;
+    }
+    .link-text {
+      flex: 1;
+      text-align: start;
+    }
+    .link-text strong {
+      display: block;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+    .link-text span {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 3rem;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.5rem; }
+      .link { padding: 0.9rem 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <img class="logo" src="assets/masar-logo-blue.svg" alt="MASAR">
+      <h1>MASAR</h1>
+      <p>From Idea to Impact</p>
+    </header>
+
+    <nav class="links" aria-label="روابط MASAR">
+      <a class="link" href="https://azirt.github.io/masar/" target="_blank" rel="noopener noreferrer">
+        <span class="link-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </span>
+        <span class="link-text"><strong>الموقع الرسمي</strong><span>azirt.github.io/masar</span></span>
+      </a>
+
+      <a class="link" href="https://www.instagram.com/azirt.masar" target="_blank" rel="noopener noreferrer">
+        <span class="link-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="16.5" cy="7.5" r="1.5"/></svg>
+        </span>
+        <span class="link-text"><strong>إنستغرام</strong><span>instagram.com/azirt.masar</span></span>
+      </a>
+
+      <a class="link" href="https://www.facebook.com/azirtm" target="_blank" rel="noopener noreferrer">
+        <span class="link-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.808 4.207 10.638 9.754 11.834v-8.285h-2.54v-3.312h2.54V7.98c0-2.993 1.792-4.605 4.533-4.605 1.304 0 2.686.228 2.686.228v3.246l-1.918 1.314c-1.212.831-1.616 1.593-1.616 2.448v1.491h2.859c-.274 1.527-.466 3.051-.466 4.709v3.825h-5.157c-.597 0-1.183.092-1.183.556v3.533c0 .462.586.556 1.183.556h4.913v4.709h-7.858v-4.709h2.859c.276 0 .699-.094 1.183-.556v-3.533c0-.463-.907-.556-1.183-.556h-2.859V12.073z"/></svg>
+        </span>
+        <span class="link-text"><strong>فيسبوك</strong><span>facebook.com/azirtm</span></span>
+      </a>
+
+      <a class="link" href="https://www.tiktok.com/@ecoknowledge" target="_blank" rel="noopener noreferrer">
+        <span class="link-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+        </span>
+        <span class="link-text"><strong>تيك توك</strong><span>tiktok.com/@ecoknowledge</span></span>
+      </a>
+
+      <a class="link" href="https://wa.me/213550000000" target="_blank" rel="noopener noreferrer">
+        <span class="link-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-4.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/></svg>
+        </span>
+        <span class="link-text"><strong>واتساب</strong><span>wa.me/213550000000</span></span>
+      </a>
+
+      <a class="link" href="mailto:masar.orga@gmail.com" target="_blank" rel="noopener noreferrer">
+        <span class="link-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        </span>
+        <span class="link-text"><strong>البريد الإلكتروني</strong><span>masar.orga@gmail.com</span></span>
+      </a>
+    </nav>
+
+    <footer>
+      <p>© 2026 MASAR — مبادرة شبابية في معصرة، معسكر</p>
+      <p><a href="https://azirt.github.io/masar/privacy.html">سياسة الخصوصية</a> · <a href="https://azirt.github.io/masar/terms.html">شروط الاستخدام</a></p>
+    </footer>
+  </div>
+</body>
+</html>
