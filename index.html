@@ -184,6 +184,9 @@
           <path d="M-140 650 C 120 300, 310 300, 470 560 C 620 800, 760 180, 930 440 C 1060 640, 1200 260, 1580 520"/>
           <path d="M-180 720 C 100 380, 330 380, 500 620 C 660 850, 800 250, 980 500 C 1110 680, 1250 320, 1620 580"/>
           <path d="M1180 -80 C 1010 160, 1260 300, 1080 540"/>
+          <path class="route-line" d="M-80 120 C 180 60, 330 250, 560 215 C 800 178, 900 55, 1100 105 C 1280 150, 1340 320, 1520 280"/>
+          <circle class="route-node" cx="560" cy="215" r="4"/>
+          <circle class="route-node" cx="1100" cy="105" r="4"/>
         </svg>
       </div>
       <div class="hero-glow" aria-hidden="true"></div>
@@ -209,11 +212,11 @@
               <span data-i18n="hero.ctaDiscover">Discover MASAR</span>
               <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
             </a>
-            <a class="btn btn-outline-light" href="initiatives.html">
+            <a class="hero-link" href="initiatives.html">
               <span data-i18n="hero.ctaInitiatives">Explore Our Initiatives</span>
               <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
             </a>
-            <a class="btn btn-outline-light" href="get-involved.html">
+            <a class="hero-link" href="get-involved.html">
               <span data-i18n="hero.ctaInvolved">Get Involved</span>
               <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
             </a>
@@ -258,7 +261,7 @@
           <div class="section-head-title">
             <h2 class="section-title section-title-start" data-i18n="about.title">About MASAR</h2>
           </div>
-          <p class="work-text" data-i18n="about.text">We are a youth community initiative, not a company or a large institution. MASAR began with a small group of young people in Maoussa who wanted to learn, create and contribute — and grew into a space where ideas become shared experiences and community projects.</p>
+          <p class="work-text" data-i18n="about.text">We are a youth community initiative, not a company or a large institution — a space where local ideas become shared experiences and community projects.</p>
         </div>
 
         <p class="about-story" data-i18n="about.story">MASAR began with a small group of young people in Maoussa, Mascara, who wanted to learn together and do something useful for their community. There was no grand building or large budget — only ideas, skills and the wish to start.</p>
@@ -291,7 +294,12 @@
     </section>
 
     <!-- 2b: How we work -->
-    <section class="how-section" id="how">
+    <section class="how-section has-route" id="how">
+      <div class="section-route" data-reveal aria-hidden="true">
+        <svg viewBox="0 0 1440 560" preserveAspectRatio="none">
+          <path class="route-line" d="M-40 500 C 180 420, 290 250, 520 280 C 760 312, 860 470, 1080 420 C 1240 384, 1350 250, 1480 280" vector-effect="non-scaling-stroke"/>
+        </svg>
+      </div>
       <div class="container">
         <div class="how-head">
           <p class="eyebrow eyebrow-light" data-i18n="how.kicker">How we work</p>
@@ -328,7 +336,12 @@
     </section>
 
     <!-- 3: Areas of work -->
-    <section class="work section-white" id="focus">
+    <section class="work section-white has-route" id="focus">
+      <div class="section-route" data-reveal aria-hidden="true">
+        <svg viewBox="0 0 1440 620" preserveAspectRatio="none">
+          <path class="route-line" d="M-60 140 C 190 60, 320 210, 540 180 C 790 144, 900 450, 1120 430 C 1280 414, 1360 520, 1500 560" vector-effect="non-scaling-stroke"/>
+        </svg>
+      </div>
       <div class="container">
         <div class="focus-head">
           <div class="section-head-title">
@@ -475,7 +488,6 @@
 
     <div class="container footer-bottom">
       <p>© <span id="year">2026</span> MASAR. <span data-i18n="footer.rights">All rights reserved.</span></p>
-      <p class="footer-bottom-tagline" data-i18n="common.tagline">Small Beginnings. Wider Impact.</p>
     </div>
   </footer>
 

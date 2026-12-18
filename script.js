@@ -130,7 +130,7 @@
 
 
       "about.title": "About MASAR",
-      "about.text": "We are a youth community initiative, not a company or a large institution. MASAR began with a small group of young people in Maoussa who wanted to learn, create and contribute — and grew into a space where ideas become shared experiences and community projects.",
+      "about.text": "We are a youth community initiative, not a company or a large institution — a space where local ideas become shared experiences and community projects.",
       "about.story": "MASAR began with a small group of young people in Maoussa, Mascara, who wanted to learn together and do something useful for their community. There was no grand building or large budget — only ideas, skills and the wish to start.",
       "about.story2": "We chose a name that means “path”: a simple route from an idea to an experience, and from an experience to a project that serves people. Step by step, and with the community around us, that path keeps growing.",
       "about.whyTitle": "Why MASAR Exists",
@@ -241,7 +241,6 @@
       "initiatives.emptyTitle": "Our first public initiatives will appear here",
       "initiatives.emptyDesc": "We are currently documenting our work and shaping our first projects. Nothing is published yet — follow our official channels or get in touch to share an idea.",
       "initiatives.emptyCta": "Suggest an initiative",
-      "initiatives.emptyCta2": "Get involved",
       "initiatives.audienceLabel": "Audience",
       "initiatives.categoryLabel": "Category",
       "initiatives.dateLabel": "Date / Period",
@@ -466,7 +465,7 @@
 
 
       "about.title": "عن مَسار",
-      "about.text": "نحن مبادرة شبابية مجتمعية، لا شركة ولا مؤسسة كبيرة. بدأت مَسار بمجموعة صغيرة من الشباب في ماوسة أرادوا التعلّم والإبداع والمساهمة، ونمت لتصبح فضاءً تتحول فيه الأفكار إلى تجارب مشتركة ومشاريع مجتمعية.",
+      "about.text": "نحن مبادرة شبابية مجتمعية، لا شركة ولا مؤسسة كبيرة — فضاء تتحول فيه الأفكار المحلية إلى تجارب مشتركة ومشاريع مجتمعية.",
       "about.story": "بدأت مَسار بمجموعة صغيرة من الشباب في ماوسة، معسكر، أرادوا التعلّم معاً وفعل شيء نافع لمجتمعهم. لم يكن هناك مبنى كبير ولا ميزانية ضخمة — فقط أفكار ومهارات ورغبة في البدء.",
       "about.story2": "اخترنا اسماً يعني «الطريق»: مسار بسيط من الفكرة إلى التجربة، ومن التجربة إلى مشروع يخدم الناس. خطوة بخطوة، ومع المجتمع من حولنا، يواصل هذا المسار نموه.",
       "about.whyTitle": "لماذا توجد مَسار",
@@ -579,7 +578,6 @@
       "initiatives.emptyTitle": "ستظهر مبادراتنا الأولى هنا",
       "initiatives.emptyDesc": "نوثّق عملنا حالياً ونصوغ مشاريعنا الأولى. لم يُنشر شيء بعد — تابعوا قنواتنا الرسمية أو تواصلوا معنا لمشاركة فكرة.",
       "initiatives.emptyCta": "اقترح مبادرة",
-      "initiatives.emptyCta2": "شارك معنا",
       "initiatives.audienceLabel": "الفئة المستهدفة",
       "initiatives.categoryLabel": "التصنيف",
       "initiatives.dateLabel": "التاريخ / الفترة",
