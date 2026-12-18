@@ -684,6 +684,18 @@
   const langToggle = document.getElementById("langToggle");
   const menuToggle = document.getElementById("menuToggle");
   const mobileMenu = document.getElementById("mobileMenu");
+  const menuPath = document.getElementById("menuTogglePath");
+  const MENU_ICON = "M4 7h16M4 12h16M4 17h16";
+  const CLOSE_ICON = "m6 6 12 12M18 6 6 18";
+  const menuMorph = menuPath && window.Morphicons
+    ? window.Morphicons.createMorph(menuPath, MENU_ICON, { reducedMotion: "user" })
+    : null;
+  function setMenuIcon(open) {
+    if (!menuPath) return;
+    const d = open ? CLOSE_ICON : MENU_ICON;
+    if (menuMorph) menuMorph.morphTo(d);
+    else menuPath.setAttribute("d", d);
+  }
   const drawerOverlay = document.getElementById("drawerOverlay");
   const drawerClose = document.getElementById("drawerClose");
   const header = document.querySelector(".site-header");
@@ -840,6 +852,7 @@
     mobileMenu.classList.remove("is-closing");
     if (drawerOverlay) drawerOverlay.classList.remove("is-closing");
     menuToggle.setAttribute("aria-expanded", "true");
+    setMenuIcon(true);
     mobileMenu.hidden = false;
     if (drawerOverlay) drawerOverlay.hidden = false;
     document.body.classList.add("drawer-open");
@@ -866,6 +879,7 @@
 
     const target = lastFocused && lastFocused !== document.body ? lastFocused : menuToggle;
     lastFocused = null;
+    setMenuIcon(false);
     if (restoreFocus !== false && target && typeof target.focus === "function") target.focus();
 
     if (drawerCloseTimer) {

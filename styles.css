@@ -342,18 +342,6 @@ textarea {
   height: 22px;
 }
 
-.menu-toggle .icon-close {
-  display: none;
-}
-
-.menu-toggle[aria-expanded="true"] .icon-open {
-  display: none;
-}
-
-.menu-toggle[aria-expanded="true"] .icon-close {
-  display: block;
-}
-
 /* ---------------- Discovery rail ---------------- */
 
 .discovery-rail {
