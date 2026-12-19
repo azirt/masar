@@ -10,7 +10,7 @@ Live site: <https://azirt.github.io/masar/>
 
 | Page | Purpose |
 | --- | --- |
-| `index.html` | Home: hero, about MASAR, how we work, areas of work, FAQ preview, contact prompt |
+| `index.html` | Home: hero, about MASAR, our initiatives, areas of work, FAQ preview, contact prompt |
 | `about.html` | About MASAR: vision, mission, philosophy and values |
 | `what-we-do.html` | The four areas of work in detail |
 | `initiatives.html` | Initiatives and projects; only confirmed, real initiatives are listed (currently in a wait state until documented) |
