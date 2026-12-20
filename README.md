@@ -4,7 +4,7 @@ Bilingual (English / Arabic) static website for **مَسار | MASAR**, a youth 
 
 > **Small Beginnings. Wider Impact.**
 
-Live site: <https://azirt.github.io/masar/>
+Live site: <https://masar-dz.vercel.app/>
 
 ## Pages
 
@@ -57,7 +57,7 @@ The site has no build step and no runtime dependencies.
 Edit `config.js`:
 
 - **`formEndpoint`** — Formspree endpoint (`maejwoze` is configured). If empty, the form shows a friendly "not connected" notice instead of pretending to send.
-- **`siteUrl`** — currently `https://azirt.github.io/masar/`. Keep canonical/OG URLs, `sitemap.xml` and `robots.txt` in sync if the domain changes.
+- **`siteUrl`** — currently `https://masar-dz.vercel.app/`. Keep canonical/OG URLs, `sitemap.xml` and `robots.txt` in sync if the domain changes.
 - **`email`** — public contact email shown on the site.
 - **`whatsappNumber`** and **`whatsappMessage`** — the WhatsApp button stays hidden until a valid number (8+ digits) is set.
 - **`social`** — Instagram, Facebook and TikTok URLs; empty values hide the icon.
@@ -83,7 +83,7 @@ Hidden path fields are disabled, so they are never validated or submitted. On su
 
 ## Deploy (GitHub Pages)
 
-The repository publishes to `https://azirt.github.io/masar/`:
+The repository publishes to `https://masar-dz.vercel.app/`:
 
 1. Push `main` to `origin`.
 2. Keep **Settings → Pages** on **Deploy from a branch**, branch `main`, folder `/ (root)`.

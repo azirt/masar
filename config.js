@@ -18,7 +18,7 @@ window.MASAR_CONFIG = {
 
   /* Public site URL — keep in sync with canonical/OG tags, sitemap.xml and robots.txt.
      Temporary GitHub Pages URL until the official short domain is available; then update every canonical/OG/sitemap/robots reference together. */
-  siteUrl: "https://azirt.github.io/masar/",
+  siteUrl: "https://masar-dz.vercel.app/",
 
   /* Leave empty until the official number is available — the button stays hidden. */
   whatsappNumber: "",

@@ -1,57 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://azirt.github.io/masar/</loc>
+    <loc>https://masar-dz.vercel.app/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://azirt.github.io/masar/about.html</loc>
+    <loc>https://masar-dz.vercel.app/about.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://azirt.github.io/masar/what-we-do.html</loc>
+    <loc>https://masar-dz.vercel.app/what-we-do.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://azirt.github.io/masar/initiatives.html</loc>
+    <loc>https://masar-dz.vercel.app/initiatives.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://azirt.github.io/masar/get-involved.html</loc>
+    <loc>https://masar-dz.vercel.app/get-involved.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://azirt.github.io/masar/contact.html</loc>
+    <loc>https://masar-dz.vercel.app/contact.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://azirt.github.io/masar/faq.html</loc>
+    <loc>https://masar-dz.vercel.app/faq.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://azirt.github.io/masar/privacy.html</loc>
+    <loc>https://masar-dz.vercel.app/privacy.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://azirt.github.io/masar/terms.html</loc>
+    <loc>https://masar-dz.vercel.app/terms.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://masar-dz.vercel.app/links.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
   </url>
 </urlset>
