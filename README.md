@@ -20,6 +20,7 @@ Live site: <https://masar-dz.vercel.app/>
 | `privacy.html` | Privacy policy |
 | `terms.html` | Terms of use |
 | `404.html` | Bilingual not-found page |
+| `links.html` | Official links page (Arabic, standalone) |
 
 
 
@@ -30,17 +31,18 @@ Live site: <https://masar-dz.vercel.app/>
 | `styles.css` | Design system, layout, RTL rules and responsive breakpoints |
 | `script.js` | Language dictionaries (EN/AR), language switching, navigation, mobile drawer, reveals, FAQ accordion, contact form and Formspree submission |
 | `config.js` | Contact form endpoint, site URL, email, WhatsApp and social links |
-| `privacy.js` | Language toggle for the privacy page |
-| `404.js` / inline scripts | Language toggle and path handling for the not-found page |
+| `privacy.js` | Bilingual rendering for the privacy page |
+| `404.js` | Bilingual rendering and path handling for the not-found page |
 | `fonts.css` | Self-hosted `@font-face` declarations |
 | `assets/fonts/` | Readex Pro + IBM Plex Sans Arabic woff2 subsets (SIL OFL) |
 | `assets/masar-logo-white.svg` / `-blue.svg` / `-ink.svg` / `.svg` | Wordmark variants and tile lockup |
 | `assets/favicon.svg`, `assets/apple-touch-icon.png` | Icons |
 | `assets/og-image.png` | 1200×630 social sharing image |
-| `assets/social-source.html` | Unlinked `noindex` source layout used to regenerate the social image |
+| `assets/social-source.html` | Local `noindex` source layout used to regenerate the social image (excluded from deploy via `.vercelignore`) |
 | `assets/vendor/morphicons/` | Locally vendored `morphicons/dom` v2.0.2 (MIT) used to morph the mobile menu icon (☰ ↔ ✕); see its `LICENSE` |
 | `site.webmanifest` | PWA metadata and icons |
-| `sitemap.xml`, `robots.txt`, `.nojekyll` | Search engine and GitHub Pages support |
+| `sitemap.xml`, `robots.txt`, `.nojekyll` | Search engine support and legacy GitHub Pages flag |
+| `vercel.json` | Vercel response headers: CSP and security headers, asset caching |
 
 ## Run
 
@@ -75,25 +77,25 @@ Hidden path fields are disabled, so they are never validated or submitted. On su
 
 ## Language and accessibility
 
-- The EN/AR toggle persists in `localStorage` and switches `dir` between `ltr` and `rtl`. First-time visitors get Arabic when their browser language is Arabic; an inline script applies the saved language before paint.
+- The EN/AR toggle on the home page persists in `localStorage` and switches `dir` between `ltr` and `rtl`. First-time visitors get Arabic when their browser language is Arabic; an inline script applies the saved language before paint.
 - `?lang=ar` / `?lang=en` opens a page directly in that language and remembers it.
 - All visible strings live in the two dictionaries in `script.js` via `data-i18n` (the privacy page uses `data-en` / `data-ar`).
 - The mobile header menu opens a side drawer with overlay, focus trapping, Escape-to-close and scroll lock; its icon morphs between menu and close.
 - `prefers-reduced-motion` disables transitions, scroll reveals and icon morph animation.
 
-## Deploy (GitHub Pages)
+## Deploy (Vercel)
 
-The repository publishes to `https://masar-dz.vercel.app/`:
+The official site is served from `https://masar-dz.vercel.app/`:
 
-1. Push `main` to `origin`.
-2. Keep **Settings → Pages** on **Deploy from a branch**, branch `main`, folder `/ (root)`.
-3. Wait for the Pages build.
+1. Push `main` to `origin`; Vercel serves the repository root as a static site.
+2. `vercel.json` adds the security headers (CSP, `nosniff`, frame and referrer policies) and a 7-day cache for `/assets/*`.
+3. `.vercelignore` keeps local-only files such as `assets/social-source.html` out of the deployment.
 
-`.nojekyll` lets GitHub Pages serve the static files directly. If a custom domain is added, update the URL in `config.js`, the canonical/OG tags, `sitemap.xml` and `robots.txt`, and add a `CNAME` file.
+Canonical URLs, Open Graph, `sitemap.xml`, `robots.txt` and `config.js` all use this Vercel domain. `.nojekyll` is kept only for the legacy GitHub Pages mirror, which is not canonical. If a custom domain is added, update the URL in `config.js`, the canonical/OG tags, `sitemap.xml` and `robots.txt`.
 
 ## Fonts
 
-Fonts are self-hosted — no request is made to Google Fonts. `fonts.css` declares the Arabic and Latin subsets with `font-display: swap`; the main files are preloaded in `index.html`. Both families are licensed under the SIL Open Font License.
+Fonts are self-hosted — no request is made to Google Fonts. `fonts.css` declares the Arabic and Latin subsets with `font-display: swap`; the main files are preloaded in the main pages. Both families are licensed under the SIL Open Font License.
 
 ## SEO and social
 

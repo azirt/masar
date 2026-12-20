@@ -1039,7 +1039,7 @@
       text.textContent = currentDict()[key];
     }
     formError.hidden = false;
-    formError.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    formError.scrollIntoView({ behavior: reducedMotion && reducedMotion.matches ? "auto" : "smooth", block: "nearest" });
   }
 
   function setSubmitting(isSubmitting) {
@@ -1103,7 +1103,7 @@
           updatePathFields();
           if (formSuccess) {
             formSuccess.hidden = false;
-            formSuccess.scrollIntoView({ behavior: "smooth", block: "nearest" });
+            formSuccess.scrollIntoView({ behavior: reducedMotion && reducedMotion.matches ? "auto" : "smooth", block: "nearest" });
           }
         })
         .catch(function () {

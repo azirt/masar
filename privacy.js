@@ -1,9 +1,8 @@
-/* MASAR privacy page — bilingual toggle */
+/* MASAR privacy page — bilingual rendering */
 (function () {
   "use strict";
 
   const root = document.documentElement;
-  const toggle = document.getElementById("legalLang");
 
   function safeGet(key) {
     try { return localStorage.getItem(key); } catch (e) { return null; }
@@ -45,28 +44,7 @@
       el.setAttribute("aria-label", isArabic ? el.dataset.arAria : el.dataset.enAria);
     });
 
-    if (toggle) {
-      const label = isArabic ? "English" : "العربية";
-      const aria = isArabic ? "Switch to English" : "التبديل إلى العربية";
-      const span = toggle.querySelector("span");
-      if (span) span.textContent = label;
-      toggle.setAttribute("aria-label", aria);
-    }
-
     safeSet("masar-lang", lang);
-  }
-
-  if (toggle) {
-    toggle.addEventListener("click", function () {
-      setLanguage(root.lang === "ar" ? "en" : "ar");
-      try {
-        const url = new URL(window.location.href);
-        if (url.searchParams.has("lang")) {
-          url.searchParams.delete("lang");
-          window.history.replaceState(null, "", url.pathname + url.search + url.hash);
-        }
-      } catch (e) { /* history unavailable */ }
-    });
   }
 
   document.querySelectorAll("[data-back]").forEach(function (link) {
