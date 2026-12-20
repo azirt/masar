@@ -65,6 +65,21 @@
       outline-offset: 3px;
       border-radius: 8px;
     }
+    .skip-link {
+      position: fixed;
+      inset-block-start: -100px;
+      inset-inline-start: 20px;
+      z-index: 999;
+      background: var(--white);
+      color: var(--blue-deep);
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .skip-link:focus {
+      inset-block-start: 14px;
+    }
 
     .page {
       position: relative;
@@ -313,6 +328,9 @@
     .footer p { margin: 0; }
     .footer p + p { margin-top: 8px; }
     .footer a {
+      display: inline-block;
+      padding-block: 3px;
+      margin-block: -3px;
       color: var(--blue-deep);
       font-weight: 600;
       text-decoration: underline;
@@ -346,6 +364,7 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
   <div class="page">
     <div class="hero-bg" aria-hidden="true">
       <span class="hero-curve"></span>
@@ -359,10 +378,10 @@
         <p class="eyebrow">مبادرة شبابية مجتمعية</p>
         <h1>MASAR</h1>
         <p class="tagline">بدايات صغيرة. أثر أوسع.</p>
-        <p class="meta">معسرة، ولاية معسكر · الجزائر</p>
+        <p class="meta">ماوسة، ولاية معسكر · الجزائر</p>
       </header>
 
-      <main class="links-card" aria-labelledby="links-title">
+      <main class="links-card" id="main" aria-labelledby="links-title">
         <h2 class="links-title" id="links-title">الروابط الرسمية</h2>
         <ul class="links-list">
           <li>

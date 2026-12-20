@@ -323,6 +323,8 @@
       "footer.socialNote": "Official channels — follow us for updates.",
       "footer.rights": "All rights reserved.",
 
+      "social.label": "MASAR on social media",
+
       "whatsapp.label": "Chat on WhatsApp",
       "whatsapp.aria": "Chat on WhatsApp — MASAR"
     },
@@ -646,6 +648,8 @@
       "footer.follow": "تابع مَسار",
       "footer.socialNote": "القنوات الرسمية — تابعنا للجديد.",
       "footer.rights": "جميع الحقوق محفوظة.",
+
+      "social.label": "مَسار على شبكات التواصل الاجتماعي",
 
       "whatsapp.label": "تواصل عبر واتساب",
       "whatsapp.aria": "تواصل عبر واتساب — مَسار"
